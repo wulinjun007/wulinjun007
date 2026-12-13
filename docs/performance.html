@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>performance</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">performance</h1>
+</header>
+<h1 id="网站图集性能基线与-100-倍目标分析">网站图集：性能基线与 100
+倍目标分析</h1>
+<blockquote>
+<p>分析时间：2026-12-13。范围是本仓库静态网站的
+<code>index.html</code>、<code>app.js</code>、<code>sites.js</code>
+和截图资源。此文只提出方案，没有为性能修改网站代码。本文测量不等同于真实访客的访问体验。</p>
+</blockquote>
+<h2 id="结论">结论</h2>
+<p>“所有能力都提升 100
+倍，同时资源不增加、功能和正确性完全不变”目前没有证据支持。应先明确一个可测量的能力，例如“冷启动首次可见区域所需传输字节”或“输入搜索后结果可交互的时间”，再逐项验证。资源限制也需明确是服务器成本、总流量、峰值内存、开发工时还是设备算力；各项通常存在取舍，不能预先保证全部同时不增加。</p>
+<p>当前 75 个项目的静态目录规模不大，代码已使用 WebP 和卡片图片的
+<code>loading="lazy"</code>。在本机极快的 localhost
+环境中，首次加载的图片仍占主要字节；搜索每次重建匹配卡片，但本机脚本同步执行时间很短。<strong>优先检查图片何时被请求，暂时没有证据支持重写架构。</strong></p>
+<h2 id="测量范围与结果">测量范围与结果</h2>
+<p>使用本机 Playwright Chromium 无头浏览器，访问
+<code>http://127.0.0.1:39128/</code>，每次新建浏览器上下文，桌面
+1440×900、移动视口 390×844 各 3 次；无网络或 CPU 节流。通过 Navigation /
+Resource Timing、Paint 和 LCP 观察器记录。等待 <code>networkidle</code>
+后统计首轮资源，页面测量时仍在编辑，第一、二次桌面 HTML 为 3,233
+字节，第三次及移动为 3,283
+字节，因此这不是完全冻结版本的严谨对照；没有测量用户真实网络、真手机、GitHub
+Pages CDN、长期缓存或不同地区。</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>桌面 3 次</th>
+<th>移动视口 3 次</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始卡片 DOM 数</td>
+<td>75</td>
+<td>75</td>
+<td>筛选前一次创建所有卡片；图片仍可能延迟加载。</td>
+</tr>
+<tr>
+<td>首轮页面与资源 encoded 大小</td>
+<td>约 562 KB</td>
+<td>约 211 KB</td>
+<td>Resource Timing 的 <code>encodedBodySize</code> 加导航资源；此处 KB
+为十进制近似值。Python 本地服务结果不代表 CDN
+压缩后的真实网络流量。</td>
+</tr>
+<tr>
+<td>首轮资源条目</td>
+<td>24，另有主文档</td>
+<td>10，另有主文档</td>
+<td>桌面包含 21 个图片资源、移动 7
+个；重复显示的同一图片可复用请求。</td>
+</tr>
+<tr>
+<td>首次内容绘制 FCP</td>
+<td>60–220 ms</td>
+<td>52–64 ms</td>
+<td>localhost 小样本波动大，不代表线上速度；移动视口并非真机。</td>
+</tr>
+<tr>
+<td>观察到的 LCP</td>
+<td>60–220 ms</td>
+<td>52–64 ms</td>
+<td>本次观察对象均为标题；只用于理解当前环境，不能推断真实用户或完成全站渲染。</td>
+</tr>
+<tr>
+<td>搜索事件处理同步耗时</td>
+<td>单次样本中位约 0.5 ms</td>
+<td>单次样本中位约 0.35–0.5 ms</td>
+<td>每轮 20 次交替输入；只测同步
+JavaScript，不包含后续布局、绘制、输入延迟或真实打字。</td>
+</tr>
+</tbody>
+</table>
+<p>资源盘点：75 张 WebP 总文件大小 <strong>2,144,690 字节</strong>，中位
+<strong>24,542 字节</strong>，最大 <strong>75,804 字节</strong>。初始
+HTML、CSS、数据脚本和应用脚本的文件总大小约 <strong>41.5
+KB</strong>，其他首轮字节主要来自实际加载的图片。静态文件体积不是总传输量；压缩、缓存和浏览器延迟加载策略均会改变网络结果。</p>
+<p>可复现：在仓库目录启动只绑定本机的静态服务器，再运行本次附带的
+Playwright 基线脚本；需固定提交、浏览器版本、端口与视口，并保存每次
+Resource Timing
+原始记录。若脚本不随仓库发布，应依本节方法重建，不应把上面的数字当成永久基准。</p>
+<h2 id="为什么不能直接承诺-100-倍">为什么不能直接承诺 100 倍</h2>
+<p>以本次桌面首轮约 562 KB 为例，“传输量降低 100 倍”意味着约 5.62
+KB。当前未压缩的 HTML、CSS、数据和应用脚本合计约 41.5
+KB，且首屏需要展示真实图片。因此仅靠继续推迟部分图片请求，无法把当前这套未压缩文件的首轮总量降到该目标。压缩、缓存、改变交付方式或内容表示可能改变数字，但必须实际测量，不能据此宣称数学上对所有架构都不可能，也不能在不验证的情况下假定功能和质量完全不变。</p>
+<p>同理，本机 FCP 中位数级别只有几十到上百毫秒，继续要求 100
+倍改善会接近计时、浏览器调度与呈现帧的测量噪声；把这种结果外推到真实网络尤其不可靠。另一种定义，如搜索吞吐量、首次载入字节、年度带宽或构建速度，约束与可行性都会不同，必须分别定义。</p>
+<h2
+id="优先候选方案保持现有功能先验证再决策">优先候选方案：保持现有功能，先验证再决策</h2>
+<table>
+<thead>
+<tr>
+<th>候选</th>
+<th>机制和依据</th>
+<th>假设收益 / 成本</th>
+<th>必须验证的风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图片请求分层</td>
+<td>当前首屏拼图 4 张是立即加载；其余图片虽然 lazy，桌面首轮仍请求到 21
+张。评估分段渲染或按可见区域创建图片。</td>
+<td><strong>未实测估算</strong>：若理想情况下初始只请求首屏 4
+张，按当前文件约可从 562 KB 降至约 143 KB，约 3.9
+倍；这只是将其余首轮图片排除的算术上限，不是承诺，也不计协议、变动内容及其他视觉元素。</td>
+<td>首屏与可见卡片不能空白；滚动时图片出现要及时、搜索和所有项目仍可到达；注意键盘、屏幕阅读器与浏览器差异。推迟请求会转移后续流量，不一定减少完整浏览总流量。</td>
+</tr>
+<tr>
+<td>图像进一步优化</td>
+<td>按实际卡片尺寸评估响应式尺寸、编码质量和截图清晰度。</td>
+<td>待对照压缩后字节和图像质量；可能增加生成步骤和多尺寸存储。</td>
+<td>小字、暗色页面、放大显示的可读性；保留项目对应的真实画面。</td>
+</tr>
+<tr>
+<td>搜索渲染减量</td>
+<td>现状 <code>render()</code> 每次筛选后 <code>replaceChildren</code>
+重建结果。规模增长后可对比预计算搜索文本、保留节点、渐进渲染等。</td>
+<td>目前本机同步处理约 0.5
+ms，真实交互瓶颈尚未证实；先不预期明显用户收益。</td>
+<td>项目总数、排序、搜索和分类结果保持一致；不得破坏焦点、键盘使用和读屏；测完整输入到下一次绘制的延迟。</td>
+</tr>
+<tr>
+<td>缓存与部署</td>
+<td>检查 GitHub Pages 响应头与重复访问行为。</td>
+<td>有效缓存可能减少重复网络传输，具体取决于部署策略和浏览器；冷访问不一定改善。</td>
+<td>更新后的截图与数据不得长期错配；记录命中率和发布后的失效行为。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议目标</strong>：先把“桌面首次稳定可见区域的网络传输”作为实验指标，固定网页版本、视口和网络配置，比较基线与候选方案。先用上述约
+143 KB 算术情景检验图片请求数量的可能空间，不把 3.9
+倍作为承诺；同时要求所有作品仍可搜索、按类筛选、访问并查看真实截图，图片质量及键盘操作不退化。移动端应独立设基线，不能直接套用桌面的收益。</p>
+<h2 id="验证设计">验证设计</h2>
+<ol type="1">
+<li>固定 Git
+提交、浏览器版本、数据集、图片版本、视口；分别测试冷缓存和暖缓存。使用同设备多次运行并报告分布、样本数，而非只展示最快一次。</li>
+<li>分别测首屏资源数量、实际网络字节、LCP、布局偏移及交互到下一次绘制的延迟；记录网络和
+CPU 条件。以同一网络条件比较前后，保留原始 trace 和测试脚本。</li>
+<li>验证全部项目仍能通过搜索与分类找到；检查所有截图、站点和仓库链接对应正确；覆盖桌面、小屏、键盘与读屏。若逐项功能或可访问性未通过，性能方案不能视为通过。</li>
+<li>测试滚动到页面后部、切换筛选、无结果及快速连续输入；记录图片出现延迟、错误、内存峰值和总下载量，避免将成本从首页转嫁到后续操作。</li>
+<li>如可获得真实用户同意与合适采样，再用真实设备和网络测量线上指标，说明地区、样本偏差及隐私处理。当前没有此类数据。</li>
+</ol>
+<p>验收以准确性、稳定性和功能等价先通过为前提；收益、维护成本与风险再一起评估。没有测试前，不将任何假设收益写成已经实现。</p>
+</body>
+</html>

@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>automation-research</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">automation-research</h1>
+</header>
+<h1
+id="自动化工作台网站截图目录维护研究">自动化工作台：网站截图目录维护研究</h1>
+<p><strong>统一样题</strong>：输入公开网站地址
+<code>https://wulinjun007.github.io/game-ux-lab/</code>；产物为 1280×800
+真实页面
+PNG、一条有效站点链接、执行日志与待审核状态。通过条件：图片非空、页面与链接相符、可复验；未通过或超时保留原图与错误日志。进阶验证：同一份脱敏输入依次完成本地模型、远程模型、代理交接、人工退回和超时恢复。</p>
+<p><strong>检索</strong>：2026-12-13（Asia/Shanghai），GitHub REST
+<code>search/repositories</code>，<code>sort=stars&amp;order=desc</code>；中英文关键词
+<code>website screenshot automation workflow</code>、<code>网页 截图 自动化</code>、<code>multi agent workflow local llm</code>、<code>website monitoring screenshot</code>、<code>github profile readme screenshot</code>。另以已知项目名称在
+GitHub API
+核对。合并同仓库，优先直接产出截图/监测，其余作为模型、编排、浏览器或执行基础设施入选。跨类人工候选集，不宣称是全
+GitHub 排名；Stars 为检索时快照，不等于质量。</p>
+<p><strong>评分</strong>：每项 0–10，业务适配 40%、本地与远程协同
+30%、追踪与恢复 20%、维护与许可
+10%；总分＝4×业务＋3×协同＋2×追踪＋维护。此为基于公开文档和机制适用性的初筛，未实测部分为研究判断，不代表实际可用性、成熟度或审计结论；同分按
+Stars 降序。支持不同模型不等于自动路由，不等于多代理协作。下表版本为 API
+读取的默认分支当时最新提交；阅读的 README
+为同期默认分支，时间上可能有微小漂移。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">排名</th>
+<th>项目</th>
+<th style="text-align: right;">业务</th>
+<th style="text-align: right;">协同</th>
+<th style="text-align: right;">追踪</th>
+<th style="text-align: right;">维护</th>
+<th style="text-align: right;">总分</th>
+<th style="text-align: right;">Stars</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">214004</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><a
+href="https://github.com/OpenHands/OpenHands">OpenHands/OpenHands</a></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">95452</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><a
+href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">46257</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><a
+href="https://github.com/crewAIInc/crewAI">crewAIInc/crewAI</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">61814</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><a
+href="https://github.com/EKKOLearnAI/ekko-studio">EKKOLearnAI/ekko-studio</a></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">11978</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><a
+href="https://github.com/langgenius/dify">langgenius/dify</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">162954</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><a
+href="https://github.com/dgtlmoon/changedetection.io">dgtlmoon/changedetection.io</a></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">36369</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td><a
+href="https://github.com/browser-use/browser-use">browser-use/browser-use</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">123344</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td><a
+href="https://github.com/activepieces/activepieces">activepieces/activepieces</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">26051</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td><a
+href="https://github.com/guibranco/github-screenshot-action">guibranco/github-screenshot-action</a></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td><a
+href="https://github.com/microsoft/playwright">microsoft/playwright</a></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">102412</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td><a
+href="https://github.com/langflow-ai/langflow">langflow-ai/langflow</a></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">157246</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td><a
+href="https://github.com/Skyvern-AI/skyvern">Skyvern-AI/skyvern</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">23662</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td><a
+href="https://github.com/microsoft/autogen">microsoft/autogen</a></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">61996</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td><a
+href="https://github.com/FlowiseAI/Flowise">FlowiseAI/Flowise</a></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">55614</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td><a
+href="https://github.com/browserbase/stagehand">browserbase/stagehand</a></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">26308</td>
+</tr>
+<tr>
+<td style="text-align: right;">17</td>
+<td><a
+href="https://github.com/open-webui/open-webui">open-webui/open-webui</a></td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">160938</td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td><a
+href="https://github.com/Programming-Sai/SnapMock">Programming-Sai/SnapMock</a></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td style="text-align: right;">19</td>
+<td><a href="https://github.com/actions/runner">actions/runner</a></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">6458</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td><a
+href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">95492</td>
+</tr>
+</tbody>
+</table>
+<h2 id="逐项机制图解">逐项机制图解</h2>
+<p>每图均为根据 README
+重绘的<strong>机制示意</strong>，不是项目真实运行截图；方框中“人工审核”为本样题建议环节，只有对应说明明确写支持时才能视为该产品已有功能。以下检视了
+README 和 API 元数据，除 Playwright 基本截图及 LangGraph
+内存中断基线外均未安装或试跑。</p>
+<h3 id="1-n8n-ion8n">1. <a
+href="https://github.com/n8n-io/n8n/tree/62f9362faa80d5e1bc160641f6c78eebc75050ef">n8n-io/n8n</a></h3>
+<p><strong>核验版本</strong>：<code>62f9362f</code>；Stars：214004。<strong>机制
+/
+可借用</strong>：可视化流程、触发器和第三方节点，调用截图脚本并组织审核。</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">URL 清单</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">可视流程和节点</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">调用截图工具</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">候选结果</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地 Docker
+服务与浏览器；模型可由外部服务承担，具体接法待核验；执行记录和数据的配置需另查。</p>
+<p><strong>证据状态</strong>：Docker
+守护进程不可连接，未启动；截图节点、模型路由和恢复未测。一手证据：<a
+href="https://github.com/n8n-io/n8n/tree/62f9362faa80d5e1bc160641f6c78eebc75050ef">固定版本仓库</a>，以及
+<a href="https://github.com/n8n-io/n8n#readme">项目 README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">docker</span> volume create n8n_data <span class="kw">&amp;&amp;</span> <span class="ex">docker</span> run <span class="at">-it</span> <span class="at">--rm</span> <span class="at">-p</span> 5678:5678 <span class="at">-v</span> n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:5678</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="2-openhandsopenhands">2. <a
+href="https://github.com/OpenHands/OpenHands/tree/720355c9b4bab9f5b9ffad5f133d886819f193c8">OpenHands/OpenHands</a></h3>
+<p><strong>核验版本</strong>：<code>720355c9</code>；Stars：95452。<strong>机制
+/ 可借用</strong>：Agent Canvas
+统一启动与组织编码智能体；可委派实现截图和校验。</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">用户任务</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">Agent Canvas</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">Agent Server 执行代码</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">候选代码与截图</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本机或远程服务；可连接多个 Agent
+Server。推理端点、交接机制及工件位置依实际配置；非自动路由证明。</p>
+<p><strong>证据状态</strong>：本机 Node 22，官方无沙箱模式需 Node 24 和
+uv；未安装未执行。一手证据：<a
+href="https://github.com/OpenHands/OpenHands/tree/720355c9b4bab9f5b9ffad5f133d886819f193c8">固定版本仓库</a>，以及
+<a href="https://github.com/OpenHands/OpenHands#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install <span class="at">-g</span> @openhands/agent-canvas <span class="kw">&amp;&amp;</span> <span class="ex">agent-canvas</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:8000</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="3-langchain-ailanggraph">3. <a
+href="https://github.com/langchain-ai/langgraph/tree/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db">langchain-ai/langgraph</a></h3>
+<p><strong>核验版本</strong>：<code>288f4046</code>；Stars：46257。<strong>机制
+/ 可借用</strong>：图节点、状态、检查点与人工中断；适合退回后续跑。</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">URL 和图片</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">状态图检查节点</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">中断并人工审核</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">接受或退回状态</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：代码库运行在所选 Python
+环境；模型本地或远程取决于节点；状态存储取决于
+checkpointer；不是完整桌面工作台。</p>
+<p><strong>证据状态</strong>：部分实测通过：安装的 Python 包 LangGraph
+1.3.3
+使用内存检查点对截图状态进行暂停、接受及拒绝；无模型调用，未测进程重启。此测试包版本与下列仓库提交并未核对映射。一手证据：<a
+href="https://github.com/langchain-ai/langgraph/tree/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db">固定版本仓库</a>，以及
+<a href="https://github.com/langchain-ai/langgraph#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> pip install <span class="at">-U</span> langgraph <span class="kw">&amp;&amp;</span> <span class="ex">python3</span> <span class="at">-c</span> <span class="st">&quot;import langgraph; print(langgraph.__path__)&quot;</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>Python</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="4-crewaiinccrewai">4. <a
+href="https://github.com/crewAIInc/crewAI/tree/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150">crewAIInc/crewAI</a></h3>
+<p><strong>核验版本</strong>：<code>a3bed5ba</code>；Stars：61814。<strong>机制
+/ 可借用</strong>：Crews 和 Flows
+支持角色分工、人工输入、检查点；可用来封装截图、审核和回归。</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">统一样题</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">角色与 Crew</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">Flow 编排</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">工件与检查点</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：Python
+代码客户端；推理可用本地或远程供应商；默认
+OpenAI；工件、检查点具体存储依配置。</p>
+<p><strong>证据状态</strong>：Python 3.14 不符合 README 要求的
+&lt;3.14，未运行。一手证据：<a
+href="https://github.com/crewAIInc/crewAI/tree/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150">固定版本仓库</a>，以及
+<a href="https://github.com/crewAIInc/crewAI#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> tool install crewai <span class="kw">&amp;&amp;</span> <span class="ex">crewai</span> <span class="at">--version</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>CLI</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="5-ekkolearnaiekko-studio">5. <a
+href="https://github.com/EKKOLearnAI/ekko-studio/tree/e173e2137bd76e636bd5bfb58c8fd0f837091d2c">EKKOLearnAI/ekko-studio</a></h3>
+<p><strong>核验版本</strong>：<code>e173e213</code>；Stars：11978。<strong>机制
+/ 可借用</strong>：本地优先桌面/网页工作台，Agent
+管理和可视化工作流。</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">统一样题</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">桌面或网页工作台</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">Agent 与工作流节点</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">任务结果</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：桌面或本地服务端；可配置不同模型/代理；README
+称数据位于 ~/.hermes-web-ui，模型数据传输依提供商配置。</p>
+<p><strong>证据状态</strong>：本机 Node 22，而官方 npm 版本要求 Node
+23+；未安装未执行。一手证据：<a
+href="https://github.com/EKKOLearnAI/ekko-studio/tree/e173e2137bd76e636bd5bfb58c8fd0f837091d2c">固定版本仓库</a>，以及
+<a href="https://github.com/EKKOLearnAI/ekko-studio#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install <span class="at">-g</span> ekko-studio <span class="kw">&amp;&amp;</span> <span class="ex">ekko-studio-web</span> start</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:8648</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="6-langgeniusdify">6. <a
+href="https://github.com/langgenius/dify/tree/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5">langgenius/dify</a></h3>
+<p><strong>核验版本</strong>：<code>1e17da8b</code>；Stars：162954。<strong>机制
+/ 可借用</strong>：Agent
+和工作流可视编排；可把截图工具封装后做提取和校验。</p>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">统一样题</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">可视化流程</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">Agent 节点与模型</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">输出结果</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：浏览器＋自托管后端；本地/远端模型取决于连接；存储和任务恢复需依据部署配置验证。</p>
+<p><strong>证据状态</strong>：Docker 不可连接，未运行。一手证据：<a
+href="https://github.com/langgenius/dify/tree/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5">固定版本仓库</a>，以及
+<a href="https://github.com/langgenius/dify#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/langgenius/dify.git <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> dify/docker <span class="kw">&amp;&amp;</span> <span class="fu">cp</span> .env.example .env <span class="kw">&amp;&amp;</span> <span class="ex">docker</span> compose up <span class="at">-d</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="7-dgtlmoonchangedetectionio">7. <a
+href="https://github.com/dgtlmoon/changedetection.io/tree/52bf24f4830d384077e4affefa761829ce394a53">dgtlmoon/changedetection.io</a></h3>
+<p><strong>核验版本</strong>：<code>52bf24f4</code>；Stars：36369。<strong>机制
+/ 可借用</strong>：网页变化检测、对比图，以及本地或远程 LLM
+过滤变化。</p>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">监测网址</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">页面监测与比较</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">变化数据与截图</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">模型或规则筛选</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：自托管 Web 服务；README 明确支持 Ollama
+和远程模型；存储位置和重试状态依部署。</p>
+<p><strong>证据状态</strong>：源码/文档可见，未运行。一手证据：<a
+href="https://github.com/dgtlmoon/changedetection.io/tree/52bf24f4830d384077e4affefa761829ce394a53">固定版本仓库</a>，以及
+<a href="https://github.com/dgtlmoon/changedetection.io#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/dgtlmoon/changedetection.io.git <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> changedetection.io <span class="kw">&amp;&amp;</span> <span class="ex">docker</span> compose up <span class="at">-d</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>容器服务</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="8-browser-usebrowser-use">8. <a
+href="https://github.com/browser-use/browser-use/tree/b9e14693e63f32154d30ba1959d7f83ac35800ab">browser-use/browser-use</a></h3>
+<p><strong>核验版本</strong>：<code>b9e14693</code>；Stars：123344。<strong>机制
+/ 可借用</strong>：浏览器 Agent
+自动操作页面；可使用本地兼容接口和云模型。</p>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网站与任务</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">浏览器 Agent</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">Chromium 交互</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">页面信息与截图</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：可用本地 Chromium 或云浏览器；本地 Ollama
+与远程推理可配置；截图和 trace 数据去向依运行配置。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/browser-use/browser-use/tree/b9e14693e63f32154d30ba1959d7f83ac35800ab">固定版本仓库</a>，以及
+<a href="https://github.com/browser-use/browser-use#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> pip install browser-use <span class="kw">&amp;&amp;</span> <span class="ex">python3</span> <span class="at">-c</span> <span class="st">&quot;import browser_use; print(browser_use.__file__)&quot;</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>Python</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="9-activepiecesactivepieces">9. <a
+href="https://github.com/activepieces/activepieces/tree/33e195969a6b7176762880d9706a4a51d302a4d0">activepieces/activepieces</a></h3>
+<p><strong>核验版本</strong>：<code>33e19596</code>；Stars：26051。<strong>机制
+/ 可借用</strong>：流程 Piece
+扩展及人工审批环节，可编排截图和状态通知。</p>
+<div class="sourceCode" id="cb17"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">统一样题</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">触发器与 Pieces</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">人工审批节点</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">执行结果</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：浏览器访问自托管服务；模型、执行日志及数据存储依部署；多代理协作待具体配置验证。</p>
+<p><strong>证据状态</strong>：未启动；Docker 不可连接。一手证据：<a
+href="https://github.com/activepieces/activepieces/tree/33e195969a6b7176762880d9706a4a51d302a4d0">固定版本仓库</a>，以及
+<a href="https://github.com/activepieces/activepieces#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/activepieces/activepieces.git <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> activepieces <span class="kw">&amp;&amp;</span> <span class="fu">ls</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>仓库部署文档</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="10-guibrancogithub-screenshot-action">10. <a
+href="https://github.com/guibranco/github-screenshot-action/tree/c9dd2ef5ae0ad88a03a84a0dd2002173f769b7dc">guibranco/github-screenshot-action</a></h3>
+<p><strong>核验版本</strong>：<code>c9dd2ef5</code>；Stars：1。<strong>机制
+/ 可借用</strong>：JSON 网站清单、批量截图、重试、分支和可选
+PR；直接承接目录刷新。</p>
+<div class="sourceCode" id="cb19"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网站 JSON</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">Action 并发截图</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">重试与专用分支</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">可选 PR</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：在 GitHub Actions runner
+或容器中执行，截图提交到目标分支；不提供模型路由或智能体。</p>
+<p><strong>证据状态</strong>：README 可见；GitHub Actions
+未试跑。一手证据：<a
+href="https://github.com/guibranco/github-screenshot-action/tree/c9dd2ef5ae0ad88a03a84a0dd2002173f769b7dc">固定版本仓库</a>，以及
+<a
+href="https://github.com/guibranco/github-screenshot-action#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb20"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="ex">gh</span> repo clone guibranco/github-screenshot-action <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> github-screenshot-action <span class="kw">&amp;&amp;</span> <span class="ex">npm</span> install <span class="kw">&amp;&amp;</span> <span class="ex">npm</span> run build</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>sites.json 与 workflow</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="11-microsoftplaywright">11. <a
+href="https://github.com/microsoft/playwright/tree/dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a">microsoft/playwright</a></h3>
+<p><strong>核验版本</strong>：<code>dcbcc870</code>；Stars：102412。<strong>机制
+/ 可借用</strong>：浏览器截图、测试和 Trace
+Viewer，可验证页面和链接。</p>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网站 URL</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">Chromium 截屏</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">PNG 输出</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">Trace 或测试检查</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：浏览器进程本地或
+runner；没有内置模型推理或智能体；截图与 trace 存用户指定路径。</p>
+<p><strong>证据状态</strong>：本机 1.62.1
+已对统一样题截图成功；模型交接恢复不适用。一手证据：<a
+href="https://github.com/microsoft/playwright/tree/dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a">固定版本仓库</a>，以及
+<a href="https://github.com/microsoft/playwright#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npx</span> playwright screenshot <span class="at">--viewport-size</span> <span class="st">&quot;1280,800&quot;</span> <span class="at">--wait-for-timeout</span> 1500 https://wulinjun007.github.io/game-ux-lab/ sample.png</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>sample.png</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="12-langflow-ailangflow">12. <a
+href="https://github.com/langflow-ai/langflow/tree/cd11f71272941a78ba40f7139026988d90a47eaf">langflow-ai/langflow</a></h3>
+<p><strong>核验版本</strong>：<code>cd11f712</code>；Stars：157246。<strong>机制
+/ 可借用</strong>：可视化搭建 AI 代理与工作流；截图步骤需另外接入。</p>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">样题输入</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">可视化节点</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">模型与外接工具</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">流程输出</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：桌面或本地服务；模型按连接配置；交接、检查点及数据存储需单独验证。</p>
+<p><strong>证据状态</strong>：文档可见，未运行；须设置管理员密码。一手证据：<a
+href="https://github.com/langflow-ai/langflow/tree/cd11f71272941a78ba40f7139026988d90a47eaf">固定版本仓库</a>，以及
+<a href="https://github.com/langflow-ai/langflow#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> pip install langflow <span class="at">-U</span> <span class="kw">&amp;&amp;</span> <span class="ex">uv</span> run langflow run</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://127.0.0.1:7860</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="13-skyvern-aiskyvern">13. <a
+href="https://github.com/Skyvern-AI/skyvern/tree/eb8fcedc8e548c7d836e58d218f3e2fcc0776f61">Skyvern-AI/skyvern</a></h3>
+<p><strong>核验版本</strong>：<code>eb8fcedc</code>；Stars：23662。<strong>机制
+/ 可借用</strong>：基于视觉与浏览器的任务自动化；可执行抓取及截图。</p>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网页任务</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">视觉代理</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">浏览器执行</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">结果与日志</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地服务和浏览器或云端；本地 quickstart
+默认 SQLite，模型端点与工件保存按部署设置。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/Skyvern-AI/skyvern/tree/eb8fcedc8e548c7d836e58d218f3e2fcc0776f61">固定版本仓库</a>，以及
+<a href="https://github.com/Skyvern-AI/skyvern#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> pip install <span class="st">&quot;skyvern[server]&quot;</span> <span class="kw">&amp;&amp;</span> <span class="ex">skyvern</span> quickstart</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>本地服务</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="14-microsoftautogen">14. <a
+href="https://github.com/microsoft/autogen/tree/8390985108cb1e3881f5f7297765758d8ad2540c">microsoft/autogen</a></h3>
+<p><strong>核验版本</strong>：<code>83909851</code>；Stars：61996。<strong>机制
+/ 可借用</strong>：AgentChat / AutoGen Studio
+组织多代理，可研究消息交接。</p>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">样题输入</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">AutoGen Studio</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">多代理消息</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">任务输出</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地 Python 与浏览器
+UI；模型端点按配置；日志和检查点以具体实现为准。</p>
+<p><strong>证据状态</strong>：文档可见，未运行；许可证以实际子目录为准。一手证据：<a
+href="https://github.com/microsoft/autogen/tree/8390985108cb1e3881f5f7297765758d8ad2540c">固定版本仓库</a>，以及
+<a href="https://github.com/microsoft/autogen#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb28"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> pip install <span class="at">-U</span> autogenstudio <span class="kw">&amp;&amp;</span> <span class="ex">autogenstudio</span> ui <span class="at">--port</span> 8080 <span class="at">--appdir</span> ./my-app</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:8080</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="15-flowiseaiflowise">15. <a
+href="https://github.com/FlowiseAI/Flowise/tree/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb">FlowiseAI/Flowise</a></h3>
+<p><strong>核验版本</strong>：<code>9291856d</code>；Stars：55614。<strong>机制
+/
+可借用</strong>：可视化构建代理流程；接入浏览器截图组件后可用于样题。</p>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">样题输入</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">拖拽式代理图</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">模型与工具</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">流程输出</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：Node 或 Docker
+服务；模型及存储依部署；自动路由和恢复不视作已证实。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/FlowiseAI/Flowise/tree/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb">固定版本仓库</a>，以及
+<a href="https://github.com/FlowiseAI/Flowise#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb30"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install <span class="at">-g</span> flowise <span class="kw">&amp;&amp;</span> <span class="ex">npx</span> flowise start</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>本机服务</code> 中接入上方公开
+URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="16-browserbasestagehand">16. <a
+href="https://github.com/browserbase/stagehand/tree/51350c7584017628b3d17f92b9698c73066c8b5e">browserbase/stagehand</a></h3>
+<p><strong>核验版本</strong>：<code>51350c75</code>；Stars：26308。<strong>机制
+/ 可借用</strong>：浏览器交互 SDK；可将网站动作与截图作为代理工具。</p>
+<div class="sourceCode" id="cb31"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网站 URL</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">浏览器 SDK</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">页面交互与截图</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">任务输出</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地 Chrome 或
+Browserbase；推理依配置，可外发页面信息；持久化和重试需自行实现。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/browserbase/stagehand/tree/51350c7584017628b3d17f92b9698c73066c8b5e">固定版本仓库</a>，以及
+<a href="https://github.com/browserbase/stagehand#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb32"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> pip install stagehand <span class="kw">&amp;&amp;</span> <span class="ex">python3</span> <span class="at">-c</span> <span class="st">&quot;import stagehand; print(stagehand.__file__)&quot;</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>Python SDK</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="17-open-webuiopen-webui">17. <a
+href="https://github.com/open-webui/open-webui/tree/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28">open-webui/open-webui</a></h3>
+<p><strong>核验版本</strong>：<code>f8e9e6ce</code>；Stars：160938。<strong>机制
+/ 可借用</strong>：自托管模型界面，连接 Ollama 或兼容
+API；截图与任务流需插件。</p>
+<div class="sourceCode" id="cb33"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">用户输入</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">Open WebUI</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">本地或远程模型</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">会话输出</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地服务；推理可本地 Ollama 或远程
+API；数据默认落服务端，具体持久化看卷配置。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/open-webui/open-webui/tree/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28">固定版本仓库</a>，以及
+<a href="https://github.com/open-webui/open-webui#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb34"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="ex">docker</span> run <span class="at">-d</span> <span class="at">-p</span> 3000:8080 <span class="at">-v</span> open-webui:/app/backend/data <span class="at">--name</span> open-webui ghcr.io/open-webui/open-webui:main</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:3000</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="18-programming-saisnapmock">18. <a
+href="https://github.com/Programming-Sai/SnapMock/tree/d69d230b5d2d64ccf027141a050ef9a635e13a81">Programming-Sai/SnapMock</a></h3>
+<p><strong>核验版本</strong>：<code>d69d230b</code>；Stars：8。<strong>机制
+/ 可借用</strong>：GitHub Action 生成响应式设备截图，更新 README
+图像。</p>
+<div class="sourceCode" id="cb35"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">目标网页</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">GitHub Action</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">设备框架截图</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">结果分支</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：运行于 GitHub
+Actions；结果可提交至分支；没有模型管理或代理交接。</p>
+<p><strong>证据状态</strong>：仅文档可见；README 示例中出现重复
+run，直接照抄可能失败。一手证据：<a
+href="https://github.com/Programming-Sai/SnapMock/tree/d69d230b5d2d64ccf027141a050ef9a635e13a81">固定版本仓库</a>，以及
+<a href="https://github.com/Programming-Sai/SnapMock#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb36"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="ex">gh</span> repo clone Programming-Sai/SnapMock <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> SnapMock <span class="kw">&amp;&amp;</span> <span class="fu">ls</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>Action workflow</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="19-actionsrunner">19. <a
+href="https://github.com/actions/runner/tree/75697f7df6b1104a47f8109b276e38f700fd921f">actions/runner</a></h3>
+<p><strong>核验版本</strong>：<code>75697f7d</code>；Stars：6458。<strong>机制
+/ 可借用</strong>：自托管 GitHub Actions
+执行器，承接截图和测试任务。</p>
+<div class="sourceCode" id="cb37"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">GitHub 任务</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">本机 Runner</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">执行截图命令</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">Actions 工件</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：运行在自行提供的机器；不提供模型路由；日志由
+GitHub Actions 管理，产物保存需配置。</p>
+<p><strong>证据状态</strong>：源码/文档可见，未注册 runner。一手证据：<a
+href="https://github.com/actions/runner/tree/75697f7df6b1104a47f8109b276e38f700fd921f">固定版本仓库</a>，以及
+<a href="https://github.com/actions/runner#readme">项目 README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb38"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="ex">gh</span> repo clone actions/runner <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> runner <span class="kw">&amp;&amp;</span> <span class="fu">ls</span></span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>GitHub 设置中的 Runner</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h3 id="20-louislamuptime-kuma">20. <a
+href="https://github.com/louislam/uptime-kuma/tree/345293f809d2baa6dfb7f9368fa40b4327c69d94">louislam/uptime-kuma</a></h3>
+<p><strong>核验版本</strong>：<code>345293f8</code>；Stars：95492。<strong>机制
+/ 可借用</strong>：监测网站在线状态，补充截图目录的可访问性检查。</p>
+<div class="sourceCode" id="cb39"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">LR</span></span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">A</span>[<span class="vs">网站 URL</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">本机监控器</span>] <span class="pp">--&gt;</span> <span class="dt">C</span>[<span class="vs">定期可用性检查</span>] <span class="pp">--&gt;</span> <span class="dt">D</span>[<span class="vs">状态与通知</span>]</span></code></pre></div>
+<p><strong>运行边界</strong>：本地容器服务；无模型推理或代理交接；官方命令使用容器卷持久化。</p>
+<p><strong>证据状态</strong>：文档可见，未运行。一手证据：<a
+href="https://github.com/louislam/uptime-kuma/tree/345293f809d2baa6dfb7f9368fa40b4327c69d94">固定版本仓库</a>，以及
+<a href="https://github.com/louislam/uptime-kuma#readme">项目
+README</a>。</p>
+<p><strong>试跑命令</strong>（需先核对依赖和最新官方文档，未标记实测的命令本次未执行；<code>ls</code>
+是检查源码和入口，不构成完整运行）：</p>
+<div class="sourceCode" id="cb40"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="ex">docker</span> run <span class="at">-d</span> <span class="at">-p</span> 3001:3001 <span class="at">-v</span> uptime-kuma:/app/data <span class="at">--name</span> uptime-kuma louislam/uptime-kuma:2</span></code></pre></div>
+<p><strong>样题下一步</strong>：在 <code>http://localhost:3001</code>
+中接入上方公开 URL；能打开指定界面或生成 PNG
+仅是启动成功，仍须再检查对应页面、日志、失败恢复和目标产物。</p>
+<h2 id="官方界面截图入口">官方界面截图入口</h2>
+<ul>
+<li><a
+href="https://github.com/EKKOLearnAI/ekko-studio/blob/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/docs/screenshots/overview/workflow.png">Ekko
+工作流页面的官方截图</a>：官方 README 中标注
+outlining、drafting、reviewing
+三个节点；截图为仓库版本的文档素材，本次没有启动 UI。</li>
+<li><a
+href="https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/assets/n8n-screenshot-readme.png">n8n
+官方 README 截图</a>：展示流程编辑界面；本次没有启动 UI。</li>
+<li><a
+href="https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/python/packages/autogen-studio/docs/ags_screen.png">AutoGen
+Studio 官方 README 截图</a>：项目内 UI 截图；不能由此证明本机可用。</li>
+<li><a
+href="https://github.com/dgtlmoon/changedetection.io/blob/52bf24f4830d384077e4affefa761829ce394a53/docs/screenshot-diff.png">网页变化比较官方截图</a>：展示变更比较示例；不能由此证明重试恢复。</li>
+</ul>
+<h2
+id="三条分支建议实施架构不代表上列工具已自动实现">三条分支：建议实施架构，不代表上列工具已自动实现</h2>
+<div class="sourceCode" id="cb41"><pre
+class="sourceCode mermaid"><code class="sourceCode mermaid"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="kw">flowchart</span> <span class="cn">TD</span></span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a> <span class="dt">A</span>[<span class="vs">输入 URL 与验收规则</span>] <span class="pp">--&gt;</span> <span class="dt">B</span>[<span class="vs">截图与页面检查</span>]</span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a> <span class="dt">B</span> <span class="pp">--&gt;</span> <span class="dt">C</span>{<span class="vs">截图和链接通过?</span>}</span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a> <span class="dt">C</span> <span class="pp">--&gt;</span><span class="vs">|通过|</span> <span class="dt">D</span>[<span class="vs">保存候选图片和执行日志</span>]</span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a> <span class="dt">D</span> <span class="pp">--&gt;</span> <span class="dt">E</span>[<span class="vs">本地或远程模型辅助描述</span>]</span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a> <span class="dt">E</span> <span class="pp">--&gt;</span> <span class="dt">F</span>{<span class="vs">人工审核</span>}</span>
+<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a> <span class="dt">F</span> <span class="pp">--&gt;</span><span class="vs">|接受|</span> <span class="dt">G</span>[<span class="vs">更新目录并留存版本</span>]</span>
+<span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a> <span class="dt">F</span> <span class="pp">--&gt;</span><span class="vs">|退回|</span> <span class="dt">H</span>[<span class="vs">保存原因与候选图片</span>]</span>
+<span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a> <span class="dt">H</span> <span class="pp">--&gt;</span> <span class="dt">B</span></span>
+<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a> <span class="dt">C</span> <span class="pp">--&gt;</span><span class="vs">|超时|</span> <span class="dt">I</span>[<span class="vs">记录失败并保留旧图</span>]</span>
+<span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a> <span class="dt">I</span> <span class="pp">--&gt;</span> <span class="dt">J</span>{<span class="vs">达到重试上限?</span>}</span>
+<span id="cb41-12"><a href="#cb41-12" aria-hidden="true" tabindex="-1"></a> <span class="dt">J</span> <span class="pp">--&gt;</span><span class="vs">|否|</span> <span class="dt">B</span></span>
+<span id="cb41-13"><a href="#cb41-13" aria-hidden="true" tabindex="-1"></a> <span class="dt">J</span> <span class="pp">--&gt;</span><span class="vs">|是|</span> <span class="dt">K</span>[<span class="vs">人工处理，禁止覆盖旧图</span>]</span></code></pre></div>
+<p>可移植的首要机制：为每个网站设稳定任务 ID
+和独立产物，失败不覆盖已通过的图片；人工确认后再更新目录。以
+URL、视口和页面版本组合成执行键，重试先检查已完成步骤。这个策略是建议，幂等、持久化和恢复尚需写实现和测试。</p>
+<h2 id="试跑记录与下一步">试跑记录与下一步</h2>
+<ul>
+<li>本机 Node 22.12.0、Python 3.14.7、Playwright 1.62.1。Playwright
+本地执行
+<code>npx --no-install playwright screenshot --viewport-size '1280,800' --wait-for-timeout 1500 https://wulinjun007.github.io/game-ux-lab/ work/automation-sample.png</code>，命令成功退出且生成
+1280×800
+PNG。未计量耗时；没有调用模型，也没有进行人工修改、代理交接、超时或恢复测试。</li>
+<li>排名前三的 n8n、OpenHands、LangGraph：Docker CLI 存在但 daemon
+无法连接，n8n 未启动；Node 22.12.0 低于 OpenHands README 无沙箱模式的
+Node 24 要求，OpenHands 未启动。LangGraph 在隔离虚拟环境安装包
+1.3.3，运行
+<code>work/langgraph-venv/bin/python work/langgraph_baseline.py</code>，检查样题
+PNG、在人工审核中断后分别接受和拒绝，验证步骤计数都为
+1，拒绝时原图仍存在；耗时未计量，未调用模型、未跨进程恢复，也不代表网页图像的内容质量已通过审核。</li>
+<li>采用公开站点进行截屏；后续如果使用私人登录态、密钥或外部模型，应分别确认截图内容和上传范围。</li>
+<li>模型协同：本次没有可证实的本地或远程模型调用结果；内存中断的拒绝与保留只做了受控样例，不证明进程重启后的幂等恢复。不可将文档支持、架构示意或
+CLI 安装等同于端到端实测。</li>
+</ul>
+<h2 id="可追溯的一手资料">可追溯的一手资料</h2>
+<ul>
+<li><a href="https://playwright.dev/docs/screenshots">Playwright
+screenshots 官方文档</a>；<a
+href="https://playwright.dev/docs/trace-viewer">Trace Viewer</a>。</li>
+<li><a
+href="https://docs.github.com/en/actions/concepts/runners/self-hosted-runners">GitHub
+Actions 自托管 runner 官方文档</a>。</li>
+<li><a
+href="https://docs.langchain.com/oss/python/langgraph/interrupts">LangGraph
+人工中断与恢复文档</a>。</li>
+<li><a href="https://docs.n8n.io/hosting/installation/docker/">n8n
+Docker 安装文档</a>。</li>
+</ul>
+</body>
+</html>

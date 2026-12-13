@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>benchmark</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="../docs.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">benchmark</h1>
+</header>
+<h1 id="github-profile-readme-基准">GitHub Profile README 基准</h1>
+<p>检索日期：2026-12-13（Asia/Shanghai）；来源：GitHub REST Search
+API；查询：<code>github profile readme in:name,description,topics</code>；排序：stars
+降序；每页 20。</p>
+<p>Star
+代表受欢迎程度，不代表质量、实际可用性或适合该项目。检索结果混合示例、工具、统计组件；这是一个相关领域热度快照，并非完整或权威的设计排行榜。</p>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>仓库</th>
+<th style="text-align: right;">Star</th>
+<th>检索结果关联</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a
+href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">abhisheknaiidu/awesome-github-profile-readme</a></td>
+<td style="text-align: right;">31788 主页设计案例分类索引</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a
+href="https://github.com/rahuldkjain/github-profile-readme-generator">rahuldkjain/github-profile-readme-generator</a></td>
+<td style="text-align: right;">24503 主页生成器；演示与链接展示</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><a
+href="https://github.com/lowlighter/metrics">lowlighter/metrics</a></td>
+<td style="text-align: right;">17532 指标图表生成；可视化参考</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><a
+href="https://github.com/avgupta456/github-trends">avgupta456/github-trends</a></td>
+<td style="text-align: right;">15907 GitHub 统计卡片</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td><a
+href="https://github.com/alexandresanlim/Badges4-README.md-Profile">alexandresanlim/Badges4-README.md-Profile</a></td>
+<td style="text-align: right;">13630 徽章素材参考</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a
+href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a></td>
+<td style="text-align: right;">12646 主页美化教程及工具集合</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a
+href="https://github.com/DenverCoder1/readme-typing-svg">DenverCoder1/readme-typing-svg</a></td>
+<td style="text-align: right;">9587 打字效果 SVG 生成</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a
+href="https://github.com/DenverCoder1/github-readme-streak-stats">DenverCoder1/github-readme-streak-stats</a></td>
+<td style="text-align: right;">7222 贡献连续天数统计卡</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a
+href="https://github.com/ryo-ma/github-profile-trophy">ryo-ma/github-profile-trophy</a></td>
+<td style="text-align: right;">6699 贡献奖杯图</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a
+href="https://github.com/durgeshsamariya/awesome-github-profile-readme-templates">durgeshsamariya/awesome-github-profile-readme-templates</a></td>
+<td style="text-align: right;">5338 主页 README 模板案例集</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a
+href="https://github.com/maurodesouza/profile-readme-generator">maurodesouza/profile-readme-generator</a></td>
+<td style="text-align: right;">4649 主页 README 生成器</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a
+href="https://github.com/anmol098/waka-readme-stats">anmol098/waka-readme-stats</a></td>
+<td style="text-align: right;">4010 WakaTime 统计工作流</td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a
+href="https://github.com/vn7n24fzkq/github-profile-summary-cards">vn7n24fzkq/github-profile-summary-cards</a></td>
+<td style="text-align: right;">3715 贡献概览卡</td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a
+href="https://github.com/gautamkrishnar/blog-post-workflow">gautamkrishnar/blog-post-workflow</a></td>
+<td style="text-align: right;">3463 内容更新工作流</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a
+href="https://github.com/drknzz/GitHub-Achievements">drknzz/GitHub-Achievements</a></td>
+<td style="text-align: right;">3274 GitHub 成就徽章清单</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td><a
+href="https://github.com/coderjojo/creative-profile-readme">coderjojo/creative-profile-readme</a></td>
+<td style="text-align: right;">3074 主页案例集合</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td><a
+href="https://github.com/rafaballerini/rafaballerini">rafaballerini/rafaballerini</a></td>
+<td style="text-align: right;">2698 真实个人主页；内容及链接组织</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td><a
+href="https://github.com/leviarista/github-profile-header-generator">leviarista/github-profile-header-generator</a></td>
+<td style="text-align: right;">1376 主页头图生成</td>
+<td></td>
+</tr>
+<tr>
+<td>19</td>
+<td><a
+href="https://github.com/rishavanand/github-profilinator">rishavanand/github-profilinator</a></td>
+<td style="text-align: right;">1229 组件化主页生成器</td>
+<td></td>
+</tr>
+<tr>
+<td>20</td>
+<td><a
+href="https://github.com/elangosundar/awesome-README-templates">elangosundar/awesome-README-templates</a></td>
+<td style="text-align: right;">1137 主页 README 模板</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="直接查看的项目资料与采用判断">直接查看的项目资料与采用判断</h2>
+<ul>
+<li><a
+href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Awesome
+GitHub Profile README</a>：README
+将案例按极简、图片、动态等类型分类，可用来对比不同信息密度；本次选择有重点的作品展示，不直接堆砌全部类别。</li>
+<li><a
+href="https://github.com/rahuldkjain/github-profile-readme-generator">GitHub
+Profile README Generator</a>：README 上部展示产品演示图和明确的 View
+Demo 链接；对应本任务的「网站预览图 + 文字入口」。</li>
+<li><a href="https://github.com/lowlighter/metrics">Metrics</a>：README
+使用两列表格将图表与说明关联；可借鉴图片与说明的对应关系，但其统计图表不是作品网站截图，不能替代真实项目画面。</li>
+<li><a href="https://github.com/rafaballerini/rafaballerini">Rafaella
+Ballerini 的个人主页 README</a>：展示简短身份介绍和外部链接；README
+提及外部 GitHub Stats API
+可能停机，因此本任务优先可长期访问的仓库内静态资源。</li>
+</ul>
+<p>以上四项查看了仓库 README；表中其余项目的关联说明来自 GitHub Search
+API 返回的标题和描述，不代表已逐一开展体验测试。</p>
+<h2 id="官方依据与适配">官方依据与适配</h2>
+<ul>
+<li><a
+href="https://developer.apple.com/design/human-interface-guidelines/design-principles">Apple
+设计原则</a>：强调清晰、必要内容、层级、一致性和无障碍。适配为简洁文案、作品优先和可理解的链接。</li>
+<li><a
+href="https://developer.apple.com/design/human-interface-guidelines/layout">Apple
+布局指南</a>：根据重要程度排序、对齐及分组。适配为重要作品前置、固定图文结构。</li>
+<li><a
+href="https://developer.apple.com/design/human-interface-guidelines/typography">Apple
+字体指南</a>：保持文字的层级和可读性。适配为 GitHub
+可渲染的语义标题与正文，避免文字只存在于图片。</li>
+<li><a
+href="https://docs.github.com/en/account-and-profile/concepts/personal-profile">GitHub
+Profile 官方文档</a>：个人主页 README 显示在 Profile
+页顶部并可包含图片。具体布局还须在 GitHub 实际渲染检查；README
+并非自定义网页，不能视为完整的原生 Apple HIG 实现。</li>
+</ul>
+<h2 id="可观察验收标准">可观察验收标准</h2>
+<table>
+<thead>
+<tr>
+<th>目标</th>
+<th>检查方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>身份和作品优先</td>
+<td>首屏能找到身份说明与作品入口；信息来自现有公开资料。</td>
+</tr>
+<tr>
+<td>每个展示网站都有图和链接</td>
+<td>逐项核对图片加载、替代文字、网站链接和对应项目；不可用的网站应标明状态。</td>
+</tr>
+<tr>
+<td>图反映真实内容</td>
+<td>截图为对应项目当前画面，或明确标记为概念图，不冒充真实界面。</td>
+</tr>
+<tr>
+<td>Apple 风格原则</td>
+<td>统一排版、留白和视觉层级；文字可阅读，避免装饰和统计卡淹没作品。</td>
+</tr>
+<tr>
+<td>移动端与暗色模式</td>
+<td>在 GitHub
+实际渲染中检查图片、文字、宽度和可点击性，并记录未验证项。</td>
+</tr>
+<tr>
+<td>可靠性</td>
+<td>检查所有链接、图片资源和可访问性文本；避免依赖不稳定的外部动态统计服务。</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
