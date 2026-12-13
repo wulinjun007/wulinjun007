@@ -152,10 +152,10 @@ href="performance.md">性能分析</a>：基于实际代码与本机测量，解
 href="automation-research.md">自动化工作台研究</a>：候选、文档证据和试跑边界。</li>
 </ul>
 <h2 id="维护">维护</h2>
-<p>项目数据在 <code>site-data.json</code>，页面运行数据在
-<code>sites.js</code>；两份必须保持一致。截图在
-<code>assets/</code>，README
-中的站点展示同样需要同步。网址或页面更新后，重新访问并核验对应网站、替换截图、更新以上数据和
-README，再检查实际线上效果。当前没有设置自动刷新或定期巡检；这是一份采集时快照。</p>
+<p>项目资料以 <code>site-data.json</code> 为准，截图在
+<code>assets/</code>。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行
+<code>python3 tools/sync-gallery.py</code>，同步生成
+<code>sites.js</code> 和
+README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。</p>
 </body>
 </html>

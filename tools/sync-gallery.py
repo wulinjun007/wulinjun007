@@ -1,0 +1,19 @@
+import json,html
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]; items=json.loads((root/'site-data.json').read_text())
+(root/'sites.js').write_text('window.SITES = '+json.dumps(items,ensure_ascii=False,indent=2)+';\n')
+sections=['游戏交互与作品集','智能座舱与 HMI','设计与创意工具','AI 与工作流','商业与职业研究','生活与知识探索']
+e=html.escape
+out=['<div align="center">','', '# 你好，我是吴林骏', '', '游戏交互 · 智能座舱 · 设计研究 · 创意实践', '', '用一张首页截图，找到一个值得探索的想法。', '', '**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**', '', f'<sub>收录 {len(items)} 个可访问的网站 · 截图采集于 2026 年 12 月</sub>', '', '</div>', '', '---', '', '### 选择感兴趣的方向', '', '　·　'.join(f'[{s}](#{["游戏交互与作品集","智能座舱与-hmi","设计与创意工具","ai-与工作流","商业与职业研究","生活与知识探索"][i]})' for i,s in enumerate(sections)), '']
+for cat in sections:
+ out += ['---','',f'## {cat}','']
+ group=[x for x in items if x['category']==cat]
+ for start in range(0,len(group),2):
+  chunk=group[start:start+2]
+  out += ['<table><tr>']
+  for x in chunk:
+   out += ['<td width="50%" valign="top">',f'<a href="{e(x["url"],quote=True)}"><img src="assets/{e(x["image"],quote=True)}" width="100%" alt="{e(x["title"],quote=True)} 网站首页截图"></a>',f'<br><strong>{e(x["title"])}</strong>',f'<br><sub>{e(x["description"])}</sub>',f'<br><br><a href="{e(x["url"],quote=True)}">访问网站 ↗</a>　·　<a href="{e(x["repo"],quote=True)}">查看仓库 ↗</a>','</td>']
+  if len(chunk)==1:out += ['<td width="50%"></td>']
+  out += ['</tr></table>','']
+out += ['---','','<div align="center">网站截图反映采集时的首页，项目内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>','']
+(root/'README.md').write_text('\n'.join(out))
