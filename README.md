@@ -662,7 +662,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/youbei/"><img src="assets/youbei.webp" width="100%" alt="有备 · 生活与危机应对 网站首页截图"></a>
 <br><strong>有备 · 生活与危机应对</strong>
-<br><sub>有备：现实生活与危机应对能力网站——可评审的研究与产品方案，含苹果风格静态原型与证据台账</sub>
+<br><sub>有备：现实生活与危机应对能力网站——证据台账、审核规则、两支短片与 48 项自动验证。</sub>
 <br><br><a href="https://wulinjun007.github.io/youbei/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/youbei">查看仓库 ↗</a>
 </td>
 </tr></table>
