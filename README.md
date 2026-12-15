@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 81 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 82 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -149,7 +149,12 @@
 <br><sub>Apple-style teardown of a UX portfolio course livestream: four stages, 25 breakdowns, 31 verified open-source an…</sub>
 <br><br><a href="https://wulinjun007.github.io/ux-portfolio-pitch-teardown/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ux-portfolio-pitch-teardown">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/ludos/"><img src="assets/ludos.webp" width="100%" alt="LUDOS · 游戏玩法知识库 网站首页截图"></a>
+<br><strong>LUDOS · 游戏玩法知识库</strong>
+<br><sub>64 个玩法机制、六层结构、组合反应堆与五平台榜单；出处和数字逐条标注核验状态</sub>
+<br><br><a href="https://wulinjun007.github.io/ludos/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ludos">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

@@ -459,6 +459,15 @@
     "image": "ux-portfolio-pitch-teardown.webp"
   },
   {
+    "name": "ludos",
+    "title": "LUDOS · 游戏玩法知识库",
+    "description": "64 个玩法机制、六层结构、组合反应堆与五平台榜单；出处和数字逐条标注核验状态",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/ludos/",
+    "repo": "https://github.com/wulinjun007/ludos",
+    "image": "ludos.webp"
+  },
+  {
     "name": "life-needs",
     "title": "人生需求地图",
     "description": "人生需求地图 · 从婴幼儿到晚年，用 51 个生活问题理解五种需求。",

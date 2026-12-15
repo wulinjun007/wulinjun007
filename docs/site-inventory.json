@@ -900,5 +900,16 @@
     "final_url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-16T00:30:00+00:00"
+  },
+  {
+    "name": "ludos",
+    "site_url": "https://wulinjun007.github.io/ludos/",
+    "repo_url": "https://github.com/wulinjun007/ludos",
+    "description": "游戏玩法知识库：64 个玩法机制、六层结构、组合反应堆、两个实验室与 Steam / App Store / Google Play / 抖音 / 微信 / 安卓商店榜单",
+    "title": "LUDOS · 游戏玩法知识库",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:06:20+00:00",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/ludos/"
   }
 ]
