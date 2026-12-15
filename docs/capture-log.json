@@ -607,5 +607,12 @@
     "status": 200,
     "title": "收入决策站 · 原型 v0.1：这个副业或这单活，值不值得做",
     "finalUrl": "https://wulinjun007.github.io/income-decision-site/prototype/"
+  },
+  {
+    "name": "lianxiai",
+    "url": "https://wulinjun007.github.io/lianxiai/",
+    "status": 200,
+    "title": "练习室",
+    "finalUrl": "https://wulinjun007.github.io/lianxiai/prototype/"
   }
 ]

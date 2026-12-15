@@ -835,5 +835,14 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/income-decision-site/",
     "repo": "https://github.com/wulinjun007/income-decision-site",
     "image": "income-decision-site.webp"
+  },
+  {
+    "name": "lianxiai",
+    "title": "练习爱 · 关心是可以练的",
+    "description": "把关心拆成可以练习的行为：安慰、拒绝、分歧、道歉等六个场景的情境练习课程原型，附 82 条证据登记表与研究方案；教学效果尚未验证。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/lianxiai/",
+    "repo": "https://github.com/wulinjun007/lianxiai",
+    "image": "lianxiai.webp"
   }
 ];

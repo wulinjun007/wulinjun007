@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 93 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 94 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -745,6 +745,16 @@
 <br><sub>12 个场景域、76 家机器人公司：实机照片、机理图、成本模型与任务闭环</sub>
 <br><br><a href="https://wulinjun007.github.io/robotics-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/lianxiai/"><img src="assets/lianxiai.webp" width="100%" alt="练习爱 · 关心是可以练的 网站首页截图"></a>
+<br><strong>练习爱 · 关心是可以练的</strong>
+<br><sub>把关心拆成可以练习的行为：安慰、拒绝、分歧、道歉等六个场景的情境练习课程原型，附 82 条证据登记表与研究方案；教学效果尚未验证。</sub>
+<br><br><a href="https://wulinjun007.github.io/lianxiai/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/lianxiai">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

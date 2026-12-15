@@ -1010,5 +1010,16 @@
     "final_url": "https://wulinjun007.github.io/income-decision-site/prototype/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:32:22+00:00"
+  },
+  {
+    "name": "lianxiai",
+    "site_url": "https://wulinjun007.github.io/lianxiai/",
+    "repo_url": "https://github.com/wulinjun007/lianxiai",
+    "description": "把关心拆成可以练习的行为：安慰、拒绝、分歧、道歉等六个场景的情境练习课程原型，附 82 条证据登记表与研究方案；教学效果尚未验证。",
+    "title": "练习室",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/lianxiai/prototype/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:41:49+00:00"
   }
 ]
