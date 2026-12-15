@@ -234,7 +234,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/design-spec-atlas/"><img src="assets/design-spec-atlas.webp" width="100%" alt="设计规范可视化工作台 网站首页截图"></a>
 <br><strong>设计规范可视化工作台</strong>
-<br><sub>网站设计规范可视化工作台 · 293 份设计规范可检索图谱（真实原文渲染+全文检索+对比台）</sub>
+<br><sub>网站设计规范图谱 · 614 份规范（原库 + AI 产品站 + App 官网/详情页），首页实拍 + 自动提取色板、字阶、圆角与背景质感</sub>
 <br><br><a href="https://wulinjun007.github.io/design-spec-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/design-spec-atlas">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">

@@ -83,7 +83,7 @@ window.SITES = [
   {
     "name": "design-spec-atlas",
     "title": "设计规范可视化工作台",
-    "description": "网站设计规范可视化工作台 · 293 份设计规范可检索图谱（真实原文渲染+全文检索+对比台）",
+    "description": "网站设计规范图谱 · 614 份规范（原库 + AI 产品站 + App 官网/详情页），首页实拍 + 自动提取色板、字阶、圆角与背景质感",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-spec-atlas/",
     "repo": "https://github.com/wulinjun007/design-spec-atlas",
