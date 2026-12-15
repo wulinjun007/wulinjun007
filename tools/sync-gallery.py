@@ -1,7 +1,15 @@
-import json,html
+import json,html,hashlib,re
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]; items=json.loads((root/'site-data.json').read_text())
 (root/'sites.js').write_text('window.SITES = '+json.dumps(items,ensure_ascii=False,indent=2)+';\n')
+# Refresh generated data after sync without requiring a manual browser-cache clear.
+index = root/'index.html'
+markup = index.read_text()
+for asset in ('sites.js','app.js'):
+ digest = hashlib.sha256((root/asset).read_bytes()).hexdigest()[:12]
+ markup = re.sub(r'src="'+re.escape(asset)+r'(?:\?v=[^"]*)?"', 'src="'+asset+'?v='+digest+'"', markup)
+index.write_text(markup)
+
 sections=['游戏交互与作品集','智能座舱与 HMI','设计与创意工具','AI 与工作流','商业与职业研究','生活与知识探索']
 e=html.escape
 out=['<div align="center">','', '# 你好，我是吴林骏', '', '游戏交互 · 智能座舱 · 设计研究 · 创意实践', '', '用首页截图与项目图解，找到一个值得探索的想法。', '', '**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**', '', f'<sub>收录 {len(items)} 个可访问的网站 · 截图采集于 2026 年 12 月</sub>', '', '</div>', '', '---', '', '### 选择感兴趣的方向', '', '　·　'.join(f'[{s}](#{["游戏交互与作品集","智能座舱与-hmi","设计与创意工具","ai-与工作流","商业与职业研究","生活与知识探索"][i]})' for i,s in enumerate(sections)), '']
