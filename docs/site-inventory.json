@@ -911,5 +911,16 @@
     "checked_at_utc": "2026-12-15T16:06:20+00:00",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/ludos/"
+  },
+  {
+    "name": "embodied-atlas",
+    "site_url": "https://wulinjun007.github.io/embodied-atlas/",
+    "repo_url": "https://github.com/wulinjun007/embodied-atlas",
+    "description": "全球具身智能 58 个实体、165 条一手来源，20 个本地/远程多智能体工作台的四维评分与试跑",
+    "title": "具身智能图谱",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/embodied-atlas/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:06:35+00:00"
   }
 ]

@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 82 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 83 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -472,6 +472,16 @@
 <br><sub>优秀机器人产品方案工程师的知识库：价值公式、成长阶梯、20 个工作台核验与 LangGraph 三路径实测</sub>
 <br><br><a href="https://wulinjun007.github.io/robotics-solution-fieldbook/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-solution-fieldbook">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/embodied-atlas/"><img src="assets/embodied-atlas.webp" width="100%" alt="具身智能图谱 网站首页截图"></a>
+<br><strong>具身智能图谱</strong>
+<br><sub>全球具身智能 58 个实体、165 条一手来源，20 个本地/远程多智能体工作台的四维评分与试跑</sub>
+<br><br><a href="https://wulinjun007.github.io/embodied-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/embodied-atlas">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

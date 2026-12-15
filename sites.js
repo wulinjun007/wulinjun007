@@ -189,6 +189,15 @@ window.SITES = [
     "image": "robotics-solution-fieldbook.webp"
   },
   {
+    "name": "embodied-atlas",
+    "title": "具身智能图谱",
+    "description": "全球具身智能 58 个实体、165 条一手来源，20 个本地/远程多智能体工作台的四维评分与试跑",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/embodied-atlas/",
+    "repo": "https://github.com/wulinjun007/embodied-atlas",
+    "image": "embodied-atlas.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",
