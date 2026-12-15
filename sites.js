@@ -853,5 +853,15 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
     "repo": "https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas",
     "image": "xuguang-story-atlas.webp"
+  },
+  {
+    "name": "creator-research-atlas",
+    "title": "创作研究地图",
+    "description": "自媒体选题研究、全球平台、开源工具与证据方法。封面为站内 AI 生成的场景示意图。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/",
+    "repo": "https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas",
+    "image": "creator-research-atlas.webp",
+    "image_alt": "创作研究地图：站内 AI 生成的创作场景示意图"
   }
 ];

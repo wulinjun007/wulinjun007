@@ -12,7 +12,7 @@ for cat in sections:
   chunk=group[start:start+2]
   out += ['<table><tr>']
   for x in chunk:
-   out += ['<td width="50%" valign="top">',f'<a href="{e(x["url"],quote=True)}"><img src="assets/{e(x["image"],quote=True)}" width="100%" alt="{e(x["title"],quote=True)} 网站首页截图"></a>',f'<br><strong>{e(x["title"])}</strong>',f'<br><sub>{e(x["description"])}</sub>',f'<br><br><a href="{e(x["url"],quote=True)}">访问网站 ↗</a>　·　<a href="{e(x["repo"],quote=True)}">查看仓库 ↗</a>','</td>']
+   out += ['<td width="50%" valign="top">',f'<a href="{e(x["url"],quote=True)}"><img src="assets/{e(x["image"],quote=True)}" width="100%" alt="{e(x.get("image_alt", x["title"] + " 网站首页截图"),quote=True)}"></a>',f'<br><strong>{e(x["title"])}</strong>',f'<br><sub>{e(x["description"])}</sub>',f'<br><br><a href="{e(x["url"],quote=True)}">访问网站 ↗</a>　·　<a href="{e(x["repo"],quote=True)}">查看仓库 ↗</a>','</td>']
   if len(chunk)==1:out += ['<td width="50%"></td>']
   out += ['</tr></table>','']
 out += ['---','','<div align="center">网站截图反映采集时的首页，项目内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>','']

@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 95 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 96 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -527,6 +527,16 @@
 <br><sub>老年医疗 × AI 工作台：虚构病例的用药审查，20 个工作台的取证排名、10 条挂原文的金标准、本地三路径实测与断点恢复</sub>
 <br><br><a href="https://wulinjun007.github.io/geriatric-ai-workbench/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/geriatric-ai-workbench">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/"><img src="assets/creator-research-atlas.webp" width="100%" alt="创作研究地图：站内 AI 生成的创作场景示意图"></a>
+<br><strong>创作研究地图</strong>
+<br><sub>自媒体选题研究、全球平台、开源工具与证据方法。封面为站内 AI 生成的场景示意图。</sub>
+<br><br><a href="https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

@@ -9,7 +9,7 @@
   function card(site) {
     const article = el('article', 'card');
     const imageLink = link(site.url, '', 'image-link'); imageLink.setAttribute('aria-label', `打开 ${site.title} 网站`);
-    const img = document.createElement('img'); img.src = `assets/${site.image}`; img.alt = `${site.title} 网站首页截图`; img.loading = 'lazy'; img.width = 800; img.height = 500; imageLink.append(img);
+    const img = document.createElement('img'); img.src = `assets/${site.image}`; img.alt = site.image_alt || `${site.title} 网站首页截图`; img.loading = 'lazy'; img.width = 800; img.height = 500; imageLink.append(img);
     const content = el('div', 'card-content'); content.append(el('span', 'card-category', site.category));
     const heading = el('h3'); heading.append(link(site.url, site.title)); content.append(heading, el('p', 'description', site.description));
     const links = el('div', 'card-links'); links.append(link(site.url, '访问网站 ↗'), link(site.repo, '查看仓库 ↗')); content.append(links); article.append(imageLink, content); return article;
