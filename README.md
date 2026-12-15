@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 76 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 77 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -436,7 +436,12 @@
 <br><sub>部署连通测试</sub>
 <br><br><a href="https://wulinjun007.github.io/deployment-smoke-20261002/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/deployment-smoke-20261002">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/agent-workbench-atlas/"><img src="assets/agent-workbench-atlas.webp" width="100%" alt="工作台解剖 网站首页截图"></a>
+<br><strong>工作台解剖</strong>
+<br><sub>20 个可运行的多智能体工作台：评分位置图、机制图解、超时恢复与人工退回实测，附 HMI 设计知识库</sub>
+<br><br><a href="https://wulinjun007.github.io/agent-workbench-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-workbench-atlas">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

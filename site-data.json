@@ -162,6 +162,15 @@
     "image": "deployment-smoke-20261002.webp"
   },
   {
+    "name": "agent-workbench-atlas",
+    "title": "工作台解剖",
+    "description": "20 个可运行的多智能体工作台：评分位置图、机制图解、超时恢复与人工退回实测，附 HMI 设计知识库",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/agent-workbench-atlas/",
+    "repo": "https://github.com/wulinjun007/agent-workbench-atlas",
+    "image": "agent-workbench-atlas.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",
