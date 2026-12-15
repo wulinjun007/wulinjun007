@@ -600,5 +600,12 @@
     "status": 200,
     "title": "全球机器人图谱 · 12 个场景，76 家公司",
     "finalUrl": "https://wulinjun007.github.io/robotics-atlas/"
+  },
+  {
+    "name": "income-decision-site",
+    "url": "https://wulinjun007.github.io/income-decision-site/",
+    "status": 200,
+    "title": "收入决策站 · 原型 v0.1：这个副业或这单活，值不值得做",
+    "finalUrl": "https://wulinjun007.github.io/income-decision-site/prototype/"
   }
 ]

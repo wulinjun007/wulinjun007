@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 92 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 93 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -645,7 +645,12 @@
 <br><sub>充电网络：从一把枪到一张网，再到一门生意。国家能源局一手数据、OCPP 规范原文与 20 个 AI 工作台实测</sub>
 <br><br><a href="https://wulinjun007.github.io/charging-network-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/charging-network-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/income-decision-site/"><img src="assets/income-decision-site.webp" width="100%" alt="收入决策站 网站首页截图"></a>
+<br><strong>收入决策站</strong>
+<br><sub>收入决策站原型：赚钱路径、失败案例与思维模型，含接单测算器、先判断后揭晓的案例练习和逐条标注出处的证据台账（未经用户测试）</sub>
+<br><br><a href="https://wulinjun007.github.io/income-decision-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-decision-site">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

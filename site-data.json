@@ -826,5 +826,14 @@
     "url": "https://wulinjun007.github.io/robotics-atlas/",
     "repo": "https://github.com/wulinjun007/robotics-atlas",
     "image": "robotics-atlas.webp"
+  },
+  {
+    "name": "income-decision-site",
+    "title": "收入决策站",
+    "description": "收入决策站原型：赚钱路径、失败案例与思维模型，含接单测算器、先判断后揭晓的案例练习和逐条标注出处的证据台账（未经用户测试）",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/income-decision-site/",
+    "repo": "https://github.com/wulinjun007/income-decision-site",
+    "image": "income-decision-site.webp"
   }
 ]

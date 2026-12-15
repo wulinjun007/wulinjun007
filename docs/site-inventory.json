@@ -999,5 +999,16 @@
     "final_url": "https://wulinjun007.github.io/robotics-atlas/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:12:33+00:00"
+  },
+  {
+    "name": "income-decision-site",
+    "site_url": "https://wulinjun007.github.io/income-decision-site/",
+    "repo_url": "https://github.com/wulinjun007/income-decision-site",
+    "description": "收入决策站：赚钱路径、失败案例与思维模型的研究与产品方案，含可点击原型、证据台账与接单测算器（原型未经用户测试）",
+    "title": "收入决策站 · 原型 v0.1：这个副业或这单活，值不值得做",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/income-decision-site/prototype/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:32:22+00:00"
   }
 ]
