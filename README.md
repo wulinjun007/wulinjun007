@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 91 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 92 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -734,7 +734,12 @@
 <br><sub>老年文娱：2025 年人口公报原文、六个真实场景、适老化三个可测指标，加 20 个开源工作台核验</sub>
 <br><br><a href="https://wulinjun007.github.io/elder-culture/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/elder-culture">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/robotics-atlas/"><img src="assets/robotics-atlas.webp" width="100%" alt="全球机器人图谱 网站首页截图"></a>
+<br><strong>全球机器人图谱</strong>
+<br><sub>12 个场景域、76 家机器人公司：实机照片、机理图、成本模型与任务闭环</sub>
+<br><br><a href="https://wulinjun007.github.io/robotics-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-atlas">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

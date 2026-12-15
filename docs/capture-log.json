@@ -593,5 +593,12 @@
     "status": 200,
     "title": "充电网络 · 从一把枪到一张网，再到一门生意",
     "finalUrl": "https://wulinjun007.github.io/charging-network-atlas/"
+  },
+  {
+    "name": "robotics-atlas",
+    "url": "https://wulinjun007.github.io/robotics-atlas/",
+    "status": 200,
+    "title": "全球机器人图谱 · 12 个场景，76 家公司",
+    "finalUrl": "https://wulinjun007.github.io/robotics-atlas/"
   }
 ]

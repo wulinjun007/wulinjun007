@@ -817,5 +817,14 @@
     "url": "https://wulinjun007.github.io/amigaga/",
     "repo": "https://github.com/wulinjun007/amigaga",
     "image": "amigaga.webp"
+  },
+  {
+    "name": "robotics-atlas",
+    "title": "全球机器人图谱",
+    "description": "12 个场景域、76 家机器人公司：实机照片、机理图、成本模型与任务闭环",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/robotics-atlas/",
+    "repo": "https://github.com/wulinjun007/robotics-atlas",
+    "image": "robotics-atlas.webp"
   }
 ]

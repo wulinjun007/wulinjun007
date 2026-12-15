@@ -988,5 +988,16 @@
     "final_url": "https://wulinjun007.github.io/charging-network-atlas/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:11:35+00:00"
+  },
+  {
+    "name": "robotics-atlas",
+    "site_url": "https://wulinjun007.github.io/robotics-atlas/",
+    "repo_url": "https://github.com/wulinjun007/robotics-atlas",
+    "description": "全球机器人图谱：12 个场景域、76 家公司、实机照片与视频、成本模型与任务闭环",
+    "title": "全球机器人图谱 · 12 个场景，76 家公司",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/robotics-atlas/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:12:33+00:00"
   }
 ]
