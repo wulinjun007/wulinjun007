@@ -612,7 +612,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/stall-guide/"><img src="assets/stall-guide.webp" width="100%" alt="摆摊指南 网站首页截图"></a>
 <br><strong>摆摊指南</strong>
-<br><sub>摆摊指南 · 14 篇实战手册、六大洲 18 城市集案例、GitHub 项目与 7 个经营工具</sub>
+<br><sub>第一次摆摊，怎么选址、备货、算利润？用 7 个工具准备试卖，查阅 14 篇实战手册、六大洲 18 座城市的市集案例和 25 个 GitHub 项目。</sub>
 <br><br><a href="https://wulinjun007.github.io/stall-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/stall-guide">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">

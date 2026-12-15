@@ -299,7 +299,7 @@ window.SITES = [
   {
     "name": "stall-guide",
     "title": "摆摊指南",
-    "description": "摆摊指南 · 14 篇实战手册、六大洲 18 城市集案例、GitHub 项目与 7 个经营工具",
+    "description": "第一次摆摊，怎么选址、备货、算利润？用 7 个工具准备试卖，查阅 14 篇实战手册、六大洲 18 座城市的市集案例和 25 个 GitHub 项目。",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/stall-guide/",
     "repo": "https://github.com/wulinjun007/stall-guide",
