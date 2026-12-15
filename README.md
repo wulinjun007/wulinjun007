@@ -6,6 +6,8 @@
 
 用首页截图与项目图解，找到一个值得探索的想法。
 
+**[新项目：远见 Pathwise｜把选择看清楚](https://wulinjun007.github.io/forward-decision/pathwise/)** · [项目代码与研究资料](https://github.com/wulinjun007/forward-decision/tree/main/pathwise)
+
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
 <sub>收录 101 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
@@ -195,7 +197,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/hmi-pattern-library/"><img src="assets/hmi-pattern-library.webp" width="100%" alt="HMI Atlas 网站首页截图"></a>
 <br><strong>HMI Atlas</strong>
-<br><sub>智能座舱交互模式库 · 80 条 HMI 模式、17 个 Agent 阶段、可交互充电状态与人工评审回放</sub>
+<br><sub>HMI Atlas · 智能座舱交互模式库，含 80 条 HMI 模式、17 个 AI Agent 阶段与全球参考资料</sub>
 <br><br><a href="https://wulinjun007.github.io/hmi-pattern-library/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/hmi-pattern-library">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
@@ -459,12 +461,6 @@
 </td>
 </tr></table>
 
-### 推荐入口：Focus AI Atlas
-
-一个面向个人总控的 AI 工作台：把注意力留给方向、关键决定与进度核对，其余工作拆给可管理、可验收、可恢复的 AI 角色。站内收录 5 个不同方向的 GitHub 项目、全球一手资料、能力对比、异常恢复边界与启动建议。
-
-**[打开 Focus AI Atlas](https://wulinjun007.github.io/agent-stack-50/focus-ai-atlas/)**　·　**[查看源码与研究记录](https://github.com/wulinjun007/agent-stack-50/tree/main/focus-ai-atlas)**
-
 <table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-video-business-lab/"><img src="assets/ai-video-business-lab.webp" width="100%" alt="AI 影像业务研究室 网站首页截图"></a>
@@ -569,148 +565,139 @@
 
 ## 商业与职业研究
 
-### 职图 Atlas · 全球职业能力地图
-
-搜索 132 个中文岗位案例，按岗位族、能力和企业付费结果筛选。可查看职业来源、比较岗位、下载作品练习任务书，并逐步查看 AI 工作台的审核与恢复示例。
-
-**[访问网站 ↗](https://wulinjun007.github.io/career-skill-atlas/)** · [查看源码 ↗](https://github.com/wulinjun007/career-skill-atlas)
-
-
-### 副业进化 · Sidepath Atlas
-
-比较 24 个副业方向的成长条件、能力要求与起步路线，查阅 41 个 GitHub 项目和 47 份全球参考；支持搜索、收藏及三方向对照。
-
-**[访问网站 ↗](https://wulinjun007.github.io/sidework-atlas/evolution/)** · [查看源码 ↗](https://github.com/wulinjun007/sidework-atlas/tree/main/evolution)
-
-
 <table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/forward-decision/pathwise/"><img src="assets/pathwise.webp" width="100%" alt="远见 Pathwise 决策工作台首页截图"></a>
+<br><strong>远见 Pathwise</strong>
+<br><sub>把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。</sub>
+<br><br><a href="https://wulinjun007.github.io/forward-decision/pathwise/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/forward-decision/tree/main/pathwise">查看仓库 ↗</a>
+</td>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/industry-product-lab/"><img src="assets/industry-product-lab.webp" width="100%" alt="产业产品实验室 网站首页截图"></a>
 <br><strong>产业产品实验室</strong>
 <br><sub>产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）</sub>
 <br><br><a href="https://wulinjun007.github.io/industry-product-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/industry-product-lab">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-opportunity-atlas/"><img src="assets/income-opportunity-atlas.webp" width="100%" alt="副业与收入机会图谱 网站首页截图"></a>
 <br><strong>副业与收入机会图谱</strong>
 <br><sub>从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。</sub>
 <br><br><a href="https://wulinjun007.github.io/income-opportunity-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-opportunity-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/fuye-atlas/"><img src="assets/fuye-atlas.webp" width="100%" alt="副业图谱 网站首页截图"></a>
 <br><strong>副业图谱</strong>
 <br><sub>副业图谱：60 个副业方向 × 83 个 GitHub 项目实测数据 × 9 组全球榜单。苹果风格单页，数据可重跑。</sub>
 <br><br><a href="https://wulinjun007.github.io/fuye-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/fuye-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/side-hustle-atlas/"><img src="assets/side-hustle-atlas.webp" width="100%" alt="副业图鉴 网站首页截图"></a>
 <br><strong>副业图鉴</strong>
 <br><sub>副业图鉴：19 份榜单、181 项副业逐条拆解，1950 条公开差评推出 11 个机会，46 个开源项目与五地数据</sub>
 <br><br><a href="https://wulinjun007.github.io/side-hustle-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/side-hustle-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidework-atlas/"><img src="assets/sidework-atlas.webp" width="100%" alt="副业图鉴 网站首页截图"></a>
 <br><strong>副业图鉴</strong>
 <br><sub>副业图鉴：以公开证据拆解互联网经营、真实案例、成败边界与全球开源工具。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidework-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidework-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/forward-decision/"><img src="assets/forward-decision.webp" width="100%" alt="向前 Forward 网站首页截图"></a>
 <br><strong>向前 Forward</strong>
 <br><sub>向前 Forward：用证据梳理收入与人生选择。路线取舍、现金情景、行动验证与全球一手来源。</sub>
 <br><br><a href="https://wulinjun007.github.io/forward-decision/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/forward-decision">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-research/"><img src="assets/income-research.webp" width="100%" alt="增收路径研究 网站首页截图"></a>
 <br><strong>增收路径研究</strong>
 <br><sub>增收路径研究：20 个线下门店盈利机制、8 个案例账本、失败率分母与可重算经营测算器（证据分级）</sub>
 <br><br><a href="https://wulinjun007.github.io/income-research/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-research">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/local-value-atlas/"><img src="assets/local-value-atlas.webp" width="100%" alt="实益 网站首页截图"></a>
 <br><strong>实益</strong>
 <br><sub>给二三线城市的门店、小微企业和接单人。比较 13 种场景，测算报价，看看 6 条清洗咨询该回哪两条。</sub>
 <br><br><a href="https://wulinjun007.github.io/local-value-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/local-value-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/stall-guide/"><img src="assets/stall-guide.webp" width="100%" alt="摆摊指南 网站首页截图"></a>
 <br><strong>摆摊指南</strong>
 <br><sub>第一次摆摊，怎么选址、备货、算利润？用 7 个工具准备试卖，查阅 14 篇实战手册、六大洲 18 座城市的市集案例和 25 个 GitHub 项目。</sub>
 <br><br><a href="https://wulinjun007.github.io/stall-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/stall-guide">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/business-exit-archive/"><img src="assets/business-exit-archive.webp" width="100%" alt="经营退出档案 网站首页截图"></a>
 <br><strong>经营退出档案</strong>
 <br><sub>经营退出档案：可核查的餐饮倒闭记录、倒闭统计、失败原因拆解与全球参照，附 20 秒可视化短片</sub>
 <br><br><a href="https://wulinjun007.github.io/business-exit-archive/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/business-exit-archive">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/industry-problem-atlas/"><img src="assets/industry-problem-atlas.webp" width="100%" alt="行业问题地图 网站首页截图"></a>
 <br><strong>行业问题地图</strong>
 <br><sub>行业问题地图 · 重庆33618十八新星产业的问题空间拆解</sub>
 <br><br><a href="https://wulinjun007.github.io/industry-problem-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/industry-problem-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/who-pays/"><img src="assets/who-pays.webp" width="100%" alt="谁在付款 网站首页截图"></a>
 <br><strong>谁在付款</strong>
 <br><sub>谁在付款 — 互联网个体经营者研究：10 种变现模式、17 个深拆案例、3 个可启动机会，全部标注证据等级</sub>
 <br><br><a href="https://wulinjun007.github.io/who-pays/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/who-pays">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/problem-economy/"><img src="assets/problem-economy.webp" width="100%" alt="赚钱，是解决问题 网站首页截图"></a>
 <br><strong>赚钱，是解决问题</strong>
 <br><sub>赚钱，是解决问题 — 一份关于问题、价值与不确定性的科学手册</sub>
 <br><br><a href="https://wulinjun007.github.io/problem-economy/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/problem-economy">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/qilue-survey-site/"><img src="assets/qilue-survey-site.webp" width="100%" alt="重庆奇略测绘有限公司 网站首页截图"></a>
 <br><strong>重庆奇略测绘有限公司</strong>
 <br><sub>重庆奇略测绘官网 · PRD V1.0 实现（LightVela 设计语言）</sub>
 <br><br><a href="https://wulinjun007.github.io/qilue-survey-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/qilue-survey-site">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/charging-network-atlas/"><img src="assets/charging-network-atlas.webp" width="100%" alt="充电网络 网站首页截图"></a>
 <br><strong>充电网络</strong>
 <br><sub>充电网络：从一把枪到一张网，再到一门生意。国家能源局一手数据、OCPP 规范原文与 20 个 AI 工作台实测</sub>
 <br><br><a href="https://wulinjun007.github.io/charging-network-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/charging-network-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-decision-site/"><img src="assets/income-decision-site.webp" width="100%" alt="收入决策站 网站首页截图"></a>
 <br><strong>收入决策站</strong>
 <br><sub>收入决策站原型：赚钱路径、失败案例与思维模型，含接单测算器、先判断后揭晓的案例练习和逐条标注出处的证据台账（未经用户测试）</sub>
 <br><br><a href="https://wulinjun007.github.io/income-decision-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-decision-site">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/"><img src="assets/xuguang-story-atlas.webp" width="100%" alt="叙光 · 小说推文与短剧推广变现地图 网站首页截图"></a>
 <br><strong>叙光 · 小说推文与短剧推广变现地图</strong>
 <br><sub>比较 40 种变现方式，看一段小说怎样拆成 20 秒分镜，试算接单成本，查阅 20 个 GitHub 工作流。</sub>
 <br><br><a href="https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
 </tr></table>
 
 ---
@@ -825,11 +812,3 @@
 ---
 
 <div align="center">网站截图反映采集时的首页，项目图解另有标注；内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>
-
-
-### 漫像 Portrait Lab
-
-照片导入、漫画头像风格预览与效果对比实验。
-
-[访问网站](https://wulinjun007.github.io/portrait-lab/) · [查看源码](https://github.com/wulinjun007/portrait-lab)
-

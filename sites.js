@@ -1,5 +1,15 @@
 window.SITES = [
   {
+    "name": "pathwise",
+    "title": "远见 Pathwise",
+    "description": "把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/forward-decision/pathwise/",
+    "repo": "https://github.com/wulinjun007/forward-decision/tree/main/pathwise",
+    "image": "pathwise.webp",
+    "image_alt": "远见 Pathwise 决策工作台首页截图"
+  },
+  {
     "name": "portfolio-room",
     "title": "互动房间作品集",
     "description": "吴林骏的互动房间作品集",
@@ -232,15 +242,6 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/industry-product-lab/",
     "repo": "https://github.com/wulinjun007/industry-product-lab",
     "image": "industry-product-lab.webp"
-  },
-  {
-    "name": "career-skill-atlas",
-    "title": "职图 Atlas · 全球职业能力地图",
-    "description": "搜索 132 个中文岗位案例，按岗位族、能力和企业付费结果筛选，查看来源与作品练习。",
-    "category": "商业与职业研究",
-    "url": "https://wulinjun007.github.io/career-skill-atlas/",
-    "repo": "https://github.com/wulinjun007/career-skill-atlas",
-    "image": "career-skill-atlas.webp"
   },
   {
     "name": "income-opportunity-atlas",
