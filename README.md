@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 90 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 91 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -382,17 +382,27 @@
 
 <table><tr>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/age-friendly-atlas/"><img src="assets/age-friendly-atlas.webp" width="100%" alt="适老化产品手册 网站首页截图"></a>
+<br><strong>适老化产品手册</strong>
+<br><sub>适老化产品手册：调到 72 岁再看你做的页面。可调年龄与手抖的模拟器、对比度计算器、四份标准逐条对照、十个最常见的坑与出处；另附 20 个自动化工作台选型与方法自检</sub>
+<br><br><a href="https://wulinjun007.github.io/age-friendly-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/age-friendly-atlas">查看仓库 ↗</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/amigaga-tech/"><img src="assets/amigaga-tech.webp" width="100%" alt="阿米嘎嘎 AMIGAGA 网站首页截图"></a>
 <br><strong>阿米嘎嘎 AMIGAGA</strong>
 <br><sub>让机器人走进真实世界 · 单文件静态官网：13 款机器人产品目录、开放开发平台与 AI 实验方案</sub>
 <br><br><a href="https://wulinjun007.github.io/amigaga-tech/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/amigaga-tech">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/amigaga/"><img src="assets/amigaga.webp" width="100%" alt="阿米嘎嘎 AMIGAGA 官网 网站首页截图"></a>
 <br><strong>阿米嘎嘎 AMIGAGA 官网</strong>
 <br><sub>深圳阿米嘎嘎科技有限公司官网：智能机器人与感知控制领航者，产品矩阵、实验方案仿真、研发实力与行业赋能，含五套官网设计方案与具身智能现场方案中心</sub>
 <br><br><a href="https://wulinjun007.github.io/amigaga/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/amigaga">查看仓库 ↗</a>
 </td>
+<td width="50%"></td>
 </tr></table>
 
 ---
