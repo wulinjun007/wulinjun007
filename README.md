@@ -811,3 +811,11 @@
 ---
 
 <div align="center">网站截图反映采集时的首页，项目图解另有标注；内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>
+
+
+### 漫像 Portrait Lab
+
+照片导入、漫画头像风格预览与效果对比实验。
+
+[访问网站](https://wulinjun007.github.io/portrait-lab/) · [查看源码](https://github.com/wulinjun007/portrait-lab)
+
