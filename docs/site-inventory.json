@@ -421,12 +421,12 @@
     "name": "income-opportunity-atlas",
     "site_url": "https://wulinjun007.github.io/income-opportunity-atlas/",
     "repo_url": "https://github.com/wulinjun007/income-opportunity-atlas",
-    "description": "Evidence-led side hustle and income opportunity atlas",
-    "title": "副业与收入机会图谱 · Opportunity Atlas",
+    "description": "从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。",
+    "title": "副业机会图谱 · 从第一笔试单开始",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/income-opportunity-atlas/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-13T09:30:49.803298+00:00"
+    "checked_at_utc": "2026-12-15T16:55:35.438116+00:00"
   },
   {
     "name": "income-research",

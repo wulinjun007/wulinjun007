@@ -553,7 +553,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-opportunity-atlas/"><img src="assets/income-opportunity-atlas.webp" width="100%" alt="副业与收入机会图谱 网站首页截图"></a>
 <br><strong>副业与收入机会图谱</strong>
-<br><sub>Evidence-led side hustle and income opportunity atlas</sub>
+<br><sub>从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。</sub>
 <br><br><a href="https://wulinjun007.github.io/income-opportunity-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-opportunity-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>

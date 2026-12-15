@@ -236,7 +236,7 @@ window.SITES = [
   {
     "name": "income-opportunity-atlas",
     "title": "副业与收入机会图谱",
-    "description": "Evidence-led side hustle and income opportunity atlas",
+    "description": "从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-opportunity-atlas/",
     "repo": "https://github.com/wulinjun007/income-opportunity-atlas",
