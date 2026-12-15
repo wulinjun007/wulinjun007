@@ -207,6 +207,15 @@
     "image": "rehab-device-workbench.webp"
   },
   {
+    "name": "care-workbench-atlas",
+    "title": "照护流水线",
+    "description": "养老服务 AI 工作台选型 · 20 个工作台的证据、三路径演示与本机试跑",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/care-workbench-atlas/",
+    "repo": "https://github.com/wulinjun007/care-workbench-atlas",
+    "image": "care-workbench-atlas.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",

@@ -579,5 +579,12 @@
     "status": 200,
     "title": "老年文娱 — 3.23 亿人的下午",
     "finalUrl": "https://wulinjun007.github.io/elder-culture/"
+  },
+  {
+    "name": "care-workbench-atlas",
+    "url": "https://wulinjun007.github.io/care-workbench-atlas/",
+    "status": 200,
+    "title": "照护流水线：20 个可运行工作台的选型与实测",
+    "finalUrl": "https://wulinjun007.github.io/care-workbench-atlas/"
   }
 ]

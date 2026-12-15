@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 87 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 88 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -502,6 +502,16 @@
 <br><sub>以一次上肢康复训练处方为样题：GitHub 上 20 个自动化工作流的核验与排名、本地实测的生成·核对·超时回退·人工退回三条路径、两篇 Cochrane 的效应量与七个第一性原理问题</sub>
 <br><br><a href="https://wulinjun007.github.io/rehab-device-workbench/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/rehab-device-workbench">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/care-workbench-atlas/"><img src="assets/care-workbench-atlas.webp" width="100%" alt="照护流水线 网站首页截图"></a>
+<br><strong>照护流水线</strong>
+<br><sub>养老服务 AI 工作台选型 · 20 个工作台的证据、三路径演示与本机试跑</sub>
+<br><br><a href="https://wulinjun007.github.io/care-workbench-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/care-workbench-atlas">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---
