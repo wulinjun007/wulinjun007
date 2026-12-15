@@ -195,7 +195,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/hmi-pattern-library/"><img src="assets/hmi-pattern-library.webp" width="100%" alt="HMI Atlas 网站首页截图"></a>
 <br><strong>HMI Atlas</strong>
-<br><sub>HMI Atlas · 智能座舱交互模式库，含 80 条 HMI 模式、17 个 AI Agent 阶段与全球参考资料</sub>
+<br><sub>智能座舱交互模式库 · 80 条 HMI 模式、17 个 Agent 阶段、可交互充电状态与人工评审回放</sub>
 <br><br><a href="https://wulinjun007.github.io/hmi-pattern-library/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/hmi-pattern-library">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
