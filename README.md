@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 85 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 86 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -155,6 +155,16 @@
 <br><sub>64 个玩法机制、六层结构、组合反应堆与五平台榜单；出处和数字逐条标注核验状态</sub>
 <br><br><a href="https://wulinjun007.github.io/ludos/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ludos">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/social-casino-teardown/"><img src="assets/social-casino-teardown.webp" width="100%" alt="休闲博彩拆解 网站首页截图"></a>
+<br><strong>休闲博彩拆解</strong>
+<br><sub>休闲博彩拆解 · 10 款游戏 × 9 个模型 × 42 个维度的痛点与策略，430 个判断逐格标注证据等级</sub>
+<br><br><a href="https://wulinjun007.github.io/social-casino-teardown/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/social-casino-teardown">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

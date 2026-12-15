@@ -486,6 +486,15 @@
     "image": "ludos.webp"
   },
   {
+    "name": "social-casino-teardown",
+    "title": "休闲博彩拆解",
+    "description": "休闲博彩拆解 · 10 款游戏 × 9 个模型 × 42 个维度的痛点与策略，430 个判断逐格标注证据等级",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/social-casino-teardown/",
+    "repo": "https://github.com/wulinjun007/social-casino-teardown",
+    "image": "social-casino-teardown.webp"
+  },
+  {
     "name": "life-needs",
     "title": "人生需求地图",
     "description": "人生需求地图 · 从婴幼儿到晚年，用 51 个生活问题理解五种需求。",
