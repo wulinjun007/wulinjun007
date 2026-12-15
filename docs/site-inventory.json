@@ -889,5 +889,16 @@
     "final_url": "https://wulinjun007.github.io/life-fears/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:05:54.698741+00:00"
+  },
+  {
+    "name": "robotics-solution-fieldbook",
+    "site_url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
+    "repo_url": "https://github.com/wulinjun007/robotics-solution-fieldbook",
+    "description": "方案现场：优秀机器人产品方案工程师知识库，含 20 个工作台核验与 LangGraph 三路径实测",
+    "title": "方案现场 — 优秀机器人产品方案工程师的知识库",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-16T00:30:00+00:00"
   }
 ]

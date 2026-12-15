@@ -544,5 +544,12 @@
     "status": 200,
     "title": "序衡 ORDO｜让物料按时抵达",
     "finalUrl": "https://wulinjun007.github.io/ordo-robotics/"
+  },
+  {
+    "name": "robotics-solution-fieldbook",
+    "url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
+    "status": 200,
+    "title": "方案现场 — 优秀机器人产品方案工程师的知识库",
+    "finalUrl": "https://wulinjun007.github.io/robotics-solution-fieldbook/"
   }
 ]

@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 80 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 81 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -461,7 +461,12 @@
 <br><sub>20 个可运行的多智能体工作台：评分位置图、机制图解、超时恢复与人工退回实测，附 HMI 设计知识库</sub>
 <br><br><a href="https://wulinjun007.github.io/agent-workbench-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-workbench-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/robotics-solution-fieldbook/"><img src="assets/robotics-solution-fieldbook.webp" width="100%" alt="方案现场 · 机器人方案知识库 网站首页截图"></a>
+<br><strong>方案现场 · 机器人方案知识库</strong>
+<br><sub>优秀机器人产品方案工程师的知识库：价值公式、成长阶梯、20 个工作台核验与 LangGraph 三路径实测</sub>
+<br><br><a href="https://wulinjun007.github.io/robotics-solution-fieldbook/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-solution-fieldbook">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

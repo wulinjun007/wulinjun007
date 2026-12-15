@@ -180,6 +180,15 @@
     "image": "agent-workbench-atlas.webp"
   },
   {
+    "name": "robotics-solution-fieldbook",
+    "title": "方案现场 · 机器人方案知识库",
+    "description": "优秀机器人产品方案工程师的知识库：价值公式、成长阶梯、20 个工作台核验与 LangGraph 三路径实测",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
+    "repo": "https://github.com/wulinjun007/robotics-solution-fieldbook",
+    "image": "robotics-solution-fieldbook.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",
