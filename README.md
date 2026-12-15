@@ -578,7 +578,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/business-exit-archive/"><img src="assets/business-exit-archive.webp" width="100%" alt="经营退出档案 网站首页截图"></a>
 <br><strong>经营退出档案</strong>
-<br><sub>经营退出档案：可核查的餐饮倒闭记录、倒闭统计与失败原因拆解（静态站点）</sub>
+<br><sub>经营退出档案：可核查的餐饮倒闭记录、倒闭统计、失败原因拆解与全球参照，附 20 秒可视化短片</sub>
 <br><br><a href="https://wulinjun007.github.io/business-exit-archive/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/business-exit-archive">查看仓库 ↗</a>
 </td>
 </tr></table>

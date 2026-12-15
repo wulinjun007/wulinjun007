@@ -290,7 +290,7 @@
   {
     "name": "business-exit-archive",
     "title": "经营退出档案",
-    "description": "经营退出档案：可核查的餐饮倒闭记录、倒闭统计与失败原因拆解（静态站点）",
+    "description": "经营退出档案：可核查的餐饮倒闭记录、倒闭统计、失败原因拆解与全球参照，附 20 秒可视化短片",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/business-exit-archive/",
     "repo": "https://github.com/wulinjun007/business-exit-archive",
