@@ -90,6 +90,15 @@ window.SITES = [
     "image": "design-spec-atlas.webp"
   },
   {
+    "name": "robotics-solution-fieldwork",
+    "title": "现场之间",
+    "description": "机器人产品方案工程师工作底稿：付费价值公式、20 个 GitHub 自动化工作台实测、三条恢复路径与 5 套验证方案",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/robotics-solution-fieldwork/",
+    "repo": "https://github.com/wulinjun007/robotics-solution-fieldwork",
+    "image": "robotics-solution-fieldwork.webp"
+  },
+  {
     "name": "ai-ux-workflow-atlas",
     "title": "AI UX Atlas",
     "description": "AI UX Atlas：交互设计工作流图谱。包含八职责、任务模型路由、GitHub 开源研究、全球一手资料与合成状态演练。",
