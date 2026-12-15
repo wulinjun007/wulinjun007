@@ -569,6 +569,13 @@
 
 ## 商业与职业研究
 
+### 副业进化 · Sidepath Atlas
+
+比较 24 个副业方向的成长条件、能力要求与起步路线，查阅 41 个 GitHub 项目和 47 份全球参考；支持搜索、收藏及三方向对照。
+
+**[访问网站 ↗](https://wulinjun007.github.io/sidework-atlas/evolution/)** · [查看源码 ↗](https://github.com/wulinjun007/sidework-atlas/tree/main/evolution)
+
+
 <table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/industry-product-lab/"><img src="assets/industry-product-lab.webp" width="100%" alt="产业产品实验室 网站首页截图"></a>
