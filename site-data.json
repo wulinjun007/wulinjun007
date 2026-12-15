@@ -844,5 +844,14 @@
     "url": "https://wulinjun007.github.io/lianxiai/",
     "repo": "https://github.com/wulinjun007/lianxiai",
     "image": "lianxiai.webp"
+  },
+  {
+    "name": "xuguang-story-atlas",
+    "title": "叙光 · 小说推文与短剧推广变现地图",
+    "description": "比较 40 种变现方式，看一段小说怎样拆成 20 秒分镜，试算接单成本，查阅 20 个 GitHub 工作流。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
+    "repo": "https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas",
+    "image": "xuguang-story-atlas.webp"
   }
 ]

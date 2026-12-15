@@ -614,5 +614,12 @@
     "status": 200,
     "title": "练习室",
     "finalUrl": "https://wulinjun007.github.io/lianxiai/prototype/"
+  },
+  {
+    "name": "xuguang-story-atlas",
+    "url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
+    "status": 200,
+    "title": "叙光 · 小说推文与短剧推广变现地图",
+    "finalUrl": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/"
   }
 ]

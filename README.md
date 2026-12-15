@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 94 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 95 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -651,6 +651,16 @@
 <br><sub>收入决策站原型：赚钱路径、失败案例与思维模型，含接单测算器、先判断后揭晓的案例练习和逐条标注出处的证据台账（未经用户测试）</sub>
 <br><br><a href="https://wulinjun007.github.io/income-decision-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-decision-site">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/"><img src="assets/xuguang-story-atlas.webp" width="100%" alt="叙光 · 小说推文与短剧推广变现地图 网站首页截图"></a>
+<br><strong>叙光 · 小说推文与短剧推广变现地图</strong>
+<br><sub>比较 40 种变现方式，看一段小说怎样拆成 20 秒分镜，试算接单成本，查阅 20 个 GitHub 工作流。</sub>
+<br><br><a href="https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

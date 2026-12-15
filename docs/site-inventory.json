@@ -1021,5 +1021,16 @@
     "final_url": "https://wulinjun007.github.io/lianxiai/prototype/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:41:49+00:00"
+  },
+  {
+    "name": "xuguang-story-atlas",
+    "site_url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
+    "repo_url": "https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas",
+    "description": "比较 40 种变现方式，看一段小说怎样拆成 20 秒分镜，试算接单成本，查阅 20 个 GitHub 工作流。",
+    "title": "叙光 · 小说推文与短剧推广变现地图",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:52:38Z"
   }
 ]
