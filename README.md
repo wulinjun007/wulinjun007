@@ -245,8 +245,8 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/design-atlas/"><img src="assets/design-atlas.webp" width="100%" alt="Design Atlas 网站首页截图"></a>
 <br><strong>Design Atlas</strong>
-<br><sub>A curated portfolio and design-reference atlas with global examples and GitHub research</sub>
-<br><br><a href="https://wulinjun007.github.io/design-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/design-atlas">查看仓库 ↗</a>
+<br><sub>设计灵感库：100 条全球作品集、UI/UX、游戏交互、汽车 HMI、设计系统与 GitHub 研究资源</sub>
+<br><br><a href="https://wulinjun007.github.io/design-atlas/">访问网站 ↗</a>　·　<a href="https://wulinjun007.github.io/design-atlas/folio-index/">Folio Index ↗</a>　·　<a href="https://github.com/wulinjun007/design-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>
 
