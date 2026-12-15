@@ -890,5 +890,15 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/game-interaction-atlas/",
     "repo": "https://github.com/wulinjun007/game-interaction-atlas",
     "image": "game-interaction-atlas.webp"
+  },
+  {
+    "name": "folio-index",
+    "title": "Folio Index · 作品集索引",
+    "description": "游戏、互联网、制造业、汽车 HMI 的431条阶段记录，含20个AI工作流、50个设计参考和试跑证据。图为项目机制图。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/design-atlas/folio-index/",
+    "repo": "https://github.com/wulinjun007/design-atlas/tree/main/folio-index",
+    "image": "folio-index.png",
+    "image_alt": "Folio Index作品集索引：本地工作流证据与恢复机制图，非首页截图"
   }
 ];

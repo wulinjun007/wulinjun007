@@ -4,11 +4,11 @@
 
 游戏交互 · 智能座舱 · 设计研究 · 创意实践
 
-用一张首页截图，找到一个值得探索的想法。
+用首页截图与项目图解，找到一个值得探索的想法。
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 99 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 100 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -415,6 +415,16 @@
 </td>
 </tr></table>
 
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/design-atlas/folio-index/"><img src="assets/folio-index.png" width="100%" alt="Folio Index作品集索引：本地工作流证据与恢复机制图，非首页截图"></a>
+<br><strong>Folio Index · 作品集索引</strong>
+<br><sub>游戏、互联网、制造业、汽车 HMI 的431条阶段记录，含20个AI工作流、50个设计参考和试跑证据。图为项目机制图。</sub>
+<br><br><a href="https://wulinjun007.github.io/design-atlas/folio-index/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/design-atlas/tree/main/folio-index">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
+</tr></table>
+
 ---
 
 ## AI 与工作流
@@ -794,4 +804,4 @@
 
 ---
 
-<div align="center">网站截图反映采集时的首页，项目内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>
+<div align="center">网站截图反映采集时的首页，项目图解另有标注；内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "site": "https://wulinjun007.github.io/design-atlas/folio-index/",
+  "source": "https://github.com/wulinjun007/design-atlas/tree/main/folio-index",
+  "record_name": "folio-index",
+  "count_before": 99,
+  "count_after": 100,
+  "existing_entries_preserved": true,
+  "preview_kind": "本站原创项目机制图，非首页截图；imageAlt单列，其他条目保持默认截图说明",
+  "preview_sha256": "b067d16ba408c912cd82759bc23ce3f8f39644e83ec9da74c85015113bbfecb0",
+  "verification": "提交前本地检查；线上发布后另行核验"
+}
