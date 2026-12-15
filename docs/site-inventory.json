@@ -922,5 +922,16 @@
     "final_url": "https://wulinjun007.github.io/embodied-atlas/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-15T16:06:35+00:00"
+  },
+  {
+    "name": "rehab-device-workbench",
+    "site_url": "https://wulinjun007.github.io/rehab-device-workbench/",
+    "repo_url": "https://github.com/wulinjun007/rehab-device-workbench",
+    "description": "以一次上肢康复训练处方为样题：GitHub 上 20 个自动化工作流的核验与排名、本地实测的生成·核对·超时回退·人工退回三条路径、两篇 Cochrane 的效应量与七个第一性原理问题",
+    "title": "康复器械的 AI 工作流手册",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:07:04+00:00",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/rehab-device-workbench/"
   }
 ]

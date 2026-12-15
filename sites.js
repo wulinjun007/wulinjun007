@@ -198,6 +198,15 @@ window.SITES = [
     "image": "embodied-atlas.webp"
   },
   {
+    "name": "rehab-device-workbench",
+    "title": "康复器械的 AI 工作流手册",
+    "description": "以一次上肢康复训练处方为样题：GitHub 上 20 个自动化工作流的核验与排名、本地实测的生成·核对·超时回退·人工退回三条路径、两篇 Cochrane 的效应量与七个第一性原理问题",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/rehab-device-workbench/",
+    "repo": "https://github.com/wulinjun007/rehab-device-workbench",
+    "image": "rehab-device-workbench.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",

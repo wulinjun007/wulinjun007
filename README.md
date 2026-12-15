@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 83 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 84 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -481,7 +481,12 @@
 <br><sub>全球具身智能 58 个实体、165 条一手来源，20 个本地/远程多智能体工作台的四维评分与试跑</sub>
 <br><br><a href="https://wulinjun007.github.io/embodied-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/embodied-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/rehab-device-workbench/"><img src="assets/rehab-device-workbench.webp" width="100%" alt="康复器械的 AI 工作流手册 网站首页截图"></a>
+<br><strong>康复器械的 AI 工作流手册</strong>
+<br><sub>以一次上肢康复训练处方为样题：GitHub 上 20 个自动化工作流的核验与排名、本地实测的生成·核对·超时回退·人工退回三条路径、两篇 Cochrane 的效应量与七个第一性原理问题</sub>
+<br><br><a href="https://wulinjun007.github.io/rehab-device-workbench/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/rehab-device-workbench">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---
