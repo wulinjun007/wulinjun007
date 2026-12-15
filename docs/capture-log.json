@@ -537,5 +537,12 @@
     "status": 200,
     "title": "ZEEKR 9X — Experience Atelier",
     "finalUrl": "https://zeekr-9x-showroom.vercel.app/?mode=night"
+  },
+  {
+    "name": "ordo-robotics",
+    "url": "https://wulinjun007.github.io/ordo-robotics/",
+    "status": 200,
+    "title": "序衡 ORDO｜让物料按时抵达",
+    "finalUrl": "https://wulinjun007.github.io/ordo-robotics/"
   }
 ]

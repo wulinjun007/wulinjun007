@@ -867,5 +867,16 @@
     "checked_at_utc": "2026-12-13T09:30:49.803298+00:00",
     "status": 200,
     "final_url": "https://zeekr-9x-showroom.vercel.app"
+  },
+  {
+    "name": "ordo-robotics",
+    "site_url": "https://wulinjun007.github.io/ordo-robotics/",
+    "repo_url": "https://github.com/wulinjun007/ordo-robotics",
+    "description": "让物料按时抵达 · 线边物料配送机器人场景方案概念：现场约束、作业动画、投入回报测算与现场自查",
+    "title": "序衡 ORDO｜让物料按时抵达",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/ordo-robotics/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:04:19+00:00"
   }
 ]

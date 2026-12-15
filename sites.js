@@ -99,6 +99,15 @@ window.SITES = [
     "image": "robotics-solution-fieldwork.webp"
   },
   {
+    "name": "ordo-robotics",
+    "title": "序衡 ORDO",
+    "description": "让物料按时抵达 · 线边物料配送机器人场景方案概念：现场约束、作业动画、投入回报测算与现场自查",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/ordo-robotics/",
+    "repo": "https://github.com/wulinjun007/ordo-robotics",
+    "image": "ordo-robotics.webp"
+  },
+  {
     "name": "ai-ux-workflow-atlas",
     "title": "AI UX Atlas",
     "description": "AI UX Atlas：交互设计工作流图谱。包含八职责、任务模型路由、GitHub 开源研究、全球一手资料与合成状态演练。",

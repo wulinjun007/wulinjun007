@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 77 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 78 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -386,62 +386,72 @@
 
 <table><tr>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/ordo-robotics/"><img src="assets/ordo-robotics.webp" width="100%" alt="序衡 ORDO 网站首页截图"></a>
+<br><strong>序衡 ORDO</strong>
+<br><sub>让物料按时抵达 · 线边物料配送机器人场景方案概念：现场约束、作业动画、投入回报测算与现场自查</sub>
+<br><br><a href="https://wulinjun007.github.io/ordo-robotics/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ordo-robotics">查看仓库 ↗</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-ux-workflow-atlas/"><img src="assets/ai-ux-workflow-atlas.webp" width="100%" alt="AI UX Atlas 网站首页截图"></a>
 <br><strong>AI UX Atlas</strong>
 <br><sub>AI UX Atlas：交互设计工作流图谱。包含八职责、任务模型路由、GitHub 开源研究、全球一手资料与合成状态演练。</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-ux-workflow-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-ux-workflow-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-video-business-lab/"><img src="assets/ai-video-business-lab.webp" width="100%" alt="AI 影像业务研究室 网站首页截图"></a>
 <br><strong>AI 影像业务研究室</strong>
 <br><sub>AI 影像业务研究室</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-video-business-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-video-business-lab">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/agent-stack-50/"><img src="assets/agent-stack-50.webp" width="100%" alt="AgentStack 50 网站首页截图"></a>
 <br><strong>AgentStack 50</strong>
 <br><sub>AgentStack 50 · AI 工作流 × 智能体 × 部署 —— GitHub TOP50 工具栈年鉴</sub>
 <br><br><a href="https://wulinjun007.github.io/agent-stack-50/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-stack-50">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/narrative-os/"><img src="assets/narrative-os.webp" width="100%" alt="叙事 OS 网站首页截图"></a>
 <br><strong>叙事 OS</strong>
 <br><sub>叙事 OS ｜ 玄幻小说创作工作台、跨媒体案例与 GitHub 项目研究</sub>
 <br><br><a href="https://wulinjun007.github.io/narrative-os/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/narrative-os">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/knowledge-research-lab/"><img src="assets/knowledge-research-lab.webp" width="100%" alt="研习室 网站首页截图"></a>
 <br><strong>研习室</strong>
 <br><sub>研习室｜从问题到可用知识</sub>
 <br><br><a href="https://wulinjun007.github.io/knowledge-research-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/knowledge-research-lab">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/launchroom/"><img src="assets/launchroom.webp" width="100%" alt="轻舟 Launchroom 网站首页截图"></a>
 <br><strong>轻舟 Launchroom</strong>
 <br><sub>轻舟 Launchroom：以 LightVela 设计语言打造的中文静态部署工作台</sub>
 <br><br><a href="https://wulinjun007.github.io/launchroom/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/launchroom">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/deployment-smoke-20261002/"><img src="assets/deployment-smoke-20261002.webp" width="100%" alt="部署连通测试 网站首页截图"></a>
 <br><strong>部署连通测试</strong>
 <br><sub>部署连通测试</sub>
 <br><br><a href="https://wulinjun007.github.io/deployment-smoke-20261002/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/deployment-smoke-20261002">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/agent-workbench-atlas/"><img src="assets/agent-workbench-atlas.webp" width="100%" alt="工作台解剖 网站首页截图"></a>
 <br><strong>工作台解剖</strong>
 <br><sub>20 个可运行的多智能体工作台：评分位置图、机制图解、超时恢复与人工退回实测，附 HMI 设计知识库</sub>
 <br><br><a href="https://wulinjun007.github.io/agent-workbench-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-workbench-atlas">查看仓库 ↗</a>
 </td>
+<td width="50%"></td>
 </tr></table>
 
 ---
