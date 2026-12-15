@@ -459,6 +459,12 @@
 </td>
 </tr></table>
 
+### 推荐入口：Focus AI Atlas
+
+一个面向个人总控的 AI 工作台：把注意力留给方向、关键决定与进度核对，其余工作拆给可管理、可验收、可恢复的 AI 角色。站内收录 5 个不同方向的 GitHub 项目、全球一手资料、能力对比、异常恢复边界与启动建议。
+
+**[打开 Focus AI Atlas](https://wulinjun007.github.io/agent-stack-50/focus-ai-atlas/)**　·　**[查看源码与研究记录](https://github.com/wulinjun007/agent-stack-50/tree/main/focus-ai-atlas)**
+
 <table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-video-business-lab/"><img src="assets/ai-video-business-lab.webp" width="100%" alt="AI 影像业务研究室 网站首页截图"></a>
