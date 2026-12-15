@@ -586,5 +586,12 @@
     "status": 200,
     "title": "照护流水线：20 个可运行工作台的选型与实测",
     "finalUrl": "https://wulinjun007.github.io/care-workbench-atlas/"
+  },
+  {
+    "name": "charging-network-atlas",
+    "url": "https://wulinjun007.github.io/charging-network-atlas/",
+    "status": 200,
+    "title": "充电网络 · 从一把枪到一张网，再到一门生意",
+    "finalUrl": "https://wulinjun007.github.io/charging-network-atlas/"
   }
 ]

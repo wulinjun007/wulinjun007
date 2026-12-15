@@ -342,6 +342,15 @@
     "image": "qilue-survey-site.webp"
   },
   {
+    "name": "charging-network-atlas",
+    "title": "充电网络",
+    "description": "充电网络：从一把枪到一张网，再到一门生意。国家能源局一手数据、OCPP 规范原文与 20 个 AI 工作台实测",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/charging-network-atlas/",
+    "repo": "https://github.com/wulinjun007/charging-network-atlas",
+    "image": "charging-network-atlas.webp"
+  },
+  {
     "name": "hmi-folio",
     "title": "HMI Folio",
     "description": "全球车载 HMI 设计师作品集目录 · 项目直链、GitHub 参考与设计资料",
