@@ -621,5 +621,12 @@
     "status": 200,
     "title": "叙光 · 小说推文与短剧推广变现地图",
     "finalUrl": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/"
+  },
+  {
+    "name": "game-interaction-atlas",
+    "url": "https://wulinjun007.github.io/game-interaction-atlas/",
+    "status": 200,
+    "title": "游戏交互设计知识库 · Game Interaction Atlas",
+    "finalUrl": "https://wulinjun007.github.io/game-interaction-atlas/"
   }
 ]

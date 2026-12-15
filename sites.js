@@ -863,5 +863,14 @@ window.SITES = [
     "repo": "https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas",
     "image": "creator-research-atlas.webp",
     "image_alt": "创作研究地图：站内 AI 生成的创作场景示意图"
+  },
+  {
+    "name": "game-interaction-atlas",
+    "title": "游戏交互设计知识库",
+    "description": "从玩家意图到系统反馈，拆解 10 个知识层、12 种设计模式和 8 个案例。用补给舱实验推演回执丢失，再导出评审清单。",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/game-interaction-atlas/",
+    "repo": "https://github.com/wulinjun007/game-interaction-atlas",
+    "image": "game-interaction-atlas.webp"
   }
 ];

@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　·　**[2D / 3D 互动网站图鉴（200 项）](https://wulinjun007.github.io/open-web-atlas/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 96 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 97 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -164,7 +164,12 @@
 <br><sub>休闲博彩拆解 · 10 款游戏 × 9 个模型 × 42 个维度的痛点与策略，430 个判断逐格标注证据等级</sub>
 <br><br><a href="https://wulinjun007.github.io/social-casino-teardown/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/social-casino-teardown">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/game-interaction-atlas/"><img src="assets/game-interaction-atlas.webp" width="100%" alt="游戏交互设计知识库 网站首页截图"></a>
+<br><strong>游戏交互设计知识库</strong>
+<br><sub>从玩家意图到系统反馈，拆解 10 个知识层、12 种设计模式和 8 个案例。用补给舱实验推演回执丢失，再导出评审清单。</sub>
+<br><br><a href="https://wulinjun007.github.io/game-interaction-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/game-interaction-atlas">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---
