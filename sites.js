@@ -477,6 +477,15 @@ window.SITES = [
     "image": "death-education.webp"
   },
   {
+    "name": "life-fears",
+    "title": "一生的恐惧",
+    "description": "一生的恐惧 · 人每个年龄怕自己什么、怕身边的人什么。九个阶段、52 条分级出处、可拖动的地图与 90 秒短片。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/life-fears/",
+    "repo": "https://github.com/wulinjun007/life-fears",
+    "image": "life-fears.webp"
+  },
+  {
     "name": "story-atlas",
     "title": "叙事图谱",
     "description": "叙事图谱 · 中文小说写作知识库，十章原创练习、全球资料与 GitHub 写作项目。",

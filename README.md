@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 79 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 80 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -600,51 +600,56 @@
 <br><br><a href="https://wulinjun007.github.io/death-education/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/death-education">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/life-fears/"><img src="assets/life-fears.webp" width="100%" alt="一生的恐惧 网站首页截图"></a>
+<br><strong>一生的恐惧</strong>
+<br><sub>一生的恐惧 · 人每个年龄怕自己什么、怕身边的人什么。九个阶段、52 条分级出处、可拖动的地图与 90 秒短片。</sub>
+<br><br><a href="https://wulinjun007.github.io/life-fears/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/life-fears">查看仓库 ↗</a>
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/story-atlas/"><img src="assets/story-atlas.webp" width="100%" alt="叙事图谱 网站首页截图"></a>
 <br><strong>叙事图谱</strong>
 <br><sub>叙事图谱 · 中文小说写作知识库，十章原创练习、全球资料与 GitHub 写作项目。</sub>
 <br><br><a href="https://wulinjun007.github.io/story-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/story-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/safety-guide/"><img src="assets/safety-guide.webp" width="100%" alt="安心指南 网站首页截图"></a>
 <br><strong>安心指南</strong>
 <br><sub>安心指南 · 中文生活安全与应急准备，汇集全球机构资料和 GitHub 开源项目</sub>
 <br><br><a href="https://wulinjun007.github.io/safety-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/safety-guide">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/jiaju-jiadian-guide/"><img src="assets/jiaju-jiadian-guide.webp" width="100%" alt="家具家电选购指南 网站首页截图"></a>
 <br><strong>家具家电选购指南</strong>
 <br><sub>家具家电选购指南 · 装修知识库</sub>
 <br><br><a href="https://wulinjun007.github.io/jiaju-jiadian-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/jiaju-jiadian-guide">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/youbei/"><img src="assets/youbei.webp" width="100%" alt="有备 · 生活与危机应对 网站首页截图"></a>
 <br><strong>有备 · 生活与危机应对</strong>
 <br><sub>有备：现实生活与危机应对能力网站——可评审的研究与产品方案，含苹果风格静态原型与证据台账</sub>
 <br><br><a href="https://wulinjun007.github.io/youbei/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/youbei">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/zhixing-education/"><img src="assets/zhixing-education.webp" width="100%" alt="知性 · 性教育知识 网站首页截图"></a>
 <br><strong>知性 · 性教育知识</strong>
 <br><sub>知性｜视频知识探索</sub>
 <br><br><a href="https://wulinjun007.github.io/zhixing-education/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/zhixing-education">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/tianya-reader/"><img src="assets/tianya-reader.webp" width="100%" alt="重读天涯 网站首页截图"></a>
 <br><strong>重读天涯</strong>
 <br><sub>重读天涯 · 13 篇经典导读与全球对读，100 个思维模型，21 天阅读练习。</sub>
 <br><br><a href="https://wulinjun007.github.io/tianya-reader/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/tianya-reader">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
 </tr></table>
 
 ---
