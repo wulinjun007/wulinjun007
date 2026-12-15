@@ -697,7 +697,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/safety-guide/"><img src="assets/safety-guide.webp" width="100%" alt="安心指南 网站首页截图"></a>
 <br><strong>安心指南</strong>
-<br><sub>安心指南 · 中文生活安全与应急准备，汇集全球机构资料和 GitHub 开源项目</sub>
+<br><sub>遇到孩子走失、夜间尾随或野外迷路，先做什么？26 篇中文指南、3 支短片和 67 个开源项目，支持离线阅读。</sub>
 <br><br><a href="https://wulinjun007.github.io/safety-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/safety-guide">查看仓库 ↗</a>
 </td>
 </tr></table>
