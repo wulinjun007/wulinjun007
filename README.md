@@ -298,10 +298,10 @@
 <br><br><a href="https://wulinjun007.github.io/motion-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/motion-atlas">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/web-motion-inspiration/"><img src="assets/web-motion-inspiration.webp" width="100%" alt="Motion Gallery 网站首页截图"></a>
-<br><strong>Motion Gallery</strong>
-<br><sub>Apple-style curated gallery of cutting-edge web animation, motion, and spatial design inspiration sites</sub>
-<br><br><a href="https://wulinjun007.github.io/web-motion-inspiration/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/web-motion-inspiration">查看仓库 ↗</a>
+<a href="https://wulinjun007.github.io/web-motion-inspiration/"><img src="assets/web-motion-inspiration.webp" width="100%" alt="Motion Gallery · 网页动效图鉴 网站首页截图"></a>
+<br><strong>Motion Gallery · 网页动效图鉴</strong>
+<br><sub>浏览 28 个全球网页动效案例，查阅 27 个 GitHub 项目和 20 个灵感资源，动手体验 6 种交互练习。</sub>
+<br><br><a href="https://wulinjun007.github.io/web-motion-inspiration/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/web-motion-inspiration/tree/gh-pages">查看仓库 ↗</a>
 </td>
 </tr></table>
 

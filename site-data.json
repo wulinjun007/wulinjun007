@@ -694,11 +694,11 @@
   },
   {
     "name": "web-motion-inspiration",
-    "title": "Motion Gallery",
-    "description": "Apple-style curated gallery of cutting-edge web animation, motion, and spatial design inspiration sites",
+    "title": "Motion Gallery · 网页动效图鉴",
+    "description": "浏览 28 个全球网页动效案例，查阅 27 个 GitHub 项目和 20 个灵感资源，动手体验 6 种交互练习。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/web-motion-inspiration/",
-    "repo": "https://github.com/wulinjun007/web-motion-inspiration",
+    "repo": "https://github.com/wulinjun007/web-motion-inspiration/tree/gh-pages",
     "image": "web-motion-inspiration.webp"
   },
   {
