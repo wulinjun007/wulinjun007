@@ -603,7 +603,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/local-value-atlas/"><img src="assets/local-value-atlas.webp" width="100%" alt="实益 网站首页截图"></a>
 <br><strong>实益</strong>
-<br><sub>实益 Local Value Atlas — 二三线城市商业机会、GitHub工具、全球一手研究与可验证试单。</sub>
+<br><sub>给二三线城市的门店、小微企业和接单人。比较 13 种场景，测算报价，看看 6 条清洗咨询该回哪两条。</sub>
 <br><br><a href="https://wulinjun007.github.io/local-value-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/local-value-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>
