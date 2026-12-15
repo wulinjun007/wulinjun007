@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 84 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 85 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -377,7 +377,12 @@
 <br><sub>让机器人走进真实世界 · 单文件静态官网：13 款机器人产品目录、开放开发平台与 AI 实验方案</sub>
 <br><br><a href="https://wulinjun007.github.io/amigaga-tech/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/amigaga-tech">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/amigaga/"><img src="assets/amigaga.webp" width="100%" alt="阿米嘎嘎 AMIGAGA 官网 网站首页截图"></a>
+<br><strong>阿米嘎嘎 AMIGAGA 官网</strong>
+<br><sub>深圳阿米嘎嘎科技有限公司官网：智能机器人与感知控制领航者，产品矩阵、实验方案仿真、研发实力与行业赋能，含五套官网设计方案与具身智能现场方案中心</sub>
+<br><br><a href="https://wulinjun007.github.io/amigaga/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/amigaga">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

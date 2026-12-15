@@ -754,5 +754,14 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/amigaga-tech/",
     "repo": "https://github.com/wulinjun007/amigaga-tech",
     "image": "amigaga-tech.webp"
+  },
+  {
+    "name": "amigaga",
+    "title": "阿米嘎嘎 AMIGAGA 官网",
+    "description": "深圳阿米嘎嘎科技有限公司官网：智能机器人与感知控制领航者，产品矩阵、实验方案仿真、研发实力与行业赋能，含五套官网设计方案与具身智能现场方案中心",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/amigaga/",
+    "repo": "https://github.com/wulinjun007/amigaga",
+    "image": "amigaga.webp"
   }
 ];

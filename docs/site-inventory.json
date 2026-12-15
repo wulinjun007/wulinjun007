@@ -933,5 +933,16 @@
     "checked_at_utc": "2026-12-15T16:07:04+00:00",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/rehab-device-workbench/"
+  },
+  {
+    "name": "amigaga",
+    "site_url": "https://wulinjun007.github.io/amigaga/",
+    "repo_url": "https://github.com/wulinjun007/amigaga",
+    "description": "深圳阿米嘎嘎科技有限公司官网：智能机器人与感知控制领航者，产品矩阵、实验方案仿真、研发实力与行业赋能，含五套官网设计方案与具身智能现场方案中心",
+    "title": "阿米嘎嘎 AMIGAGA — 智能机器人与感知控制领航者",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/amigaga/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:07:24+00:00"
   }
 ]

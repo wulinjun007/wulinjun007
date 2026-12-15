@@ -565,5 +565,12 @@
     "status": 200,
     "title": "康复器械的 AI 工作流手册",
     "finalUrl": "https://wulinjun007.github.io/rehab-device-workbench/"
+  },
+  {
+    "name": "amigaga",
+    "url": "https://wulinjun007.github.io/amigaga/",
+    "status": 200,
+    "title": "阿米嘎嘎 AMIGAGA — 智能机器人与感知控制领航者",
+    "finalUrl": "https://wulinjun007.github.io/amigaga/"
   }
 ]
