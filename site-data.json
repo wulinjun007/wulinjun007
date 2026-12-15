@@ -585,6 +585,15 @@
     "image": "tianya-reader.webp"
   },
   {
+    "name": "elder-culture",
+    "title": "老年文娱",
+    "description": "老年文娱：2025 年人口公报原文、六个真实场景、适老化三个可测指标，加 20 个开源工作台核验",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/elder-culture/",
+    "repo": "https://github.com/wulinjun007/elder-culture",
+    "image": "elder-culture.webp"
+  },
+  {
     "name": "design-atlas",
     "title": "Design Atlas",
     "description": "A curated portfolio and design-reference atlas with global examples and GitHub research",

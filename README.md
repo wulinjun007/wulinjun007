@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 86 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 87 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -690,6 +690,16 @@
 <br><sub>重读天涯 · 13 篇经典导读与全球对读，100 个思维模型，21 天阅读练习。</sub>
 <br><br><a href="https://wulinjun007.github.io/tianya-reader/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/tianya-reader">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/elder-culture/"><img src="assets/elder-culture.webp" width="100%" alt="老年文娱 网站首页截图"></a>
+<br><strong>老年文娱</strong>
+<br><sub>老年文娱：2025 年人口公报原文、六个真实场景、适老化三个可测指标，加 20 个开源工作台核验</sub>
+<br><br><a href="https://wulinjun007.github.io/elder-culture/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/elder-culture">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---
