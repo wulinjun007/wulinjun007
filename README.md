@@ -6,7 +6,7 @@
 
 用一张首页截图，找到一个值得探索的想法。
 
-**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
+**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　·　**[2D / 3D 互动网站图鉴（200 项）](https://wulinjun007.github.io/open-web-atlas/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
 <sub>收录 96 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
