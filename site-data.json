@@ -700,5 +700,14 @@
     "url": "https://wulinjun007.github.io/age-friendly-design-site/",
     "repo": "https://github.com/wulinjun007/age-friendly-design-site",
     "image": "age-friendly-design-site.webp"
+  },
+  {
+    "name": "amigaga-tech",
+    "title": "阿米嘎嘎 AMIGAGA",
+    "description": "让机器人走进真实世界 · 单文件静态官网：13 款机器人产品目录、开放开发平台与 AI 实验方案",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/amigaga-tech/",
+    "repo": "https://github.com/wulinjun007/amigaga-tech",
+    "image": "amigaga-tech.webp"
   }
 ]

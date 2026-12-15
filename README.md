@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 78 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 79 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -363,6 +363,16 @@
 <br><sub>适老化设计手册 · 总览</sub>
 <br><br><a href="https://wulinjun007.github.io/age-friendly-design-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/age-friendly-design-site">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/amigaga-tech/"><img src="assets/amigaga-tech.webp" width="100%" alt="阿米嘎嘎 AMIGAGA 网站首页截图"></a>
+<br><strong>阿米嘎嘎 AMIGAGA</strong>
+<br><sub>让机器人走进真实世界 · 单文件静态官网：13 款机器人产品目录、开放开发平台与 AI 实验方案</sub>
+<br><br><a href="https://wulinjun007.github.io/amigaga-tech/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/amigaga-tech">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---
