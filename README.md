@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 89 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 90 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -511,7 +511,12 @@
 <br><sub>养老服务 AI 工作台选型 · 20 个工作台的证据、三路径演示与本机试跑</sub>
 <br><br><a href="https://wulinjun007.github.io/care-workbench-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/care-workbench-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/geriatric-ai-workbench/"><img src="assets/geriatric-ai-workbench.webp" width="100%" alt="一份病例，二十个工作台 网站首页截图"></a>
+<br><strong>一份病例，二十个工作台</strong>
+<br><sub>老年医疗 × AI 工作台：虚构病例的用药审查，20 个工作台的取证排名、10 条挂原文的金标准、本地三路径实测与断点恢复</sub>
+<br><br><a href="https://wulinjun007.github.io/geriatric-ai-workbench/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/geriatric-ai-workbench">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

@@ -216,6 +216,15 @@
     "image": "care-workbench-atlas.webp"
   },
   {
+    "name": "geriatric-ai-workbench",
+    "title": "一份病例，二十个工作台",
+    "description": "老年医疗 × AI 工作台：虚构病例的用药审查，20 个工作台的取证排名、10 条挂原文的金标准、本地三路径实测与断点恢复",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/geriatric-ai-workbench/",
+    "repo": "https://github.com/wulinjun007/geriatric-ai-workbench",
+    "image": "geriatric-ai-workbench.webp"
+  },
+  {
     "name": "industry-product-lab",
     "title": "产业产品实验室",
     "description": "产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）",
