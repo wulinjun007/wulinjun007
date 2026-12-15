@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 100 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 101 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -568,6 +568,13 @@
 ---
 
 ## 商业与职业研究
+
+### 职图 Atlas · 全球职业能力地图
+
+搜索 132 个中文岗位案例，按岗位族、能力和企业付费结果筛选。可查看职业来源、比较岗位、下载作品练习任务书，并逐步查看 AI 工作台的审核与恢复示例。
+
+**[访问网站 ↗](https://wulinjun007.github.io/career-skill-atlas/)** · [查看源码 ↗](https://github.com/wulinjun007/career-skill-atlas)
+
 
 ### 副业进化 · Sidepath Atlas
 

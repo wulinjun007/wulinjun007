@@ -234,6 +234,15 @@ window.SITES = [
     "image": "industry-product-lab.webp"
   },
   {
+    "name": "career-skill-atlas",
+    "title": "职图 Atlas · 全球职业能力地图",
+    "description": "搜索 132 个中文岗位案例，按岗位族、能力和企业付费结果筛选，查看来源与作品练习。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/career-skill-atlas/",
+    "repo": "https://github.com/wulinjun007/career-skill-atlas",
+    "image": "career-skill-atlas.webp"
+  },
+  {
     "name": "income-opportunity-atlas",
     "title": "副业与收入机会图谱",
     "description": "从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。",
