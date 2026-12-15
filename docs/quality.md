@@ -34,6 +34,8 @@
 - [自动化工作台研究](automation-research.md)：候选、文档证据和试跑边界。
 - 2026-12-16 增量（含「老年文娱」首页 200、960×600 WebP 截图）：图集新增多个站点，共 81 项；本次复核「方案现场」首页 200、960×600 WebP 截图与图集生成，其余增量条目随仓库数据收录。另新增「照护流水线」（care-workbench-atlas）：首页 200、960×600 WebP 截图，已写入 site-data.json、site-inventory.json、capture-log.json，并重新生成 README 与 sites.js。
 
+- 2026-12-16 复核「关于死亡的三件事」（death-education）：首页 200，替换为最新版 960×600 WebP 截图（含工具箱导航与首页照片），简介更新为含工具箱与 51 条来源；已写入 site-data.json、site-inventory.json，并重新生成 README 与 sites.js。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

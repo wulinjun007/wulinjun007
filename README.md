@@ -146,7 +146,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ux-portfolio-pitch-teardown/"><img src="assets/ux-portfolio-pitch-teardown.webp" width="100%" alt="让一个陌生人愿意给你一次面试 网站首页截图"></a>
 <br><strong>让一个陌生人愿意给你一次面试</strong>
-<br><sub>Apple-style teardown of a UX portfolio course livestream: four stages, 25 breakdowns, 31 verified open-source an…</sub>
+<br><sub>UX 作品集直播的四阶段成交拆解：25 条原话、6 处手法、8 条提炼与 31 个开源及全球来源</sub>
 <br><br><a href="https://wulinjun007.github.io/ux-portfolio-pitch-teardown/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ux-portfolio-pitch-teardown">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
@@ -255,7 +255,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/folio-atlas/"><img src="assets/folio-atlas.webp" width="100%" alt="Folio Atlas 网站首页截图"></a>
 <br><strong>Folio Atlas</strong>
-<br><sub>全球 500 个 3D 作品集站点图鉴：真实首页截图封面，技术栈由脚本逐个识别，附 49 个可读源码的 GitHub 项目与 36 条学习资源</sub>
+<br><sub>全球 500 个 3D 作品集站点图鉴：技术栈由脚本识别，附 49 个可读源码的 GitHub 项目与 36 条学习资源</sub>
 <br><br><a href="https://wulinjun007.github.io/folio-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/folio-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>
@@ -582,7 +582,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-research/"><img src="assets/income-research.webp" width="100%" alt="增收路径研究 网站首页截图"></a>
 <br><strong>增收路径研究</strong>
-<br><sub>Evidence-graded research on offline store profit mechanisms, with an interactive unit-economics calculator</sub>
+<br><sub>增收路径研究：20 个线下门店盈利机制、8 个案例账本、失败率分母与可重算经营测算器（证据分级）</sub>
 <br><br><a href="https://wulinjun007.github.io/income-research/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-research">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
@@ -671,7 +671,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/death-education/"><img src="assets/death-education.webp" width="100%" alt="关于死亡的三件事 网站首页截图"></a>
 <br><strong>关于死亡的三件事</strong>
-<br><sub>中文死亡教育网站原型：人类的遗憾、死亡的表现、死亡的终结。内容经过出处核对，尚未经专业审阅。</sub>
+<br><sub>中文死亡教育网站原型：人类的遗憾、死亡的表现、死亡的终结。51 条核对来源、谈话卡/照护愿望/身后清单/词表工具箱，内容尚未经专业审阅。</sub>
 <br><br><a href="https://wulinjun007.github.io/death-education/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/death-education">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">

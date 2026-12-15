@@ -542,7 +542,7 @@ window.SITES = [
   {
     "name": "death-education",
     "title": "关于死亡的三件事",
-    "description": "中文死亡教育网站原型：人类的遗憾、死亡的表现、死亡的终结。内容经过出处核对，尚未经专业审阅。",
+    "description": "中文死亡教育网站原型：人类的遗憾、死亡的表现、死亡的终结。51 条核对来源、谈话卡/照护愿望/身后清单/词表工具箱，内容尚未经专业审阅。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/death-education/",
     "repo": "https://github.com/wulinjun007/death-education",
