@@ -254,7 +254,7 @@ window.SITES = [
   {
     "name": "side-hustle-atlas",
     "title": "副业图鉴",
-    "description": "副业图鉴：19 份副业榜单、181 项副业逐条拆解、46 个 GitHub 开源项目与五地副业数据",
+    "description": "副业图鉴：19 份榜单、181 项副业逐条拆解，1950 条公开差评推出 11 个机会，46 个开源项目与五地数据",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/side-hustle-atlas/",
     "repo": "https://github.com/wulinjun007/side-hustle-atlas",

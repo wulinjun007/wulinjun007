@@ -558,7 +558,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/side-hustle-atlas/"><img src="assets/side-hustle-atlas.webp" width="100%" alt="副业图鉴 网站首页截图"></a>
 <br><strong>副业图鉴</strong>
-<br><sub>副业图鉴：19 份副业榜单、181 项副业逐条拆解、46 个 GitHub 开源项目与五地副业数据</sub>
+<br><sub>副业图鉴：19 份榜单、181 项副业逐条拆解，1950 条公开差评推出 11 个机会，46 个开源项目与五地数据</sub>
 <br><br><a href="https://wulinjun007.github.io/side-hustle-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/side-hustle-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>
