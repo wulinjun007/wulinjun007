@@ -497,7 +497,7 @@ window.SITES = [
   {
     "name": "ux-portfolio-pitch-teardown",
     "title": "让一个陌生人愿意给你一次面试",
-    "description": "Apple-style teardown of a UX portfolio course livestream: four stages, 25 breakdowns, 31 verified open-source an…",
+    "description": "UX 作品集直播的四阶段成交拆解：25 条原话、6 处手法、8 条提炼与 31 个开源及全球来源",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/ux-portfolio-pitch-teardown/",
     "repo": "https://github.com/wulinjun007/ux-portfolio-pitch-teardown",

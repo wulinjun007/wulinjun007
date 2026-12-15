@@ -146,7 +146,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ux-portfolio-pitch-teardown/"><img src="assets/ux-portfolio-pitch-teardown.webp" width="100%" alt="让一个陌生人愿意给你一次面试 网站首页截图"></a>
 <br><strong>让一个陌生人愿意给你一次面试</strong>
-<br><sub>Apple-style teardown of a UX portfolio course livestream: four stages, 25 breakdowns, 31 verified open-source an…</sub>
+<br><sub>UX 作品集直播的四阶段成交拆解：25 条原话、6 处手法、8 条提炼与 31 个开源及全球来源</sub>
 <br><br><a href="https://wulinjun007.github.io/ux-portfolio-pitch-teardown/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ux-portfolio-pitch-teardown">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
