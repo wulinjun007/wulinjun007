@@ -582,7 +582,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-research/"><img src="assets/income-research.webp" width="100%" alt="增收路径研究 网站首页截图"></a>
 <br><strong>增收路径研究</strong>
-<br><sub>Evidence-graded research on offline store profit mechanisms, with an interactive unit-economics calculator</sub>
+<br><sub>增收路径研究：20 个线下门店盈利机制、8 个案例账本、失败率分母与可重算经营测算器（证据分级）</sub>
 <br><br><a href="https://wulinjun007.github.io/income-research/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-research">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">

@@ -281,7 +281,7 @@ window.SITES = [
   {
     "name": "income-research",
     "title": "增收路径研究",
-    "description": "Evidence-graded research on offline store profit mechanisms, with an interactive unit-economics calculator",
+    "description": "增收路径研究：20 个线下门店盈利机制、8 个案例账本、失败率分母与可重算经营测算器（证据分级）",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-research/",
     "repo": "https://github.com/wulinjun007/income-research",
