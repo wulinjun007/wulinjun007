@@ -38,6 +38,8 @@
 
 - 2026-12-16 新增「练习爱」（lianxiai）：首页 200，根地址自动跳转到 `/lianxiai/prototype/`，960×600 WebP 截图；已写入 site-data.json、site-inventory.json、capture-log.json，并重新生成 README 与 sites.js。本次只核对首页可访问、抽查 19 个文件返回 200、375–1440 像素七种屏宽无横向溢出，不构成功能全面验收；课程的教学效果尚未验证。
 
+- 2026-12-16 新增「生活解法库」（life-skills-atlas）：独立 GitHub Pages 首页返回 200，实测中文搜索、打开详情和切换邪修解法通过。截图为正式页面实拍，960×600 WebP。项目已加入「生活与知识探索」。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

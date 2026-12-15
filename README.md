@@ -6,7 +6,7 @@
 
 用一张首页截图，找到一个值得探索的想法。
 
-**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　·　**[2D / 3D 互动网站图鉴（200 项）](https://wulinjun007.github.io/open-web-atlas/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
+**[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
 <sub>收录 97 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
@@ -690,96 +690,101 @@
 <br><br><a href="https://wulinjun007.github.io/life-needs/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/life-needs">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/life-skills-atlas/"><img src="assets/life-skills-atlas.webp" width="100%" alt="生活解法库 网站首页截图"></a>
+<br><strong>生活解法库</strong>
+<br><sub>72 类生活技能，支持中文搜索、风险与 DIY 筛选、双解法对照，收录 66 个查询入口和 12 个 GitHub 项目。</sub>
+<br><br><a href="https://wulinjun007.github.io/life-skills-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/life-skills-atlas">查看仓库 ↗</a>
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/renliang-os/"><img src="assets/renliang-os.webp" width="100%" alt="人粮 OS 网站首页截图"></a>
 <br><strong>人粮 OS</strong>
 <br><sub>人粮 OS · 7 天批量备餐系统</sub>
 <br><br><a href="https://wulinjun007.github.io/renliang-os/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/renliang-os">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/death-education/"><img src="assets/death-education.webp" width="100%" alt="关于死亡的三件事 网站首页截图"></a>
 <br><strong>关于死亡的三件事</strong>
 <br><sub>中文死亡教育网站原型：人类的遗憾、死亡的表现、死亡的终结。51 条核对来源、谈话卡/照护愿望/身后清单/词表工具箱，内容尚未经专业审阅。</sub>
 <br><br><a href="https://wulinjun007.github.io/death-education/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/death-education">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/life-fears/"><img src="assets/life-fears.webp" width="100%" alt="一生的恐惧 网站首页截图"></a>
 <br><strong>一生的恐惧</strong>
 <br><sub>一生的恐惧 · 人每个年龄怕自己什么、怕身边的人什么。九个阶段、52 条分级出处、可拖动的地图与 90 秒短片。</sub>
 <br><br><a href="https://wulinjun007.github.io/life-fears/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/life-fears">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/story-atlas/"><img src="assets/story-atlas.webp" width="100%" alt="叙事图谱 网站首页截图"></a>
 <br><strong>叙事图谱</strong>
 <br><sub>叙事图谱 · 中文小说写作知识库，十章原创练习、全球资料与 GitHub 写作项目。</sub>
 <br><br><a href="https://wulinjun007.github.io/story-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/story-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/safety-guide/"><img src="assets/safety-guide.webp" width="100%" alt="安心指南 网站首页截图"></a>
 <br><strong>安心指南</strong>
 <br><sub>遇到孩子走失、夜间尾随或野外迷路，先做什么？26 篇中文指南、3 支短片和 67 个开源项目，支持离线阅读。</sub>
 <br><br><a href="https://wulinjun007.github.io/safety-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/safety-guide">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/jiaju-jiadian-guide/"><img src="assets/jiaju-jiadian-guide.webp" width="100%" alt="家具家电选购指南 网站首页截图"></a>
 <br><strong>家具家电选购指南</strong>
 <br><sub>家具家电选购指南 · 装修知识库</sub>
 <br><br><a href="https://wulinjun007.github.io/jiaju-jiadian-guide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/jiaju-jiadian-guide">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/youbei/"><img src="assets/youbei.webp" width="100%" alt="有备 · 生活与危机应对 网站首页截图"></a>
 <br><strong>有备 · 生活与危机应对</strong>
 <br><sub>有备：现实生活与危机应对能力网站——证据台账、审核规则、两支短片与 48 项自动验证。</sub>
 <br><br><a href="https://wulinjun007.github.io/youbei/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/youbei">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/zhixing-education/"><img src="assets/zhixing-education.webp" width="100%" alt="知性 · 性教育知识 网站首页截图"></a>
 <br><strong>知性 · 性教育知识</strong>
 <br><sub>知性｜视频知识探索</sub>
 <br><br><a href="https://wulinjun007.github.io/zhixing-education/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/zhixing-education">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/tianya-reader/"><img src="assets/tianya-reader.webp" width="100%" alt="重读天涯 网站首页截图"></a>
 <br><strong>重读天涯</strong>
 <br><sub>重读天涯 · 13 篇经典导读与全球对读，100 个思维模型，21 天阅读练习。</sub>
 <br><br><a href="https://wulinjun007.github.io/tianya-reader/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/tianya-reader">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/elder-culture/"><img src="assets/elder-culture.webp" width="100%" alt="老年文娱 网站首页截图"></a>
 <br><strong>老年文娱</strong>
 <br><sub>老年文娱：2025 年人口公报原文、六个真实场景、适老化三个可测指标，加 20 个开源工作台核验</sub>
 <br><br><a href="https://wulinjun007.github.io/elder-culture/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/elder-culture">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/robotics-atlas/"><img src="assets/robotics-atlas.webp" width="100%" alt="全球机器人图谱 网站首页截图"></a>
 <br><strong>全球机器人图谱</strong>
 <br><sub>12 个场景域、76 家机器人公司：实机照片、机理图、成本模型与任务闭环</sub>
 <br><br><a href="https://wulinjun007.github.io/robotics-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/lianxiai/"><img src="assets/lianxiai.webp" width="100%" alt="练习爱 · 关心是可以练的 网站首页截图"></a>
 <br><strong>练习爱 · 关心是可以练的</strong>
 <br><sub>把关心拆成可以练习的行为：安慰、拒绝、分歧、道歉等六个场景的情境练习课程原型，附 82 条证据登记表与研究方案；教学效果尚未验证。</sub>
 <br><br><a href="https://wulinjun007.github.io/lianxiai/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/lianxiai">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
 </tr></table>
 
 ---

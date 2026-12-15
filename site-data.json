@@ -531,6 +531,15 @@
     "image": "life-needs.webp"
   },
   {
+    "name": "life-skills-atlas",
+    "title": "生活解法库",
+    "description": "72 类生活技能，支持中文搜索、风险与 DIY 筛选、双解法对照，收录 66 个查询入口和 12 个 GitHub 项目。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/life-skills-atlas/",
+    "repo": "https://github.com/wulinjun007/life-skills-atlas",
+    "image": "life-skills-atlas.webp"
+  },
+  {
     "name": "renliang-os",
     "title": "人粮 OS",
     "description": "人粮 OS · 7 天批量备餐系统",

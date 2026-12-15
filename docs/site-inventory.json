@@ -528,6 +528,17 @@
     "checked_at_utc": "2026-12-13T09:30:49.803298+00:00"
   },
   {
+    "name": "life-skills-atlas",
+    "site_url": "https://wulinjun007.github.io/life-skills-atlas/",
+    "repo_url": "https://github.com/wulinjun007/life-skills-atlas",
+    "description": "72 类生活技能，支持中文搜索、风险与 DIY 筛选、双解法对照，收录 66 个查询入口和 12 个 GitHub 项目。",
+    "title": "生活解法库 · Life Skills Atlas",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/life-skills-atlas/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-15T16:55:52Z"
+  },
+  {
     "name": "lightvela-rebuild",
     "site_url": "https://wulinjun007.github.io/lightvela-rebuild/",
     "repo_url": "https://github.com/wulinjun007/lightvela-rebuild",
