@@ -757,8 +757,8 @@ window.SITES = [
   },
   {
     "name": "form-design-index",
-    "title": "形序",
-    "description": "形序 Design Index：全球 50 个设计系统、规范与开源组件的中文参考索引",
+    "title": "形序 · 全球设计系统索引",
+    "description": "收录 569 条设计资料与 18,802 个 GitHub 项目，可按场景生成 AI 设计任务书。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/form-design-index/",
     "repo": "https://github.com/wulinjun007/form-design-index",

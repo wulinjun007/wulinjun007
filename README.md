@@ -348,9 +348,9 @@
 <br><br><a href="https://wulinjun007.github.io/chuangku-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chuangku-site">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/form-design-index/"><img src="assets/form-design-index.webp" width="100%" alt="形序 网站首页截图"></a>
-<br><strong>形序</strong>
-<br><sub>形序 Design Index：全球 50 个设计系统、规范与开源组件的中文参考索引</sub>
+<a href="https://wulinjun007.github.io/form-design-index/"><img src="assets/form-design-index.webp" width="100%" alt="形序 · 全球设计系统索引 网站首页截图"></a>
+<br><strong>形序 · 全球设计系统索引</strong>
+<br><sub>收录 569 条设计资料与 18,802 个 GitHub 项目，可按场景生成 AI 设计任务书。</sub>
 <br><br><a href="https://wulinjun007.github.io/form-design-index/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/form-design-index">查看仓库 ↗</a>
 </td>
 </tr></table>
