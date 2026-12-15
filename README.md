@@ -47,7 +47,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/portfolio-3d/"><img src="assets/portfolio-3d.webp" width="100%" alt="游戏交互设计作品集 网站首页截图"></a>
 <br><strong>游戏交互设计作品集</strong>
-<br><sub>吴林骏的游戏交互设计作品集网站</sub>
+<br><sub>吴林骏的游戏交互设计作品集：王者荣耀 × 抖音弹幕玩法、AOV 甄嬛传 × 合成大西瓜、UI5.0 年轻化升级</sub>
 <br><br><a href="https://wulinjun007.github.io/portfolio-3d/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/portfolio-3d">查看仓库 ↗</a>
 </td>
 </tr></table>

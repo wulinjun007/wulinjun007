@@ -56,7 +56,7 @@ window.SITES = [
   {
     "name": "portfolio-3d",
     "title": "游戏交互设计作品集",
-    "description": "吴林骏的游戏交互设计作品集网站",
+    "description": "吴林骏的游戏交互设计作品集：王者荣耀 × 抖音弹幕玩法、AOV 甄嬛传 × 合成大西瓜、UI5.0 年轻化升级",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/portfolio-3d/",
     "repo": "https://github.com/wulinjun007/portfolio-3d",
