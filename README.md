@@ -827,3 +827,15 @@
 ---
 
 <div align="center">网站截图反映采集时的首页，项目图解另有标注；内容可能持续更新。<br><sub>本页展示公开可访问的站点，完整盘点与验证记录见 <a href="docs/quality.md">项目说明</a>。</sub></div>
+
+---
+
+## 数据可视化 · 银发经济
+
+<table><tr>
+<td width="100%" valign="top">
+<strong>银发经济 · 3.23 亿人的长寿社会</strong>
+<br><sub>基于民政部、国家统计局、复旦老龄研究院等权威数据，可视化解读中国老龄化与银发经济五大子赛道、市场规模、消费结构与政策走向。</sub>
+<br><br><a href="https://wulinjun007.github.io/silver-economy/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/silver-economy">查看仓库 ↗</a>
+</td>
+</tr></table>
