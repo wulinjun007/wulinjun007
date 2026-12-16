@@ -10,7 +10,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 101 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 102 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -230,7 +230,12 @@
 <br><sub>汽车官网图鉴：19 个汽车品牌官网的设计研究与 14 个 1:1 前端复刻、16 组设计规范 · Apple 风格静态站</sub>
 <br><br><a href="https://wulinjun007.github.io/china-ev-sites-study/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/china-ev-sites-study">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/hmi-transition-notes/"><img src="assets/hmi-transition-notes.webp" width="100%" alt="座舱 HMI 转型笔记 网站首页截图"></a>
+<br><strong>座舱 HMI 转型笔记</strong>
+<br><sub>游戏交互设计师转型汽车座舱 HMI 的个人知识库：AI 验证闭环工作流、第一性原理拆解、20 条转型风险、20 个思维模型与作品集</sub>
+<br><br><a href="https://wulinjun007.github.io/hmi-transition-notes/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/hmi-transition-notes">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

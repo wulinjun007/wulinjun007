@@ -406,6 +406,16 @@
     "image": "china-ev-sites-study.webp"
   },
   {
+    "name": "hmi-transition-notes",
+    "title": "座舱 HMI 转型笔记",
+    "description": "游戏交互设计师转型汽车座舱 HMI 的个人知识库：AI 验证闭环工作流、第一性原理拆解、20 条转型风险、20 个思维模型与作品集",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-transition-notes/",
+    "repo": "https://github.com/wulinjun007/hmi-transition-notes",
+    "image": "hmi-transition-notes.webp",
+    "image_alt": "座舱 HMI 转型笔记 网站首页截图"
+  },
+  {
     "name": "arena-of-valor-rebuild",
     "title": "Arena of Valor",
     "description": "Fan-made rebuild of the Arena of Valor official website — dark design system, 68-hero roster, news & esports arc…",
