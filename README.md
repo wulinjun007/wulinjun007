@@ -10,7 +10,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 102 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 103 个可访问的网站 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -177,6 +177,16 @@
 ---
 
 ## 智能座舱与 HMI
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/siyang-suo-hmi/#project-4"><img src="assets/siyang-suo-hmi.webp" width="100%" alt="SIYANG SUO 原作 · S-Class 三维线框第 04 屏"></a>
+<br><strong>SIYANG SUO · HMI 作品集复刻</strong>
+<br><sub>原作 SIYANG SUO，授权复刻展示。滚动切换四款三维线框车，体验座舱分区、后排娱乐与能量光带。</sub>
+<br><br><a href="https://wulinjun007.github.io/siyang-suo-hmi/#project-4">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/siyang-suo-hmi">查看仓库 ↗</a>　·　<a href="https://siyangsuo.info/#project-4">原站 ↗</a>
+</td>
+<td width="50%"></td>
+</tr></table>
 
 <table><tr>
 <td width="50%" valign="top">

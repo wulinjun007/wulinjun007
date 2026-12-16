@@ -28,6 +28,16 @@ window.SITES = [
     "image": "game-ux-lab.webp"
   },
   {
+    "name": "siyang-suo-hmi",
+    "title": "SIYANG SUO · HMI 作品集复刻",
+    "description": "原作 SIYANG SUO，授权复刻展示。滚动切换四款三维线框车，体验座舱分区、后排娱乐与能量光带。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/siyang-suo-hmi/#project-4",
+    "repo": "https://github.com/wulinjun007/siyang-suo-hmi",
+    "image": "siyang-suo-hmi.webp",
+    "image_alt": "SIYANG SUO 原作 · S-Class 三维线框第 04 屏"
+  },
+  {
     "name": "hmi-design-knowledge",
     "title": "智能座舱交互设计指南",
     "description": "汽车 HMI 交互设计指南：设计模块、练习、作品集与公众号来源",
@@ -404,6 +414,16 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/china-ev-sites-study/",
     "repo": "https://github.com/wulinjun007/china-ev-sites-study",
     "image": "china-ev-sites-study.webp"
+  },
+  {
+    "name": "hmi-transition-notes",
+    "title": "座舱 HMI 转型笔记",
+    "description": "游戏交互设计师转型汽车座舱 HMI 的个人知识库：AI 验证闭环工作流、第一性原理拆解、20 条转型风险、20 个思维模型与作品集",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-transition-notes/",
+    "repo": "https://github.com/wulinjun007/hmi-transition-notes",
+    "image": "hmi-transition-notes.webp",
+    "image_alt": "座舱 HMI 转型笔记 网站首页截图"
   },
   {
     "name": "arena-of-valor-rebuild",
