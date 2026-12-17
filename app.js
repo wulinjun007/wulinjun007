@@ -403,7 +403,7 @@
     const dustCtx = dustCanvas ? dustCanvas.getContext('2d', { alpha: true }) : null;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const isDark = () => document.documentElement.dataset.theme === 'dark';
-    const COLS = 46, ROWS = 27;
+    const COLS = 30, ROWS = 11;
     const bokeh = Array.from({ length: 9 }, () => ({
       x: Math.random(), y: Math.random(), r: 46 + Math.random() * 90,
       vx: (Math.random() - 0.5) * 0.006, vy: -0.002 - Math.random() * 0.004,
@@ -481,35 +481,14 @@
       // Depth-faded horizontal terrain lines
       for (let j = 0; j <= ROWS; j++) {
         const d = j / ROWS;
-        const alpha = 0.045 + 0.17 * Math.pow(d, 1.28);
+        const alpha = 0.035 + 0.105 * Math.pow(d, 1.25);
         ctx.beginPath();
         const row = rows[j];
         ctx.moveTo(row[0][0], row[0][1]);
         for (let i = 1; i <= COLS; i++) ctx.lineTo(row[i][0], row[i][1]);
         ctx.strokeStyle = `rgba(214, 186, 148, ${alpha.toFixed(3)})`;
-        ctx.lineWidth = 0.55 + d * 0.55;
+        ctx.lineWidth = 0.5 + d * 0.45;
         ctx.stroke();
-      }
-      // Vertical contour lines
-      ctx.beginPath();
-      for (let i = 0; i <= COLS; i++) {
-        ctx.moveTo(rows[0][i][0], rows[0][i][1]);
-        for (let j = 1; j <= ROWS; j++) ctx.lineTo(rows[j][i][0], rows[j][i][1]);
-      }
-      ctx.strokeStyle = 'rgba(214, 186, 148, 0.075)';
-      ctx.lineWidth = 0.6;
-      ctx.stroke();
-      // Sparse glowing grid nodes in foreground
-      for (let j = 4; j <= ROWS; j += 3) {
-        const d = j / ROWS;
-        for (let i = 0; i <= COLS; i += 4) {
-          const p = rows[j][i];
-          const a = 0.1 + 0.24 * d;
-          ctx.beginPath();
-          ctx.arc(p[0], p[1], 0.7 + d * 0.5, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(230, 203, 164, ${a.toFixed(3)})`;
-          ctx.fill();
-        }
       }
       // Floating gold dust
       for (const p of particles) {
