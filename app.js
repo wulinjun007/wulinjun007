@@ -38,7 +38,7 @@
     const next = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', next === 'dark' ? '#23252a' : '#f5f5f7');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#30343b' : '#f5f5f7');
     const btn = $('#theme-toggle');
     if (btn) btn.setAttribute('aria-label', next === 'dark' ? '切换到浅色外观' : '切换到深色外观');
   }

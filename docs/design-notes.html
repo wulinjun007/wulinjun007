@@ -125,11 +125,12 @@ Spectrum（<code>adobe/react-spectrum</code>）</td>
 <li><strong>颜色</strong>：默认浅色底 <code>#f5f5f7</code>、白色卡片
 <code>#ffffff</code>、文字 <code>#1d1d1f</code>、次级
 <code>#636366</code>、强调蓝
-<code>#0066cc</code>；深色模式使用深灰渐变底（<code>#2c2f36 → #24262b → #1f2125</code>）叠加冷色径向环境光，卡片为
-<code>#33363e → #2d3037</code> 的抬升层次，文字
-<code>#f5f5f7</code>、强调
-<code>#5aabff</code>，避免纯黑吞掉暗色截图。六个分类色仅用于 7px
-圆点、2px 顶线与徽章，不铺大面积渐变。</li>
+<code>#0066cc</code>；深色模式使用略亮的深灰渐变底（<code>#3a3e47 → #33373e → #2d3138</code>）叠加冷色径向环境光，侧栏与留白区域约
+<code>#30343b</code>–<code>#363a42</code>，卡片为
+<code>#424751 → #383c45</code> 的抬升层次，文字
+<code>#f7f7f9</code>、强调
+<code>#6db5ff</code>，避免纯黑和过暗留白影响截图辨识。六个分类色仅用于
+7px 圆点、2px 顶线与徽章，不铺大面积渐变。</li>
 <li><strong>字体</strong>：<code>-apple-system</code> /
 <code>SF Pro Display</code> / <code>PingFang SC</code>
 系统栈；标题紧字距 <code>-0.04em</code>，正文行高
@@ -253,9 +254,10 @@ README（按类型与分级排序），并刷新脚本缓存哈希。</li>
 <h2 id="验收记录">验收记录</h2>
 <p>2026-12-18
 可读性调整：默认主题改为浅色；深色模式由纯黑调整为带环境光的深灰渐变，页面底色
-<code>#23252a</code>、卡片抬升到 <code>#30333a</code> 附近。本地
-Chromium 验证：195 个站点分入 6 个类型、41 个 S / 100 个 A / 49 个 B / 5
-个 C；桌面 1440×900 与移动 390×844
+<code>#30343b</code> 附近、卡片抬升到 <code>#3d414a</code>
+附近，侧栏与卡片间留白同步提亮。本地 Chromium 验证：195 个站点分入 6
+个类型、41 个 S / 100 个 A / 49 个 B / 5 个 C；桌面 1440×900 与移动
+390×844
 无横向溢出；搜索、分级筛选、空结果与重置、类型导航滚动与高亮、六张旗舰卡、五格
 Bento 首屏、大图预览（含上一个 / 下一个与 Esc）、浅色 /
 深色切换、<code>/</code> 聚焦搜索均通过；延迟加载截图 206/206
