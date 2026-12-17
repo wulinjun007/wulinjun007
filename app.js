@@ -38,14 +38,14 @@
     const next = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', next === 'dark' ? '#0a0a0b' : '#f5f5f7');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#151517' : '#f5f5f7');
     const btn = $('#theme-toggle');
     if (btn) btn.setAttribute('aria-label', next === 'dark' ? '切换到浅色外观' : '切换到深色外观');
   }
   function initTheme() {
     let saved = null;
     try { saved = localStorage.getItem('gallery-theme'); } catch (err) { /* ignore */ }
-    applyTheme(saved || document.documentElement.dataset.theme || 'dark');
+    applyTheme(saved || document.documentElement.dataset.theme || 'light');
     const btn = $('#theme-toggle');
     if (btn) btn.addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
