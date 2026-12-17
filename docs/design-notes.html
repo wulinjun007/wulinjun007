@@ -124,12 +124,13 @@ Spectrum（<code>adobe/react-spectrum</code>）</td>
 <ul>
 <li><strong>颜色</strong>：默认浅色底 <code>#f5f5f7</code>、白色卡片
 <code>#ffffff</code>、文字 <code>#1d1d1f</code>、次级
-<code>#636366</code>、强调蓝 <code>#0066cc</code>。深色模式参考 SIYANG
-SUO 作品集的暖金与炭黑语言，并整体抬亮：底色
-<code>#1f1f22 → #19191c → #141416</code> 渐变，叠加香槟金环境光
-<code>rgba(201,168,124,.16)</code>，卡片为
-<code>#25252a → #1e1e22</code>，文字 <code>#f4f0e8</code>、强调香槟金
-<code>#cfae80</code>。六个分类色仅用于 7px 圆点、2px
+<code>#636366</code>、强调蓝 <code>#0066cc</code>。深色模式严格参考
+SIYANG SUO 的暖金与近黑炭色语言：底色
+<code>#111012 → #0b0b0c → #080809</code> 渐变并叠加香槟金环境光
+<code>rgba(201,168,124,.22)</code>，卡片为半透明深炭玻璃
+<code>rgba(24,23,20,.62) → rgba(12,12,12,.74)</code> +
+<code>blur(18px)</code>，文字 <code>#f0ece5</code>、强调香槟金
+<code>#c9a87c</code>。六个分类色仅用于 7px 圆点、2px
 顶线与徽章，不铺大面积渐变。</li>
 <li><strong>字体</strong>：<code>-apple-system</code> /
 <code>SF Pro Display</code> / <code>PingFang SC</code>
@@ -140,9 +141,13 @@ SUO 作品集的暖金与炭黑语言，并整体抬亮：底色
 <li><strong>图像</strong>：截图统一 16:10
 裁切、顶部对齐；浅色卡片与轻微投影在截图四周形成留白画框，悬停放大 1.035
 倍，不做旋转、发光或 3D 翻转。</li>
-<li><strong>背景与空间</strong>：深色模式增加全屏 Canvas
-暖金粒子地形网格（46×27 透视波面、深度衰减线条、节点微光与 54
-个漂浮金尘），使用径向遮罩从中心向四周淡出；卡片与侧栏保持可读的实体表面，背景只作为氛围层。</li>
+<li><strong>背景与空间</strong>：深色模式采用两层固定 Canvas
+并贯穿整个页面（不随滚动消失）：底层 <code>#ambientCanvas</code> 绘制
+46×27 暖金透视地形波面、深度衰减线条、节点微光、74 颗金尘与 9
+个缓慢呼吸的柔光球；上层 <code>#dustCanvas</code> 以 <code>screen</code>
+混合叠加 5 个大尺寸金色光斑与 70
+颗细小金尘，让卡片之间、两侧留白与卡片玻璃表面都能看到缓慢流动的空间光影。移除按类型区域的灰色蒙层，侧栏
+/ 顶栏改为半透明毛玻璃，卡片保持半透明深炭玻璃以保证截图清晰。</li>
 <li><strong>文案</strong>：短句、具体数字与可验证结果，避免「赋能 /
 一站式 / 颠覆」等空泛表达；价值分级注明是编辑判断。</li>
 </ul>
@@ -193,7 +198,8 @@ SUO 作品集的暖金与炭黑语言，并整体抬亮：底色
 <tr class="even">
 <td>背景地形与金尘</td>
 <td>约 45fps 慢速波动 + 指针视差</td>
-<td>Canvas 2D 绘制，隐藏标签页/浅色模式自动停绘，不阻塞输入</td>
+<td>双层 Canvas 2D 绘制（底层地形 +
+上层金尘/光斑），隐藏标签页/浅色模式自动停绘，不阻塞输入</td>
 </tr>
 <tr class="odd">
 <td>点击涟漪</td>
@@ -203,7 +209,7 @@ SUO 作品集的暖金与炭黑语言，并整体抬亮：底色
 <tr class="even">
 <td>减弱动态效果</td>
 <td><code>prefers-reduced-motion: reduce</code> 时全部降为 0.01ms</td>
-<td>背景只绘制静态首帧，隐藏柔光球与涟漪，内容直接呈现</td>
+<td>背景只绘制静态首帧，隐藏金尘层、柔光球与涟漪，内容直接呈现</td>
 </tr>
 </tbody>
 </table>

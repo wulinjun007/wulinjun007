@@ -45,58 +45,65 @@ html[data-theme="light"] {
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --cat-game: #ff7b72;
-  --cat-hmi: #f2bd6b;
-  --cat-design: #aea9ff;
-  --cat-ai: #7fbaff;
-  --cat-business: #5fd7a0;
-  --cat-life: #49d2c4;
-  --bg: #171719;
-  --bg-soft: #1c1c20;
-  --surface: #202024;
-  --surface-2: #2a2a30;
-  --surface-3: #36363e;
-  --line: rgba(235, 225, 210, 0.12);
-  --line-strong: rgba(235, 225, 210, 0.24);
-  --text: #f4f0e8;
-  --text-2: #e2ddd3;
-  --muted: #b1aba1;
-  --dim: #918b82;
-  --accent: #cfae80;
-  --accent-hover: #e3c59a;
-  --topbar-bg: rgba(23, 23, 25, 0.72);
-  --badge-bg: rgba(16, 16, 18, 0.68);
-  --shadow-rest: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 14px 34px rgba(0, 0, 0, 0.32);
-  --shadow-card: 0 28px 70px rgba(0, 0, 0, 0.48);
-  --shadow-pop: 0 32px 90px rgba(0, 0, 0, 0.62);
-  --glow-a: rgba(201, 168, 124, 0.16);
-  --glow-b: rgba(116, 142, 178, 0.14);
-  --glow-c: rgba(201, 168, 124, 0.08);
+  --cat-game: #ff847b;
+  --cat-hmi: #f2c074;
+  --cat-design: #b3aeff;
+  --cat-ai: #86c0ff;
+  --cat-business: #6cdba8;
+  --cat-life: #59d7ca;
+  --bg: #0a0a0b;
+  --bg-soft: #0e0e10;
+  --surface: #111113;
+  --surface-2: #19191c;
+  --surface-3: #242428;
+  --line: rgba(240, 236, 229, 0.09);
+  --line-strong: rgba(240, 236, 229, 0.18);
+  --text: #f0ece5;
+  --text-2: #ddd7cd;
+  --muted: #aba398;
+  --dim: #807970;
+  --accent: #c9a87c;
+  --accent-hover: #dcc4a4;
+  --topbar-bg: rgba(10, 10, 11, 0.62);
+  --badge-bg: rgba(10, 10, 11, 0.72);
+  --shadow-rest: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-card: 0 30px 78px rgba(0, 0, 0, 0.68);
+  --shadow-pop: 0 34px 96px rgba(0, 0, 0, 0.78);
+  --glow-a: rgba(201, 168, 124, 0.2);
+  --glow-b: rgba(150, 108, 64, 0.13);
+  --glow-c: rgba(201, 168, 124, 0.1);
 }
 
-/* 深色模式：暖金粒子地形 + 炭灰渐变，呼应 SIYANG SUO 参考站的背景语言 */
+/* 深色模式：近黑暖炭 + 香槟金空间光，背景动效固定在视口并贯穿全页 */
 html[data-theme="dark"] body {
-  background-color: #171719;
+  background-color: #09090a;
   background-image:
-    radial-gradient(1200px 720px at 50% -14%, rgba(201, 168, 124, 0.16), transparent 64%),
-    radial-gradient(920px 620px at 90% 4%, rgba(112, 136, 170, 0.15), transparent 64%),
-    radial-gradient(880px 580px at 8% 82%, rgba(201, 168, 124, 0.08), transparent 70%),
-    linear-gradient(180deg, #1f1f22 0%, #19191c 46%, #141416 100%);
+    radial-gradient(1300px 820px at 50% -10%, rgba(201, 168, 124, 0.22), transparent 62%),
+    radial-gradient(1000px 720px at 94% 12%, rgba(154, 108, 60, 0.16), transparent 64%),
+    radial-gradient(920px 680px at 4% 82%, rgba(201, 168, 124, 0.13), transparent 68%),
+    radial-gradient(700px 520px at 60% 110%, rgba(120, 86, 48, 0.1), transparent 70%),
+    linear-gradient(180deg, #111012 0%, #0b0b0c 46%, #080809 100%);
   background-attachment: fixed;
 }
 #ambientCanvas {
-  position: fixed; inset: 0; width: 100%; height: 100%;
-  z-index: 0; pointer-events: none;
-  opacity: 0.96;
-  -webkit-mask-image: radial-gradient(ellipse 86% 82% at 50% 46%, #000 32%, transparent 100%);
-  mask-image: radial-gradient(ellipse 86% 82% at 50% 46%, #000 32%, transparent 100%);
+  position: fixed; inset: 0; width: 100vw; height: 100vh;
+  z-index: 0; pointer-events: none; opacity: 1;
+  -webkit-mask-image: radial-gradient(ellipse 112% 108% at 50% 45%, #000 44%, transparent 100%);
+  mask-image: radial-gradient(ellipse 112% 108% at 50% 45%, #000 44%, transparent 100%);
   transition: opacity var(--dur-3) ease;
 }
-html[data-theme="light"] #ambientCanvas { opacity: 0; }
+#dustCanvas {
+  position: fixed; inset: 0; width: 100vw; height: 100vh;
+  z-index: 3; pointer-events: none; opacity: 0.9;
+  mix-blend-mode: screen;
+  transition: opacity var(--dur-3) ease;
+}
+html[data-theme="light"] #ambientCanvas,
+html[data-theme="light"] #dustCanvas { opacity: 0; }
 #mouseOrb {
   position: fixed; top: 0; left: 0; width: 460px; height: 460px; border-radius: 50%;
-  z-index: 1; pointer-events: none; opacity: 0;
-  background: radial-gradient(circle, rgba(214, 183, 139, 0.12) 0%, rgba(201, 168, 124, 0.055) 38%, transparent 70%);
+  z-index: 4; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle, rgba(220, 190, 146, 0.15) 0%, rgba(201, 168, 124, 0.065) 38%, transparent 70%);
   transition: opacity 0.4s ease;
   will-change: transform;
 }
@@ -104,29 +111,29 @@ html[data-theme="light"] #mouseOrb { display: none; }
 .app { position: relative; z-index: 2; }
 html[data-theme="dark"] .sidebar {
   background:
-    radial-gradient(420px 280px at 0% 0%, rgba(201, 168, 124, 0.12), transparent 70%),
-    linear-gradient(180deg, rgba(32, 32, 36, 0.78), rgba(22, 22, 25, 0.86));
-  -webkit-backdrop-filter: blur(22px) saturate(120%);
-  backdrop-filter: blur(22px) saturate(120%);
+    radial-gradient(420px 300px at 0% 0%, rgba(201, 168, 124, 0.15), transparent 70%),
+    linear-gradient(180deg, rgba(14, 14, 16, 0.5), rgba(8, 8, 9, 0.64));
+  -webkit-backdrop-filter: blur(22px) saturate(125%);
+  backdrop-filter: blur(22px) saturate(125%);
 }
 html[data-theme="dark"] .directory {
-  background:
-    radial-gradient(900px 420px at 78% 0%, rgba(201, 168, 124, 0.06), transparent 70%),
-    linear-gradient(180deg, rgba(36, 36, 41, 0.42), rgba(24, 24, 27, 0.62));
-  border-top-color: rgba(235, 225, 210, 0.14);
-  border-bottom-color: rgba(235, 225, 210, 0.12);
+  background: transparent;
+  border-top-color: rgba(240, 236, 229, 0.1);
+  border-bottom-color: rgba(240, 236, 229, 0.08);
 }
 html[data-theme="dark"] .footer {
-  background: linear-gradient(180deg, rgba(25, 25, 28, 0.3), rgba(20, 20, 22, 0.8));
+  background: transparent;
 }
 html[data-theme="dark"] .card,
 html[data-theme="dark"] .feature-card {
-  background: linear-gradient(180deg, #25252a 0%, #1e1e22 100%);
-  border-color: rgba(235, 225, 210, 0.12);
+  background: linear-gradient(180deg, rgba(24, 23, 20, 0.62) 0%, rgba(12, 12, 12, 0.74) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(112%);
+  backdrop-filter: blur(18px) saturate(112%);
+  border-color: rgba(240, 236, 229, 0.13);
 }
 html[data-theme="dark"] .card:hover,
 html[data-theme="dark"] .feature-card:hover {
-  border-color: rgba(207, 174, 128, 0.42);
+  border-color: rgba(201, 168, 124, 0.5);
 }
 html[data-theme="dark"] .card .thumb,
 html[data-theme="dark"] .feature-card .thumb,
@@ -134,19 +141,23 @@ html[data-theme="dark"] .mosaic button {
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 html[data-theme="dark"] .mosaic {
-  background: linear-gradient(180deg, #26262b, #1f1f23);
-  border-color: rgba(235, 225, 210, 0.14);
+  background: rgba(13, 13, 15, 0.46);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border-color: rgba(240, 236, 229, 0.12);
 }
 html[data-theme="dark"] .tier-legend-item,
 html[data-theme="dark"] .result-pill,
 html[data-theme="dark"] .cat-counts span,
 html[data-theme="dark"] .cat-no {
-  background: rgba(40, 40, 45, 0.72);
-  border-color: rgba(235, 225, 210, 0.14);
+  background: rgba(14, 14, 16, 0.52);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-color: rgba(240, 236, 229, 0.12);
 }
 .click-ripple {
   position: fixed; width: 6px; height: 6px; border-radius: 50%;
-  background: rgba(214, 183, 139, 0.5);
+  background: rgba(220, 190, 146, 0.55);
   transform: translate(-50%, -50%) scale(1);
   pointer-events: none; z-index: 60;
   animation: ripple-expand 0.8s ease-out forwards;
@@ -686,5 +697,5 @@ html[data-theme="light"] .tier-mark[data-tier="A"] { color: #0066cc; background:
   }
   .tier-block { opacity: 1; translate: none; }
   .hero-copy > *, .hero-visual { animation: none; }
-  #mouseOrb, .click-ripple { display: none !important; }
+  #mouseOrb, #dustCanvas, .click-ripple { display: none !important; }
 }

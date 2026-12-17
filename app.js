@@ -38,7 +38,7 @@
     const next = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', next === 'dark' ? '#171719' : '#f5f5f7');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#09090a' : '#f5f5f7');
     const btn = $('#theme-toggle');
     if (btn) btn.setAttribute('aria-label', next === 'dark' ? '切换到浅色外观' : '切换到深色外观');
     window.dispatchEvent(new CustomEvent('themechange', { detail: next }));
@@ -395,14 +395,31 @@
   /* ---------- Ambient background (warm terrain mesh + orb + ripple) ---------- */
   function initAmbient() {
     const canvas = $('#ambientCanvas');
+    const dustCanvas = $('#dustCanvas');
     const orb = $('#mouseOrb');
     if (!canvas) return;
     const ctx = canvas.getContext('2d', { alpha: true });
     if (!ctx) return;
+    const dustCtx = dustCanvas ? dustCanvas.getContext('2d', { alpha: true }) : null;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const isDark = () => document.documentElement.dataset.theme === 'dark';
     const COLS = 46, ROWS = 27;
-    const particles = Array.from({ length: 54 }, (_, i) => ({
+    const bokeh = Array.from({ length: 9 }, () => ({
+      x: Math.random(), y: Math.random(), r: 46 + Math.random() * 90,
+      vx: (Math.random() - 0.5) * 0.006, vy: -0.002 - Math.random() * 0.004,
+      phase: Math.random() * Math.PI * 2, speed: 0.18 + Math.random() * 0.22
+    }));
+    const dustOrbs = Array.from({ length: 5 }, () => ({
+      x: Math.random(), y: Math.random(), r: 170 + Math.random() * 190,
+      vx: (Math.random() - 0.5) * 0.004, vy: -0.0015 - Math.random() * 0.003,
+      phase: Math.random() * Math.PI * 2, speed: 0.16 + Math.random() * 0.2
+    }));
+    const dustParticles = Array.from({ length: 70 }, (_, i) => ({
+      x: Math.random(), y: Math.random(), r: 0.7 + Math.random() * 1.5,
+      vx: (Math.random() - 0.5) * 0.006, vy: -0.003 - Math.random() * 0.007,
+      phase: Math.random() * Math.PI * 2, speed: 0.35 + Math.random() * 0.85
+    }));
+    const particles = Array.from({ length: 74 }, (_, i) => ({
       x: Math.random(), y: Math.random(), r: 0.55 + Math.random() * 1.15,
       vx: (Math.random() - 0.5) * 0.004, vy: -0.002 - Math.random() * 0.006,
       phase: Math.random() * Math.PI * 2, speed: 0.4 + Math.random() * 0.9
@@ -419,7 +436,12 @@
       canvas.width = Math.max(1, Math.round(W * dpr));
       canvas.height = Math.max(1, Math.round(H * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (reduced.matches) draw(0);
+      if (dustCanvas && dustCtx) {
+        dustCanvas.width = Math.max(1, Math.round(W * dpr));
+        dustCanvas.height = Math.max(1, Math.round(H * dpr));
+        dustCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      if (reduced.matches) { draw(0); drawDust(0); }
     }
 
     function draw(ms) {
@@ -445,10 +467,21 @@
         }
         rows.push(row);
       }
+      // Soft drifting golden bokeh orbs (background depth layer)
+      for (const o of bokeh) {
+        const bx = (((o.x + t * o.vx) % 1) + 1) % 1 * W;
+        const by = (((o.y + t * o.vy) % 1) + 1) % 1 * H;
+        const pulse = 0.55 + 0.45 * Math.sin(t * o.speed + o.phase);
+        const g = ctx.createRadialGradient(bx, by, 0, bx, by, o.r);
+        g.addColorStop(0, `rgba(206, 170, 118, ${(0.075 * pulse).toFixed(3)})`);
+        g.addColorStop(1, 'rgba(206, 170, 118, 0)');
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(bx, by, o.r, 0, Math.PI * 2); ctx.fill();
+      }
       // Depth-faded horizontal terrain lines
       for (let j = 0; j <= ROWS; j++) {
         const d = j / ROWS;
-        const alpha = 0.028 + 0.145 * Math.pow(d, 1.32);
+        const alpha = 0.045 + 0.17 * Math.pow(d, 1.28);
         ctx.beginPath();
         const row = rows[j];
         ctx.moveTo(row[0][0], row[0][1]);
@@ -463,7 +496,7 @@
         ctx.moveTo(rows[0][i][0], rows[0][i][1]);
         for (let j = 1; j <= ROWS; j++) ctx.lineTo(rows[j][i][0], rows[j][i][1]);
       }
-      ctx.strokeStyle = 'rgba(214, 186, 148, 0.06)';
+      ctx.strokeStyle = 'rgba(214, 186, 148, 0.075)';
       ctx.lineWidth = 0.6;
       ctx.stroke();
       // Sparse glowing grid nodes in foreground
@@ -471,7 +504,7 @@
         const d = j / ROWS;
         for (let i = 0; i <= COLS; i += 4) {
           const p = rows[j][i];
-          const a = 0.08 + 0.2 * d;
+          const a = 0.1 + 0.24 * d;
           ctx.beginPath();
           ctx.arc(p[0], p[1], 0.7 + d * 0.5, 0, Math.PI * 2);
           ctx.fillStyle = `rgba(230, 203, 164, ${a.toFixed(3)})`;
@@ -491,11 +524,40 @@
       }
     }
 
+    function drawDust(ms) {
+      if (!dustCtx || !W || !H || !isDark()) return;
+      const t = ms * 0.001;
+      dustCtx.clearRect(0, 0, W, H);
+      // Large soft gold bokeh drifting across the whole interface (visible through / over cards)
+      for (const o of dustOrbs) {
+        const bx = (((o.x + t * o.vx) % 1) + 1) % 1 * W;
+        const by = (((o.y + t * o.vy) % 1) + 1) % 1 * H;
+        const pulse = 0.55 + 0.45 * Math.sin(t * o.speed + o.phase);
+        const g = dustCtx.createRadialGradient(bx, by, 0, bx, by, o.r);
+        g.addColorStop(0, `rgba(214, 178, 126, ${(0.075 * pulse).toFixed(3)})`);
+        g.addColorStop(0.55, `rgba(201, 168, 124, ${(0.03 * pulse).toFixed(3)})`);
+        g.addColorStop(1, 'rgba(201, 168, 124, 0)');
+        dustCtx.fillStyle = g;
+        dustCtx.beginPath(); dustCtx.arc(bx, by, o.r, 0, Math.PI * 2); dustCtx.fill();
+      }
+      for (const p of dustParticles) {
+        const x = (((p.x + t * p.vx) % 1) + 1) % 1 * W;
+        const y = (((p.y + t * p.vy) % 1) + 1) % 1 * H;
+        const twinkle = 0.5 + 0.5 * Math.sin(t * p.speed + p.phase);
+        const a = 0.14 + twinkle * 0.34;
+        dustCtx.beginPath();
+        dustCtx.arc(x, y, p.r, 0, Math.PI * 2);
+        dustCtx.fillStyle = `rgba(240, 214, 174, ${a.toFixed(3)})`;
+        dustCtx.fill();
+      }
+    }
+
     function loop(ms) {
       raf = requestAnimationFrame(loop);
       if (document.hidden) return;
       if (!isDark()) {
         if (orb) orb.style.opacity = '0';
+        if (dustCtx) dustCtx.clearRect(0, 0, W, H);
         return;
       }
       // ~45fps is enough for a slow ambient mesh and saves battery
@@ -509,6 +571,7 @@
         orb.style.transform = `translate3d(${(orbX - 230).toFixed(1)}px, ${(orbY - 230).toFixed(1)}px, 0)`;
       }
       draw(ms);
+      drawDust(ms);
     }
 
     function startMotion() {
@@ -543,7 +606,7 @@
       setTimeout(() => ripple.remove(), 850);
     }, { passive: true });
     window.addEventListener('themechange', () => {
-      if (reduced.matches) draw(0);
+      if (reduced.matches) { draw(0); drawDust(0); }
     });
     reduced.addEventListener?.('change', startMotion);
     resize();
