@@ -38,9 +38,10 @@
     const next = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', next === 'dark' ? '#30343b' : '#f5f5f7');
+    if (meta) meta.setAttribute('content', next === 'dark' ? '#171719' : '#f5f5f7');
     const btn = $('#theme-toggle');
     if (btn) btn.setAttribute('aria-label', next === 'dark' ? '切换到浅色外观' : '切换到深色外观');
+    window.dispatchEvent(new CustomEvent('themechange', { detail: next }));
   }
   function initTheme() {
     let saved = null;
@@ -390,9 +391,169 @@
     });
   }
 
+
+  /* ---------- Ambient background (warm terrain mesh + orb + ripple) ---------- */
+  function initAmbient() {
+    const canvas = $('#ambientCanvas');
+    const orb = $('#mouseOrb');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d', { alpha: true });
+    if (!ctx) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const isDark = () => document.documentElement.dataset.theme === 'dark';
+    const COLS = 46, ROWS = 27;
+    const particles = Array.from({ length: 54 }, (_, i) => ({
+      x: Math.random(), y: Math.random(), r: 0.55 + Math.random() * 1.15,
+      vx: (Math.random() - 0.5) * 0.004, vy: -0.002 - Math.random() * 0.006,
+      phase: Math.random() * Math.PI * 2, speed: 0.4 + Math.random() * 0.9
+    }));
+    let W = 0, H = 0, dpr = 1;
+    let px = 0, py = 0, tx = 0, ty = 0;
+    let orbX = 0, orbY = 0, orbTX = 0, orbTY = 0, orbVisible = false;
+    let raf = 0;
+    let lastFrame = 0;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      W = window.innerWidth; H = window.innerHeight;
+      canvas.width = Math.max(1, Math.round(W * dpr));
+      canvas.height = Math.max(1, Math.round(H * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (reduced.matches) draw(0);
+    }
+
+    function draw(ms) {
+      if (!ctx || !W || !H || !isDark()) return;
+      const t = ms * 0.001;
+      ctx.clearRect(0, 0, W, H);
+      const cx = W * 0.5 + px * 26;
+      const rows = [];
+      for (let j = 0; j <= ROWS; j++) {
+        const d = j / ROWS;
+        const persp = Math.pow(d, 1.42);
+        const yBase = H * (0.10 + 0.94 * persp);
+        const spanX = W * (0.40 + 0.92 * persp);
+        const amp = H * 0.05 * (0.35 + persp * 1.15);
+        const row = [];
+        for (let i = 0; i <= COLS; i++) {
+          const u = i / COLS - 0.5;
+          const wave = Math.sin(u * 6.4 + t * 0.24 + py * 0.9) * Math.cos(d * 5.0 - t * 0.17 + u * 1.7);
+          const ripple = Math.sin(u * 10.5 - d * 4.2 + t * 0.34) * 0.42;
+          const x = cx + u * spanX + Math.sin(d * 4.6 + t * 0.19 + u * 2.2) * W * 0.012 * persp;
+          const y = yBase + (wave + ripple) * amp - H * 0.055 * persp + py * 14 * persp + Math.cos(t * 0.11 + j * 0.35) * 4;
+          row.push([x, y]);
+        }
+        rows.push(row);
+      }
+      // Depth-faded horizontal terrain lines
+      for (let j = 0; j <= ROWS; j++) {
+        const d = j / ROWS;
+        const alpha = 0.028 + 0.145 * Math.pow(d, 1.32);
+        ctx.beginPath();
+        const row = rows[j];
+        ctx.moveTo(row[0][0], row[0][1]);
+        for (let i = 1; i <= COLS; i++) ctx.lineTo(row[i][0], row[i][1]);
+        ctx.strokeStyle = `rgba(214, 186, 148, ${alpha.toFixed(3)})`;
+        ctx.lineWidth = 0.55 + d * 0.55;
+        ctx.stroke();
+      }
+      // Vertical contour lines
+      ctx.beginPath();
+      for (let i = 0; i <= COLS; i++) {
+        ctx.moveTo(rows[0][i][0], rows[0][i][1]);
+        for (let j = 1; j <= ROWS; j++) ctx.lineTo(rows[j][i][0], rows[j][i][1]);
+      }
+      ctx.strokeStyle = 'rgba(214, 186, 148, 0.06)';
+      ctx.lineWidth = 0.6;
+      ctx.stroke();
+      // Sparse glowing grid nodes in foreground
+      for (let j = 4; j <= ROWS; j += 3) {
+        const d = j / ROWS;
+        for (let i = 0; i <= COLS; i += 4) {
+          const p = rows[j][i];
+          const a = 0.08 + 0.2 * d;
+          ctx.beginPath();
+          ctx.arc(p[0], p[1], 0.7 + d * 0.5, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(230, 203, 164, ${a.toFixed(3)})`;
+          ctx.fill();
+        }
+      }
+      // Floating gold dust
+      for (const p of particles) {
+        const x = (((p.x + t * p.vx) % 1) + 1) % 1 * W;
+        const y = (((p.y + t * p.vy) % 1) + 1) % 1 * H;
+        const twinkle = 0.5 + 0.5 * Math.sin(t * p.speed + p.phase);
+        const a = 0.2 + twinkle * 0.34;
+        ctx.beginPath();
+        ctx.arc(x, y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(226, 198, 159, ${a.toFixed(3)})`;
+        ctx.fill();
+      }
+    }
+
+    function loop(ms) {
+      raf = requestAnimationFrame(loop);
+      if (document.hidden) return;
+      if (!isDark()) {
+        if (orb) orb.style.opacity = '0';
+        return;
+      }
+      // ~45fps is enough for a slow ambient mesh and saves battery
+      if (ms - lastFrame < 22) return;
+      lastFrame = ms;
+      px += (tx - px) * 0.05;
+      py += (ty - py) * 0.05;
+      if (orb) {
+        orbX += (orbTX - orbX) * 0.08;
+        orbY += (orbTY - orbY) * 0.08;
+        orb.style.transform = `translate3d(${(orbX - 230).toFixed(1)}px, ${(orbY - 230).toFixed(1)}px, 0)`;
+      }
+      draw(ms);
+    }
+
+    function startMotion() {
+      if (reduced.matches) {
+        if (raf) { cancelAnimationFrame(raf); raf = 0; }
+        resize();
+        return;
+      }
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+
+    window.addEventListener('resize', resize, { passive: true });
+    window.addEventListener('pointermove', event => {
+      if (!isDark() || reduced.matches) return;
+      tx = (event.clientX / Math.max(1, W) - 0.5) * 2;
+      ty = (event.clientY / Math.max(1, H) - 0.5) * 2;
+      orbTX = event.clientX; orbTY = event.clientY;
+      if (orb && !orbVisible) { orbVisible = true; orb.style.opacity = '1'; }
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => {
+      if (orb) orb.style.opacity = '0';
+      orbVisible = false;
+    });
+    document.addEventListener('pointerdown', event => {
+      if (!isDark() || reduced.matches) return;
+      if (event.target.closest('input, textarea, select')) return;
+      const ripple = document.createElement('div');
+      ripple.className = 'click-ripple';
+      ripple.style.left = `${event.clientX}px`;
+      ripple.style.top = `${event.clientY}px`;
+      document.body.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 850);
+    }, { passive: true });
+    window.addEventListener('themechange', () => {
+      if (reduced.matches) draw(0);
+    });
+    reduced.addEventListener?.('change', startMotion);
+    resize();
+    startMotion();
+  }
+
   /* ---------- Init ---------- */
   function init() {
     initTheme();
+    initAmbient();
     renderCatNav();
     renderTierFilter();
     renderTierLegend();
