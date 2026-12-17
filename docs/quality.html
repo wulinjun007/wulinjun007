@@ -1,27 +1,15 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.14" />
+  <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>quality</title>
   <style>
-    /* Default styles provided by pandoc.
-    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-    */
+    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    em, em em em, em em em em em {
-      font-style: italic;
-    }
-    em em, em em em em {
-      font-style: normal;
-    }
-    div.columns{display: flex; gap: 1.5em;}
-    div.column{flex: auto;}
-    @media screen {
-    div.columns{gap: min(4vw, 1.5em);}
-    div.column{overflow-x: auto;}
-    }
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -32,27 +20,8 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    @media print {
-      html {
-        color-scheme: light only;
-      }
-      html, body, pre, code {
-        background-color: transparent;
-      }
-      body, a, a:visited, blockquote {
-        color: black;
-      }
-      pre, code {
-        padding: 0;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }  </style>
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
   <link rel="stylesheet" href="../docs.css" />
 </head>
 <body>
@@ -60,7 +29,11 @@
 <h1 class="title">quality</h1>
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
-<p>采集日期：2026-12-13（中国时间）。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
+<p>采集日期：2026-12-13（中国时间）。2026-12-18
+完成全量归档同步，当前图集共 195 个公开可访问站点，项目数以
+<code>site-data.json</code> 和生成后的 README 为准；下方 75
+项与验收数字为 2026-12-13
+基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub
 README 与独立网页，并非 Apple 官方认证或原生界面实现。</p>
 <h2 id="范围与素材">范围与素材</h2>
@@ -77,58 +50,63 @@ README 时，<code>life-stage-fears</code> 和 <code>love-practice</code>
 页面，截图显示实际开场和部分车身，非完整交互验收。模拟站、复刻站和研究项目的性质以各项目原文为准，不据此声称官方认证、商业效果或个人独立完成全部内容。公开素材的再展示权利未逐项独立核实。</p>
 <h2 id="要求与验收">要求与验收</h2>
 <table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
 <thead>
-<tr>
+<tr class="header">
 <th>要求</th>
 <th>检查方法</th>
 <th>结果</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>每个可用网站有首页截图及可点击入口</td>
 <td>根据 API 清单逐项对应 75
 个项目；浏览器访问截图原页，核对图像路径、站点与源码链接字段</td>
 <td>通过：75 个页面截图；75
 个项目包含截图、站点、仓库字段；实际内容和功能不是全面审计</td>
 </tr>
-<tr>
+<tr class="even">
 <td>搜索、分类、空结果及重置</td>
 <td>本地浏览器操作对应控件</td>
 <td>通过：搜索 Game UX Lab，HMI 分类显示 7 项，空结果及重置正常</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>图片可用</td>
 <td>本地浏览器逐一请求 75 张 WebP</td>
 <td>通过：75/75 响应成功</td>
 </tr>
-<tr>
+<tr class="even">
 <td>小屏显示</td>
 <td>Chromium 390×844 视口检查页面宽度</td>
 <td>通过：文档宽与视口均为 390px；不是实机测试</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>桌面首屏</td>
 <td>Chromium 1440×900 截图检查</td>
 <td>通过：标题、文字、图片、入口可见</td>
 </tr>
-<tr>
+<tr class="even">
 <td>GitHub 资料页和 Pages 的在线渲染</td>
 <td>Chromium 访问资料页与 Pages；检查图像数量、搜索筛选及资源响应</td>
 <td>通过：资料页实际渲染 75 张图片；Pages 返回 200，75
 项、搜索、筛选、空结果、重置及 75/75 图片请求通过</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>深色模式与辅助技术</td>
 <td>需真实 GitHub 主题和读屏器检查</td>
 <td>未验证；README 保留图片替代文字和文字链接</td>
 </tr>
-<tr>
+<tr class="even">
 <td>真实访客能否找到作品</td>
 <td>招聘方、同行或自用者任务观察</td>
 <td>未验证；不将页面完成等同于求职或商业效果</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>费用与 Token</td>
 <td>本次新增付费；平台可测 Token</td>
 <td>新增付费 0 元；Token 用量未知</td>
@@ -138,19 +116,68 @@ README 时，<code>life-stage-fears</code> 和 <code>love-practice</code>
 <p>五条硬线：拿得到、看得懂、查得到、接得上、验过了，以上以已执行的文件、自动和浏览器检查为界；真实访客反馈、截图素材权利及各项目内部流程仍待验证。</p>
 <h2 id="可复查材料">可复查材料</h2>
 <ul>
-<li><a href="site-inventory.json">站点盘点</a>：原始 URL、GitHub
-仓库、响应和采集时间。</li>
-<li><a
-href="capture-log.json">截图检查记录</a>：每个入口的浏览器响应、标题与最终地址。</li>
-<li><a href="benchmark.md">GitHub 前 20 对标和 Apple
+<li><p>2026-12-16 新增 Beyond the Grid：独立子站首页返回
+200；隔离浏览器确认标题、14 张案例卡与主图解码无脚本错误，并采集 960×600
+WebP 首页截图。同步更新
+<code>site-data.json</code>、<code>site-inventory.json</code>、<code>capture-log.json</code>、README
+与
+<code>sites.js</code>。这次是入口与截图验收，不替代子站自身的功能检查。</p></li>
+<li><p><a href="site-inventory.json">站点盘点</a>：原始 URL、GitHub
+仓库、响应和采集时间。</p></li>
+<li><p><a
+href="capture-log.json">截图检查记录</a>：每个入口的浏览器响应、标题与最终地址。</p></li>
+<li><p><a href="benchmark.md">GitHub 前 20 对标和 Apple
 一手资料</a>：检索口径、仓库链接、适用性与局限。Star
-是热度，不等于质量。</li>
-<li><a href="strategy.md">需求深化、第一性原理、AI 与风险</a>。</li>
-<li><a
+是热度，不等于质量。</p></li>
+<li><p><a href="strategy.md">需求深化、第一性原理、AI
+与风险</a>。</p></li>
+<li><p><a
 href="performance.md">性能分析</a>：基于实际代码与本机测量，解释性能瓶颈、潜在改进和“100
-倍”主张的证据边界。</li>
-<li><a
-href="automation-research.md">自动化工作台研究</a>：候选、文档证据和试跑边界。</li>
+倍”主张的证据边界。</p></li>
+<li><p><a
+href="automation-research.md">自动化工作台研究</a>：候选、文档证据和试跑边界。</p></li>
+<li><p>2026-12-16 增量（含「老年文娱」首页 200、960×600 WebP
+截图）：图集新增多个站点，共 81 项；本次复核「方案现场」首页
+200、960×600 WebP
+截图与图集生成，其余增量条目随仓库数据收录。另新增「照护流水线」（care-workbench-atlas）：首页
+200、960×600 WebP 截图，已写入
+site-data.json、site-inventory.json、capture-log.json，并重新生成 README
+与 sites.js。</p></li>
+<li><p>2026-12-16 复核「关于死亡的三件事」（death-education）：首页
+200，替换为最新版 960×600 WebP
+截图（含工具箱导航与首页照片），简介更新为含工具箱与 51 条来源；已写入
+site-data.json、site-inventory.json，并重新生成 README 与
+sites.js。</p></li>
+<li><p>2026-12-16 新增「练习爱」（lianxiai）：首页 200，根地址自动跳转到
+<code>/lianxiai/prototype/</code>，960×600 WebP 截图；已写入
+site-data.json、site-inventory.json、capture-log.json，并重新生成 README
+与 sites.js。本次只核对首页可访问、抽查 19 个文件返回 200、375–1440
+像素七种屏宽无横向溢出，不构成功能全面验收；课程的教学效果尚未验证。</p></li>
+<li><p>2026-12-16 新增「生活解法库」（life-skills-atlas）：独立 GitHub
+Pages 首页返回
+200，实测中文搜索、打开详情和切换邪修解法通过。截图为正式页面实拍，960×600
+WebP。项目已加入「生活与知识探索」。</p></li>
+</ul>
+<h2 id="全量归档同步">2026-12-18 全量归档同步</h2>
+<ul>
+<li>通过 GitHub API 盘点账号全部仓库：共 227 个，其中公开 219 个、私有 8
+个；私有仓库按要求未纳入。</li>
+<li>公开仓库中 191 个启用了 GitHub Pages；排除 2 个首页返回 404
+的仓库（<code>merach-design-system</code>、<code>merach-design-system-replica</code>），并移除画廊中原有的
+<code>merach-design-system-replica</code>
+失效条目。排除图集自身（<code>wulinjun007</code>）后，加上账号主页站点
+<code>wulinjun007.github.io</code>，共 188 个公开可访问的顶级 Pages
+站点；连同原有 5 个子路径站点与 2 个独立外部部署，图集当前共 <strong>195
+项</strong>。</li>
+<li>本次新增 93 个站点：每个均补充 960×600 WebP
+首页截图、标题、简介、分类、站点链接与仓库链接，并同步更新
+<code>site-data.json</code>、<code>sites.js</code>、README、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>。</li>
+<li>最终逐项 HTTP 检查（2026-12-17 UTC）：195/195 返回 200，195
+张截图文件齐全。<code>sidebiz-04-figma-ai-workflow</code> 与
+<code>sidebiz-05-automotive-hmi-knowledge-base</code> 线上页面存在
+<code>\&lt;/script&gt;</code>
+转义问题导致浏览器无法渲染正文，截图时仅修正脚本闭合标签以采集首屏画面。</li>
+<li>公开范围、页面功能与截图素材权利仍以本文前述声明为限。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在
@@ -158,5 +185,8 @@ href="automation-research.md">自动化工作台研究</a>：候选、文档证�
 <code>python3 tools/sync-gallery.py</code>，同步生成
 <code>sites.js</code> 和
 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。</p>
+<h2 id="folio-index-增量同步-2026-12-16">Folio Index 增量同步 ·
+2026-12-16</h2>
+<p>追加作品集索引独立子站，目录从99条到100条。README与sites.js由site-data.json生成，已有项目数据保持。此条预览为本站原创机制图，单独imageAlt明确非首页截图；默认截图说明仍用于原有条目。HTTP与部署验证见本次同步记录。</p>
 </body>
 </html>

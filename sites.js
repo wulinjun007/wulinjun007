@@ -723,15 +723,6 @@ window.SITES = [
     "image": "lightvela-rebuild.webp"
   },
   {
-    "name": "merach-design-system-replica",
-    "title": "Merach 设计系统复刻",
-    "description": "介绍 | Merach Design System",
-    "category": "设计与创意工具",
-    "url": "https://wulinjun007.github.io/merach-design-system-replica/",
-    "repo": "https://github.com/wulinjun007/merach-design-system-replica",
-    "image": "merach-design-system-replica.webp"
-  },
-  {
     "name": "motion-atlas",
     "title": "Motion Atlas",
     "description": "Motion Atlas · 交互动态参考集 — 原创动效体验、开源项目与全球网页参考",
@@ -930,5 +921,935 @@ window.SITES = [
     "repo": "https://github.com/wulinjun007/design-atlas/tree/main/folio-index",
     "image": "folio-index.png",
     "image_alt": "Folio Index作品集索引：本地工作流证据与恢复机制图，非首页截图"
+  },
+  {
+    "name": "ai-game-remakes-visual",
+    "title": "AI 复刻游戏目录",
+    "description": "AI 制作 / 复刻游戏目录：带缩略图、玩法说明与直达链接，按分类与质量浏览。",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/ai-game-remakes-visual/",
+    "repo": "https://github.com/wulinjun007/ai-game-remakes-visual",
+    "image": "ai-game-remakes-visual.webp",
+    "image_alt": "AI 复刻游戏目录 网站首页截图"
+  },
+  {
+    "name": "ai-intelligence-systems",
+    "title": "AI 与智能体系",
+    "description": "围绕通用与垂直模型、AI for Science、具身智能、算力基础设施与全球区域格局的深度研究，以及 20 个开源多智能体工作台实证基准。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/ai-intelligence-systems/",
+    "repo": "https://github.com/wulinjun007/ai-intelligence-systems",
+    "image": "ai-intelligence-systems.webp",
+    "image_alt": "AI 与智能体系 网站首页截图"
+  },
+  {
+    "name": "ai-strategy-workbench",
+    "title": "AI 时代个人战略工作台",
+    "description": "三条可走通的路径、四个年薪使用层级、18 个开源工作台调研、风险清单与价值验证。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/ai-strategy-workbench/",
+    "repo": "https://github.com/wulinjun007/ai-strategy-workbench",
+    "image": "ai-strategy-workbench.webp",
+    "image_alt": "AI 时代个人战略工作台 网站首页截图"
+  },
+  {
+    "name": "ai-workflow-fieldguide",
+    "title": "AI 工作流研究",
+    "description": "从真实任务、证据与验证开始，理解 AI 工作流、智能体与部署。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/ai-workflow-fieldguide/",
+    "repo": "https://github.com/wulinjun007/ai-workflow-fieldguide",
+    "image": "ai-workflow-fieldguide.webp",
+    "image_alt": "AI 工作流研究 网站首页截图"
+  },
+  {
+    "name": "appleslides-replica",
+    "title": "Apple Slides",
+    "description": "探索 Apple 发布会演示文稿的 bento 风格画廊，可按时间和类别筛选。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/appleslides-replica/",
+    "repo": "https://github.com/wulinjun007/appleslides-replica",
+    "image": "appleslides-replica.webp",
+    "image_alt": "Apple Slides 网站首页截图"
+  },
+  {
+    "name": "art-practice-lab",
+    "title": "艺术定制实践所",
+    "description": "抽象绘画、肖像与艺术定制：从需求、报价到验证的实践指南。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/art-practice-lab/",
+    "repo": "https://github.com/wulinjun007/art-practice-lab",
+    "image": "art-practice-lab.webp",
+    "image_alt": "艺术定制实践所 网站首页截图"
+  },
+  {
+    "name": "career-skill-atlas",
+    "title": "全球职业能力地图 · 职图 Atlas",
+    "description": "探索 132 个中文岗位、35 个岗位族、16 类能力和 14 种企业付费结果；比较岗位、九问自测与全球职业资料。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/career-skill-atlas/",
+    "repo": "https://github.com/wulinjun007/career-skill-atlas",
+    "image": "career-skill-atlas.webp",
+    "image_alt": "全球职业能力地图 · 职图 Atlas 网站首页截图"
+  },
+  {
+    "name": "chat-01-echo-era-ip-bible",
+    "title": "回响纪元 · 原创 IP 设定库与矛盾检查台",
+    "description": "20 角色、30 场景、100 事件、10 主线的原创故事设定库，带 8 类矛盾检查、版本记录、世界图谱和四种改编导出。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/chat-01-echo-era-ip-bible/",
+    "repo": "https://github.com/wulinjun007/chat-01-echo-era-ip-bible",
+    "image": "chat-01-echo-era-ip-bible.webp",
+    "image_alt": "回响纪元 · 原创 IP 设定库与矛盾检查台 网站首页截图"
+  },
+  {
+    "name": "chat-02-fog-harbor-bookshop",
+    "title": "雾山书港 WSG · 故事世界编号台账",
+    "description": "山城、雾港、旧书店的原创故事世界：统一编号台账、一致性检查、分镜校验、复用矩阵与 Fountain 导出。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/chat-02-fog-harbor-bookshop/",
+    "repo": "https://github.com/wulinjun007/chat-02-fog-harbor-bookshop",
+    "image": "chat-02-fog-harbor-bookshop.webp",
+    "image_alt": "雾山书港 WSG · 故事世界编号台账 网站首页截图"
+  },
+  {
+    "name": "chat-03-ux-evidence-ledger",
+    "title": "改版证据账本",
+    "description": "49 条公开改版案例按 7 字段结构化、A–D 分级，附 A/B 复算器与样本量计算器；数据来自对话，未独立核验。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/chat-03-ux-evidence-ledger/",
+    "repo": "https://github.com/wulinjun007/chat-03-ux-evidence-ledger",
+    "image": "chat-03-ux-evidence-ledger.webp",
+    "image_alt": "改版证据账本 网站首页截图"
+  },
+  {
+    "name": "chat-04-indie-mechanic-table",
+    "title": "机制周期表 · 独立游戏机制图谱",
+    "description": "36 个抽象游戏机制、7 个家族；实时查看需求覆盖、协同、冲突与玩家抱怨，并导出设计简报。",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/chat-04-indie-mechanic-table/",
+    "repo": "https://github.com/wulinjun007/chat-04-indie-mechanic-table",
+    "image": "chat-04-indie-mechanic-table.webp",
+    "image_alt": "机制周期表 · 独立游戏机制图谱 网站首页截图"
+  },
+  {
+    "name": "chat-05-game-ui-component-system",
+    "title": "游戏交互组件体系 CH-05",
+    "description": "30 个游戏高频组件、9 种状态、11 条组合规则；在线勾选状态，查看冲突、主视觉优先级与可执行验收用例。",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/chat-05-game-ui-component-system/",
+    "repo": "https://github.com/wulinjun007/chat-05-game-ui-component-system",
+    "image": "chat-05-game-ui-component-system.webp",
+    "image_alt": "游戏交互组件体系 CH-05 网站首页截图"
+  },
+  {
+    "name": "chat-06-complaint-cluster-local-tools",
+    "title": "抱怨小票 · 把差评变成更简单的工具",
+    "description": "把差评粘进来，本地分成 6 类抱怨、算出机会分，再把最值得做的小工具写成可验证的范围卡；不上传、断网可用。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-06-complaint-cluster-local-tools/",
+    "repo": "https://github.com/wulinjun007/chat-06-complaint-cluster-local-tools",
+    "image": "chat-06-complaint-cluster-local-tools.webp",
+    "image_alt": "抱怨小票 · 把差评变成更简单的工具 网站首页截图"
+  },
+  {
+    "name": "chat-07-i18n-render-db",
+    "title": "多语言组件验收数据库",
+    "description": "10 种语言 × 10 类界面文本在真实浏览器里量宽度、数行数、查溢出，并分栏记录谁翻的、谁审过、实际怎么渲染。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/chat-07-i18n-render-db/",
+    "repo": "https://github.com/wulinjun007/chat-07-i18n-render-db",
+    "image": "chat-07-i18n-render-db.webp",
+    "image_alt": "多语言组件验收数据库 网站首页截图"
+  },
+  {
+    "name": "chat-08-procurement-signals",
+    "title": "采购公告拆账台",
+    "description": "机器人、汽车 HMI、游戏、设计服务、AI 应用五个行业公开采购：把整包金额、分项单价、预算、合同上限分开记，看清哪些需求真有钱。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-08-procurement-signals/",
+    "repo": "https://github.com/wulinjun007/chat-08-procurement-signals",
+    "image": "chat-08-procurement-signals.webp",
+    "image_alt": "采购公告拆账台 网站首页截图"
+  },
+  {
+    "name": "chat-09-ai-automation-cases",
+    "title": "AI 自动化落地案例",
+    "description": "29 条全球 AI 自动化记录按 7 项证据分级，18 个开源项目逐个核验，挑一条 7 天内能复现的。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/chat-09-ai-automation-cases/",
+    "repo": "https://github.com/wulinjun007/chat-09-ai-automation-cases",
+    "image": "chat-09-ai-automation-cases.webp",
+    "image_alt": "AI 自动化落地案例 网站首页截图"
+  },
+  {
+    "name": "chat-10-ai-work-benchmark",
+    "title": "AI 模型工作能力基准",
+    "description": "比较 AI 模型真实工作能力的公开基准与私有保留题，含可用的记录与计分工具。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/chat-10-ai-work-benchmark/",
+    "repo": "https://github.com/wulinjun007/chat-10-ai-work-benchmark",
+    "image": "chat-10-ai-work-benchmark.webp",
+    "image_alt": "AI 模型工作能力基准 网站首页截图"
+  },
+  {
+    "name": "chat-11-neon-talk-cards",
+    "title": "今晚聊什么 — 100 张原创社交话题卡",
+    "description": "100 张原创社交话题卡：五类各 20 张，按人数、时长、深度排好一局卡单和主持稿，可计时、可跳过、可打印。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-11-neon-talk-cards/",
+    "repo": "https://github.com/wulinjun007/chat-11-neon-talk-cards",
+    "image": "chat-11-neon-talk-cards.webp",
+    "image_alt": "今晚聊什么 — 100 张原创社交话题卡 网站首页截图"
+  },
+  {
+    "name": "chat-12-eldercare-procurement-db",
+    "title": "养老采购案例检索台",
+    "description": "15 条养老与生活协助采购案例（来自对话，未独立核验）：分面检索、预算估算、验收清单、CSV 导出。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-12-eldercare-procurement-db/",
+    "repo": "https://github.com/wulinjun007/chat-12-eldercare-procurement-db",
+    "image": "chat-12-eldercare-procurement-db.webp",
+    "image_alt": "养老采购案例检索台 网站首页截图"
+  },
+  {
+    "name": "chat-13-eldercare-service-flow",
+    "title": "养老机构适老化预约服务",
+    "description": "养老机构非医疗服务的适老化预约流程：状态、文案、异常与验收，可交互演练。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-13-eldercare-service-flow/",
+    "repo": "https://github.com/wulinjun007/chat-13-eldercare-service-flow",
+    "image": "chat-13-eldercare-service-flow.webp",
+    "image_alt": "养老机构适老化预约服务 网站首页截图"
+  },
+  {
+    "name": "chat-14-elder-ux-checklist",
+    "title": "适老服务体验检查表",
+    "description": "非医疗服务的适老化体验检查表：17 项、6 个环节、问题库与界面线框，可在线评审并导出。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-14-elder-ux-checklist/",
+    "repo": "https://github.com/wulinjun007/chat-14-elder-ux-checklist",
+    "image": "chat-14-elder-ux-checklist.webp",
+    "image_alt": "适老服务体验检查表 网站首页截图"
+  },
+  {
+    "name": "chat-15-social-event-demand",
+    "title": "线下兴趣活动需求库 · 复参簿",
+    "description": "把桌游、城市散步、读书会、写生、兴趣交友的人数、价格、频率、结构和回头信号整理成可查的库，并配到场与回头统计工具。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-15-social-event-demand/",
+    "repo": "https://github.com/wulinjun007/chat-15-social-event-demand",
+    "image": "chat-15-social-event-demand.webp",
+    "image_alt": "线下兴趣活动需求库 · 复参簿 网站首页截图"
+  },
+  {
+    "name": "chat-16-used-gadget-prices",
+    "title": "二手数码价签台",
+    "description": "100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；下架不算成交。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-16-used-gadget-prices/",
+    "repo": "https://github.com/wulinjun007/chat-16-used-gadget-prices",
+    "image": "chat-16-used-gadget-prices.webp",
+    "image_alt": "二手数码价签台 网站首页截图"
+  },
+  {
+    "name": "chat-17-xianyu-niche-validator",
+    "title": "闲鱼细分市场验证台",
+    "description": "把对话里的 20 个闲鱼细分市场按证据级别排开，再用手动抽样记录挂牌价、想要人数、卖掉了标识与评价，算出建议结论。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-17-xianyu-niche-validator/",
+    "repo": "https://github.com/wulinjun007/chat-17-xianyu-niche-validator",
+    "image": "chat-17-xianyu-niche-validator.webp",
+    "image_alt": "闲鱼细分市场验证台 网站首页截图"
+  },
+  {
+    "name": "chat-18-accessory-compat-guide",
+    "title": "数码配件兼容性检查",
+    "description": "填充电器、线、设备参数，查出充电、数据、视频、无线充整条链路里最弱的一环；附 EDID 解码与兼容规则库。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-18-accessory-compat-guide/",
+    "repo": "https://github.com/wulinjun007/chat-18-accessory-compat-guide",
+    "image": "chat-18-accessory-compat-guide.webp",
+    "image_alt": "数码配件兼容性检查 网站首页截图"
+  },
+  {
+    "name": "chat-19-micro-event-ledger",
+    "title": "小型活动经营账本",
+    "description": "把成都/重庆 6/12/20 人活动成本、取消退款梯度、三个可重复方案和转化复购指标，做成一套能直接算的账本。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-19-micro-event-ledger/",
+    "repo": "https://github.com/wulinjun007/chat-19-micro-event-ledger",
+    "image": "chat-19-micro-event-ledger.webp",
+    "image_alt": "小型活动经营账本 网站首页截图"
+  },
+  {
+    "name": "chat-20-monitor-dispute-kit",
+    "title": "二手显示器争议卷宗",
+    "description": "把六类二手显示器交易争议和五份模板做成可填写的卷宗：披露表体检、商品介绍生成、照片与打包清单、交易成本核算。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-20-monitor-dispute-kit/",
+    "repo": "https://github.com/wulinjun007/chat-20-monitor-dispute-kit",
+    "image": "chat-20-monitor-dispute-kit.webp",
+    "image_alt": "二手显示器争议卷宗 网站首页截图"
+  },
+  {
+    "name": "chat-21-unmet-needs-wall",
+    "title": "消费者未满足需求墙",
+    "description": "把六类消费者痛点拆成 22 张便利贴，粘贴评论自动归类并找出跨品牌重复的问题，计算抽样量并给机会点打分。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-21-unmet-needs-wall/",
+    "repo": "https://github.com/wulinjun007/chat-21-unmet-needs-wall",
+    "image": "chat-21-unmet-needs-wall.webp",
+    "image_alt": "消费者未满足需求墙 网站首页截图"
+  },
+  {
+    "name": "chat-22-ecom-true-profit",
+    "title": "真实电商利润台",
+    "description": "按对话 22 的公式算单品净利润：平台费、广告、退货之后卖 100 元到手 7.8 元；含利润瀑布图、退货敏感度与带公式 Excel 模型。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-22-ecom-true-profit/",
+    "repo": "https://github.com/wulinjun007/chat-22-ecom-true-profit",
+    "image": "chat-22-ecom-true-profit.webp",
+    "image_alt": "真实电商利润台 网站首页截图"
+  },
+  {
+    "name": "chat-23-chengyu-rent-compare",
+    "title": "成渝租房同类对照",
+    "description": "成都、重庆租房挂牌与成交的同类房源对照：单价、让价估算、同类中位比较、核验清单，数据可导入导出。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-23-chengyu-rent-compare/",
+    "repo": "https://github.com/wulinjun007/chat-23-chengyu-rent-compare",
+    "image": "chat-23-chengyu-rent-compare.webp",
+    "image_alt": "成渝租房同类对照 网站首页截图"
+  },
+  {
+    "name": "chat-24-reno-quote-audit",
+    "title": "装修报价体检",
+    "description": "装修报价单体检工具：对照标准项目库检查单位口径、参考区间、重复计费与漏项，并逐行复算合计。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-24-reno-quote-audit/",
+    "repo": "https://github.com/wulinjun007/chat-24-reno-quote-audit",
+    "image": "chat-24-reno-quote-audit.webp",
+    "image_alt": "装修报价体检 网站首页截图"
+  },
+  {
+    "name": "chat-25-reno-handover-kit",
+    "title": "装修交付验收台",
+    "description": "用一套虚构住宅走完装修从需求到交接的六个阶段：阶段闸门、报价逐行复算、变更上限与水压试验条文判定。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-25-reno-handover-kit/",
+    "repo": "https://github.com/wulinjun007/chat-25-reno-handover-kit",
+    "image": "chat-25-reno-handover-kit.webp",
+    "image_alt": "装修交付验收台 网站首页截图"
+  },
+  {
+    "name": "chat-26-agri-drone-rule-index",
+    "title": "农业无人机资料索引",
+    "description": "按地区、使用目的、设备类别和应用行业整理的农业无人机规则索引：生效时间、适用范围、官方链接；附资质路径判定与回本测算。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-26-agri-drone-rule-index/",
+    "repo": "https://github.com/wulinjun007/chat-26-agri-drone-rule-index",
+    "image": "chat-26-agri-drone-rule-index.webp",
+    "image_alt": "农业无人机资料索引 网站首页截图"
+  },
+  {
+    "name": "chat-27-agri-repeat-procurement",
+    "title": "农业重复采购筛选台",
+    "description": "从对话整理的 13 条农业采购样本（未独立核验）：按地区、类型、农时筛选，标出二次/三次招标，测算飞防亩次并复算数字。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-27-agri-repeat-procurement/",
+    "repo": "https://github.com/wulinjun007/chat-27-agri-repeat-procurement",
+    "image": "chat-27-agri-repeat-procurement.webp",
+    "image_alt": "农业重复采购筛选台 网站首页截图"
+  },
+  {
+    "name": "chat-28-file-recovery-testset",
+    "title": "资料寻找测试台",
+    "description": "一套完全虚构的家庭相册与文档测试集：计时找原件、编辑件、副本、缺失编号与归档错误，记录找错率和遗漏率；附只读查重工具。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-28-file-recovery-testset/",
+    "repo": "https://github.com/wulinjun007/chat-28-file-recovery-testset",
+    "image": "chat-28-file-recovery-testset.webp",
+    "image_alt": "资料寻找测试台 网站首页截图"
+  },
+  {
+    "name": "chat-29-pet-memorial-kit",
+    "title": "宠物纪念卡工作台",
+    "description": "30 套原创宠物纪念文字与构图说明，配一个在浏览器里出纪念卡、排相册页、下载源文件的工具。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-29-pet-memorial-kit/",
+    "repo": "https://github.com/wulinjun007/chat-29-pet-memorial-kit",
+    "image": "chat-29-pet-memorial-kit.webp",
+    "image_alt": "宠物纪念卡工作台 网站首页截图"
+  },
+  {
+    "name": "chat-30-digital-asset-register",
+    "title": "个人数字资产登记簿",
+    "description": "13 个字段、6 个一级类目的登记表：拦截密码与密钥，体检副本与接管说明，导出接管清单和 BagIt 清单。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-30-digital-asset-register/",
+    "repo": "https://github.com/wulinjun007/chat-30-digital-asset-register",
+    "image": "chat-30-digital-asset-register.webp",
+    "image_alt": "个人数字资产登记簿 网站首页截图"
+  },
+  {
+    "name": "chat-31-family-handover-kit",
+    "title": "家庭数字资料交接档案袋",
+    "description": "家庭数字资料整理工具：生成 00–09 目录命令、检查文件名、记录不含密码的资料索引、提醒备份核对、记录恢复演练并打印交接一页纸。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/chat-31-family-handover-kit/",
+    "repo": "https://github.com/wulinjun007/chat-31-family-handover-kit",
+    "image": "chat-31-family-handover-kit.webp",
+    "image_alt": "家庭数字资料交接档案袋 网站首页截图"
+  },
+  {
+    "name": "chat-32-pet-service-quote",
+    "title": "宠物服务透明报价夹板",
+    "description": "宠物洗护与寄养门店的透明报价工具：按项目算报价并检查强制项、打印服务确认单、排时间、记录纪念品选项与交付结算。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/chat-32-pet-service-quote/",
+    "repo": "https://github.com/wulinjun007/chat-32-pet-service-quote",
+    "image": "chat-32-pet-service-quote.webp",
+    "image_alt": "宠物服务透明报价夹板 网站首页截图"
+  },
+  {
+    "name": "circular-economy",
+    "title": "循环经济 · 产业全景",
+    "description": "把废弃物重新变成资源：动力电池回收、家电以旧换新、工业固废与再生材料四条回收产业链的公开数据、政策、市场与风险地图。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/circular-economy/",
+    "repo": "https://github.com/wulinjun007/circular-economy",
+    "image": "circular-economy.webp",
+    "image_alt": "循环经济 · 产业全景 网站首页截图"
+  },
+  {
+    "name": "evidence-layer-atlas",
+    "title": "证据层",
+    "description": "电商测评超级网站的专家级需求、一手素材、方法与工具、客观验证、分档 AI 用法、GitHub 工作台 Top 20 与本机试跑记录。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/evidence-layer-atlas/",
+    "repo": "https://github.com/wulinjun007/evidence-layer-atlas",
+    "image": "evidence-layer-atlas.webp",
+    "image_alt": "证据层 网站首页截图"
+  },
+  {
+    "name": "family-care-evidence",
+    "title": "家事证据所",
+    "description": "从育儿、养老、资产安全与家庭关系的一手证据出发，验证谁愿意为什么结果付费；含 20 个 GitHub 工作流项目、真实本地模型试跑与可恢复人审闭环。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/family-care-evidence/",
+    "repo": "https://github.com/wulinjun007/family-care-evidence",
+    "image": "family-care-evidence.webp",
+    "image_alt": "家事证据所 网站首页截图"
+  },
+  {
+    "name": "food-stall-lab",
+    "title": "一餐计划",
+    "description": "从顾客需求、单位经济、食品安全到 AI 工作流，探索餐食、净菜与创意摆摊的可行性。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/food-stall-lab/",
+    "repo": "https://github.com/wulinjun007/food-stall-lab",
+    "image": "food-stall-lab.webp",
+    "image_alt": "一餐计划 网站首页截图"
+  },
+  {
+    "name": "going-global-command-center",
+    "title": "出海作战室",
+    "description": "中国成熟硬件、新能源、游戏内容、SaaS、跨境服务面向东南亚/中东/拉美的深度作战地图：市场数据、AI 工作流、智能体工作台与风险雷达。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/going-global-command-center/",
+    "repo": "https://github.com/wulinjun007/going-global-command-center",
+    "image": "going-global-command-center.webp",
+    "image_alt": "出海作战室 网站首页截图"
+  },
+  {
+    "name": "her-archive-gallery",
+    "title": "她的四季 · Her Archive",
+    "description": "写给爱人的全场景私人影像典藏馆：日常烟火、高光舞台、旅途城市、静谧情绪与动态影像。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/her-archive-gallery/",
+    "repo": "https://github.com/wulinjun007/her-archive-gallery",
+    "image": "her-archive-gallery.webp",
+    "image_alt": "她的四季 · Her Archive 网站首页截图"
+  },
+  {
+    "name": "hmi-ai-workbench-atlas",
+    "title": "个人 AI 工作流 · HMI/UX 转型工作台核验",
+    "description": "个人 AI 工作流（HMI/UX 转型）：本地/远程模型与多智能体工作台的选型、证据与本机试跑。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-ai-workbench-atlas/",
+    "repo": "https://github.com/wulinjun007/hmi-ai-workbench-atlas",
+    "image": "hmi-ai-workbench-atlas.webp",
+    "image_alt": "个人 AI 工作流 · HMI/UX 转型工作台核验 网站首页截图"
+  },
+  {
+    "name": "hmi-cockpit-system",
+    "title": "智能座舱 HMI 决策知识系统",
+    "description": "面向量产级智能座舱 HMI 的状态模型驱动决策系统：知-判-告-控-证-恢第一性原理、多屏联动交互仿真器与多智能体工作台实测。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-cockpit-system/",
+    "repo": "https://github.com/wulinjun007/hmi-cockpit-system",
+    "image": "hmi-cockpit-system.webp",
+    "image_alt": "智能座舱 HMI 决策知识系统 网站首页截图"
+  },
+  {
+    "name": "hmi-knowledge-site",
+    "title": "座舱笔记 · HMI 设计知识库",
+    "description": "从游戏交互转车载 HMI：知识库、可交互的状态机、动效参数与作品集路线。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-knowledge-site/",
+    "repo": "https://github.com/wulinjun007/hmi-knowledge-site",
+    "image": "hmi-knowledge-site.webp",
+    "image_alt": "座舱笔记 · HMI 设计知识库 网站首页截图"
+  },
+  {
+    "name": "hmi-opportunity-lab",
+    "title": "产业低效痛苦 · 交互与 HMI 的真正主场",
+    "description": "一份可核验的研究工作台：未来十年值钱的机会、分层 AI 工作流、20 个 GitHub 自动化项目、风险与思维模型审查。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-opportunity-lab/",
+    "repo": "https://github.com/wulinjun007/hmi-opportunity-lab",
+    "image": "hmi-opportunity-lab.webp",
+    "image_alt": "产业低效痛苦 · 交互与 HMI 的真正主场 网站首页截图"
+  },
+  {
+    "name": "hmi-transition-portfolio",
+    "title": "座舱交互 · 林骏 — HMI 转岗作品集",
+    "description": "从游戏交互到智能座舱：用状态设计、动效解释与驾驶安全约束，解决座舱里的真实交互问题。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/hmi-transition-portfolio/",
+    "repo": "https://github.com/wulinjun007/hmi-transition-portfolio",
+    "image": "hmi-transition-portfolio.webp",
+    "image_alt": "座舱交互 · 林骏 — HMI 转岗作品集 网站首页截图"
+  },
+  {
+    "name": "human-capital-upgrade",
+    "title": "人力资本升级",
+    "description": "AI 时代的岗位、技能与人才系统：基于 WEF / McKinsey / Goldman / ILO / OECD / BLS 一手数据，覆盖 AI 就业冲击、分层用法、GitHub 自动化工作台与思维模型。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/human-capital-upgrade/",
+    "repo": "https://github.com/wulinjun007/human-capital-upgrade",
+    "image": "human-capital-upgrade.webp",
+    "image_alt": "人力资本升级 网站首页截图"
+  },
+  {
+    "name": "human-pain-opportunities",
+    "title": "人的痛苦，如何变成可验证的好生意｜PAIN / PROOF",
+    "description": "未来十年情绪、精力、孤独、衰老、收入与认知痛点中，哪些机会真正可交付、可验证、可持续？附原始证据、GitHub 工作流和 90 天实验。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/human-pain-opportunities/",
+    "repo": "https://github.com/wulinjun007/human-pain-opportunities",
+    "image": "human-pain-opportunities.webp",
+    "image_alt": "人的痛苦，如何变成可验证的好生意｜PAIN / PROOF 网站首页截图"
+  },
+  {
+    "name": "know-yourself",
+    "title": "知己 · 关于身体和性，问清楚再决定",
+    "description": "性与生殖健康科普网站：青春期、月经、同意、避孕、性传播感染和 HPV 疫苗，每篇注明适合谁读、出处与核对日期。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/know-yourself/",
+    "repo": "https://github.com/wulinjun007/know-yourself",
+    "image": "know-yourself.webp",
+    "image_alt": "知己 · 关于身体和性，问清楚再决定 网站首页截图"
+  },
+  {
+    "name": "local-service-ai-lab",
+    "title": "邻里实验室",
+    "description": "用真实约束、可审查工作流与小规模实验，探索同城便民、宠物照看和家政的 AI 工作方式。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/local-service-ai-lab/",
+    "repo": "https://github.com/wulinjun007/local-service-ai-lab",
+    "image": "local-service-ai-lab.webp",
+    "image_alt": "邻里实验室 网站首页截图"
+  },
+  {
+    "name": "oil-book-replica",
+    "title": "Oil Book · AI 时代最好的实战指南",
+    "description": "Oil 欧呦的 AI 实战课程与模型实测站：拆解 Vibe Coding、AI Agent 工作流、UI 设计、商业变现，以及海外工程长文精选译文。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/oil-book-replica/",
+    "repo": "https://github.com/wulinjun007/oil-book-replica",
+    "image": "oil-book-replica.webp",
+    "image_alt": "Oil Book · AI 时代最好的实战指南 网站首页截图"
+  },
+  {
+    "name": "portrait-lab",
+    "title": "漫像 Portrait Lab · 漫画头像工作室",
+    "description": "漫画头像风格预览与效果对比实验：选画风、看 22 秒短片、重绘对比，照片只在本机处理。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/portrait-lab/",
+    "repo": "https://github.com/wulinjun007/portrait-lab",
+    "image": "portrait-lab.webp",
+    "image_alt": "漫像 Portrait Lab · 漫画头像工作室 网站首页截图"
+  },
+  {
+    "name": "side-projects-500",
+    "title": "副业图鉴 · GitHub 项目 2000",
+    "description": "按副业方向、上手门槛和交付方式查找 2,000 个 GitHub 应用与源码，浏览项目配图、网站和演示并收藏。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/side-projects-500/",
+    "repo": "https://github.com/wulinjun007/side-projects-500",
+    "image": "side-projects-500.webp",
+    "image_alt": "副业图鉴 · GitHub 项目 2000 网站首页截图"
+  },
+  {
+    "name": "sidebiz-01-interactive-ppt-games",
+    "title": "方向 01｜互动游戏型 PPT / 投屏小游戏工作台",
+    "description": "企业团建、年会、婚礼接亲、课堂破冰——可投屏互动小游戏模板库的深度研究、AI 工作流与可验证上线交付。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-01-interactive-ppt-games/",
+    "repo": "https://github.com/wulinjun007/sidebiz-01-interactive-ppt-games",
+    "image": "sidebiz-01-interactive-ppt-games.webp",
+    "image_alt": "方向 01｜互动游戏型 PPT / 投屏小游戏工作台 网站首页截图"
+  },
+  {
+    "name": "sidebiz-02-portfolio-web-prototype",
+    "title": "方向 02｜作品集展示网页 / 交互原型套餐",
+    "description": "固定范围的作品集网页与可点击原型半标品：深度需求、AI 分层工作流、GitHub 研究、范围计算器、风险与验证。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/",
+    "repo": "https://github.com/wulinjun007/sidebiz-02-portfolio-web-prototype",
+    "image": "sidebiz-02-portfolio-web-prototype.webp",
+    "image_alt": "方向 02｜作品集展示网页 / 交互原型套餐 网站首页截图"
+  },
+  {
+    "name": "sidebiz-03-portfolio-narrative-review",
+    "title": "方向 03｜作品集叙事框架与评审自检",
+    "description": "六段叙事框架、大厂评审红线自检、18 个 GitHub 评审工作台与 1v1 结构诊断，做成可扫读、可核验的评审批注台。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/",
+    "repo": "https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review",
+    "image": "sidebiz-03-portfolio-narrative-review.webp",
+    "image_alt": "方向 03｜作品集叙事框架与评审自检 网站首页截图"
+  },
+  {
+    "name": "sidebiz-04-figma-ai-workflow",
+    "title": "方向 04｜Figma + AI 设计提效工作流",
+    "description": "面向设计师的 Figma+AI 工程手册：Token 校验、命名治理、状态矩阵、可运行交付与差异报告。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-04-figma-ai-workflow/",
+    "repo": "https://github.com/wulinjun007/sidebiz-04-figma-ai-workflow",
+    "image": "sidebiz-04-figma-ai-workflow.webp",
+    "image_alt": "方向 04｜Figma + AI 设计提效工作流 网站首页截图"
+  },
+  {
+    "name": "sidebiz-05-automotive-hmi-knowledge-base",
+    "title": "方向 05｜汽车 HMI / 智能座舱知识库",
+    "description": "汽车 HMI / 智能座舱结构化知识库：人因红线、状态机拆解、多智能体工作流。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/sidebiz-05-automotive-hmi-knowledge-base/",
+    "repo": "https://github.com/wulinjun007/sidebiz-05-automotive-hmi-knowledge-base",
+    "image": "sidebiz-05-automotive-hmi-knowledge-base.webp",
+    "image_alt": "方向 05｜汽车 HMI / 智能座舱知识库 网站首页截图"
+  },
+  {
+    "name": "sidebiz-06-high-stakes-workflow-templates",
+    "title": "最贵的那一步 · 高试错成本防呆流程表",
+    "description": "装修、婚礼、跨部门上线、签证的防呆流程表：交互漏项检测器、20 个 GitHub 项目核验、全球防呆样本与 7 天验证方案。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-06-high-stakes-workflow-templates/",
+    "repo": "https://github.com/wulinjun007/sidebiz-06-high-stakes-workflow-templates",
+    "image": "sidebiz-06-high-stakes-workflow-templates.webp",
+    "image_alt": "最贵的那一步 · 高试错成本防呆流程表 网站首页截图"
+  },
+  {
+    "name": "sidebiz-07-interaction-state-audit",
+    "title": "方向 07｜交互走查 + 状态机与异常流体检",
+    "description": "给 AI 速成产品做状态机与异常流体检：在线体检台、20 个 GitHub 项目核验、XState/Playwright/axe 实测与 7 天验证方案。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-07-interaction-state-audit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-07-interaction-state-audit",
+    "image": "sidebiz-07-interaction-state-audit.webp",
+    "image_alt": "方向 07｜交互走查 + 状态机与异常流体检 网站首页截图"
+  },
+  {
+    "name": "sidebiz-08-micro-motion-spec-kit",
+    "title": "MOTION 08 — 微动效规范母版",
+    "description": "5 个组件 × 8 个状态的原创微动效母版、motion.tokens.json、60fps 摄影表试验台、Playwright 自动对账与全球动效规范。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-08-micro-motion-spec-kit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-08-micro-motion-spec-kit",
+    "image": "sidebiz-08-micro-motion-spec-kit.webp",
+    "image_alt": "MOTION 08 — 微动效规范母版 网站首页截图"
+  },
+  {
+    "name": "sidebiz-09-ai-automation-packages",
+    "title": "兜底 09 — 坏了也有人兜底的 AI 自动化套餐",
+    "description": "把 n8n、飞书和 AI 做成三款边界清楚的轻量套餐：固定范围与价格，内置重试、超时降级和人工退回；含在线配置器与本机实测。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/sidebiz-09-ai-automation-packages/",
+    "repo": "https://github.com/wulinjun007/sidebiz-09-ai-automation-packages",
+    "image": "sidebiz-09-ai-automation-packages.webp",
+    "image_alt": "兜底 09 — 坏了也有人兜底的 AI 自动化套餐 网站首页截图"
+  },
+  {
+    "name": "sidebiz-10-game-hmi-job-board",
+    "title": "方向 10｜游戏 / HMI 设计岗位日更表",
+    "description": "只收企业官方公开来源的游戏交互、HMI、座舱 UX、动效、3D 设计岗位表：筛选、过期标记、CSV 与每日简报导出。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/sidebiz-10-game-hmi-job-board/",
+    "repo": "https://github.com/wulinjun007/sidebiz-10-game-hmi-job-board",
+    "image": "sidebiz-10-game-hmi-job-board.webp",
+    "image_alt": "方向 10｜游戏 / HMI 设计岗位日更表 网站首页截图"
+  },
+  {
+    "name": "sidebiz-11-interactive-dashboard-templates",
+    "title": "方向 11｜可交互网页版数据汇报页模板",
+    "description": "CSV 进、单文件 HTML 出的可交互汇报页模板：自动识别列类型并推荐图表，筛选、钻取、16:9 讲述模式；附 GitHub 项目核验与库实测。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-11-interactive-dashboard-templates/",
+    "repo": "https://github.com/wulinjun007/sidebiz-11-interactive-dashboard-templates",
+    "image": "sidebiz-11-interactive-dashboard-templates.webp",
+    "image_alt": "方向 11｜可交互网页版数据汇报页模板 网站首页截图"
+  },
+  {
+    "name": "sidebiz-12-lottie-rive-motion-pack",
+    "title": "Motion Pack 12 · 小动效，大反馈",
+    "description": "12 个带输入定义、可换色、过质检的原创 Lottie 微动效：实时预览台、Web / React / 小程序接入代码与公开质检数据。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-12-lottie-rive-motion-pack/",
+    "repo": "https://github.com/wulinjun007/sidebiz-12-lottie-rive-motion-pack",
+    "image": "sidebiz-12-lottie-rive-motion-pack.webp",
+    "image_alt": "Motion Pack 12 · 小动效，大反馈 网站首页截图"
+  },
+  {
+    "name": "sidebiz-13-ai-b2b-pattern-library",
+    "title": "方向 13｜AI 产品与 B 端交互模式库",
+    "description": "20 张 AI 产品与 B 端后台交互模式卡：正常流程、四个异常状态、反例、可访问性与座舱迁移，附 GitHub 项目评估与缺口清单。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/",
+    "repo": "https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library",
+    "image": "sidebiz-13-ai-b2b-pattern-library.webp",
+    "image_alt": "方向 13｜AI 产品与 B 端交互模式库 网站首页截图"
+  },
+  {
+    "name": "sidebiz-14-indie-game-system-ui-kit",
+    "title": "System UI Kit — 独立游戏系统 UI 规范",
+    "description": "11 个界面的自绘线框、进入与返回规则、默认焦点、平台差异和四类异常态，附可操作 Demo、文档生成器、GitHub 项目实测与开源设计参考。",
+    "category": "游戏交互与作品集",
+    "url": "https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-14-indie-game-system-ui-kit",
+    "image": "sidebiz-14-indie-game-system-ui-kit.webp",
+    "image_alt": "System UI Kit — 独立游戏系统 UI 规范 网站首页截图"
+  },
+  {
+    "name": "sidebiz-15-product-demo-video-templates",
+    "title": "Sidebiz 15 · 产品演示视频模板",
+    "description": "一套换录屏就能出片的产品演示视频模板：12.6 秒样片、分镜生成器、可重录录屏脚本、自动缩放与按拍剪切，一次出多比例；附开源项目实测。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/",
+    "repo": "https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates",
+    "image": "sidebiz-15-product-demo-video-templates.webp",
+    "image_alt": "Sidebiz 15 · 产品演示视频模板 网站首页截图"
+  },
+  {
+    "name": "sidebiz-16-cockpit-teardown-weekly",
+    "title": "方向 16｜智能座舱交互拆解周刊",
+    "description": "每周一个座舱任务，对照两款车的公开手册：流程图、状态与异常、五维评分卡与来源账本；每条结论附原文、链接和访问时间。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/sidebiz-16-cockpit-teardown-weekly/",
+    "repo": "https://github.com/wulinjun007/sidebiz-16-cockpit-teardown-weekly",
+    "image": "sidebiz-16-cockpit-teardown-weekly.webp",
+    "image_alt": "方向 16｜智能座舱交互拆解周刊 网站首页截图"
+  },
+  {
+    "name": "sidebiz-17-3d-scene-icon-pack",
+    "title": "Plaster Studio — 轻量 3D 图标资产包",
+    "description": "8 件用 Blender 脚本自制的轻量 3D 资产：石膏白、无贴图、三种 GLB 版本；整包 Web 版 165.8 KB，附实时 3D 预览台与嵌入代码。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-17-3d-scene-icon-pack/",
+    "repo": "https://github.com/wulinjun007/sidebiz-17-3d-scene-icon-pack",
+    "image": "sidebiz-17-3d-scene-icon-pack.webp",
+    "image_alt": "Plaster Studio — 轻量 3D 图标资产包 网站首页截图"
+  },
+  {
+    "name": "sidebiz-18-multimodal-voice-test-cases",
+    "title": "方向 18｜多模态语音 + 屏幕交互异常用例集",
+    "description": "语音 + 屏幕交互的 11 类异常测试用例：生成器、覆盖热力图、CSV/JSON 导出；用合成音频实测 whisper.cpp、Vosk、Silero VAD，附 GitHub 项目核验。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/sidebiz-18-multimodal-voice-test-cases/",
+    "repo": "https://github.com/wulinjun007/sidebiz-18-multimodal-voice-test-cases",
+    "image": "sidebiz-18-multimodal-voice-test-cases.webp",
+    "image_alt": "方向 18｜多模态语音 + 屏幕交互异常用例集 网站首页截图"
+  },
+  {
+    "name": "sidebiz-19-figma-handoff-plugin",
+    "title": "方向 19｜Figma 提效小插件",
+    "description": "Figma 小插件：规范检查、批量命名、组件状态表、交互标注；浏览器模拟器运行真实插件代码，附官方 typings 与 eslint 规则实测。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-19-figma-handoff-plugin/",
+    "repo": "https://github.com/wulinjun007/sidebiz-19-figma-handoff-plugin",
+    "image": "sidebiz-19-figma-handoff-plugin.webp",
+    "image_alt": "方向 19｜Figma 提效小插件 网站首页截图"
+  },
+  {
+    "name": "sidebiz-20-job-clip-extension",
+    "title": "JD 摘录板 · 把招聘页上的 JD 摘成卡片",
+    "description": "Chrome MV3 扩展 + 油猴脚本：只读选中的岗位文字，拆出薪资、经验、技能，存在本机；含可运行模拟器、测试记录与 GitHub 项目核验。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/sidebiz-20-job-clip-extension/",
+    "repo": "https://github.com/wulinjun007/sidebiz-20-job-clip-extension",
+    "image": "sidebiz-20-job-clip-extension.webp",
+    "image_alt": "JD 摘录板 · 把招聘页上的 JD 摘成卡片 网站首页截图"
+  },
+  {
+    "name": "sidebiz-21-interview-drill-board",
+    "title": "面试刷题板｜游戏交互 × HMI 模拟面试",
+    "description": "40 道自编题：选择题即时判分，开放题计时作答并按四项量表自评，错题按天复习；附 GitHub 项目核验与全球规范坐标。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/sidebiz-21-interview-drill-board/",
+    "repo": "https://github.com/wulinjun007/sidebiz-21-interview-drill-board",
+    "image": "sidebiz-21-interview-drill-board.webp",
+    "image_alt": "面试刷题板｜游戏交互 × HMI 模拟面试 网站首页截图"
+  },
+  {
+    "name": "sidebiz-22-prompt-eval-toolbox",
+    "title": "提示词评估台",
+    "description": "把零散提示词变成「模板 + 测试用例 + 断言」：翻牌评估台在浏览器本地运行，附 Python 脚本、GitHub 仓库评分与全球项目坐标。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/",
+    "repo": "https://github.com/wulinjun007/sidebiz-22-prompt-eval-toolbox",
+    "image": "sidebiz-22-prompt-eval-toolbox.webp",
+    "image_alt": "提示词评估台 网站首页截图"
+  },
+  {
+    "name": "sidebiz-23-minimal-card-booking",
+    "title": "方向 23｜极简个人名片 / 服务预约页模板",
+    "description": "一页式个人名片与服务预约页生成器：3 套版式，导出单文件 HTML、vCard、二维码。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-23-minimal-card-booking/",
+    "repo": "https://github.com/wulinjun007/sidebiz-23-minimal-card-booking",
+    "image": "sidebiz-23-minimal-card-booking.webp",
+    "image_alt": "方向 23｜极简个人名片 / 服务预约页模板 网站首页截图"
+  },
+  {
+    "name": "sidebiz-24-review-deck-kit",
+    "title": "方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板",
+    "description": "逻辑型 PPT 模板与结构生成器：每页讲什么、证据放哪，加一个会挑毛病的检查器；视觉为包豪斯一套。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-24-review-deck-kit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-24-review-deck-kit",
+    "image": "sidebiz-24-review-deck-kit.webp",
+    "image_alt": "方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板 网站首页截图"
+  },
+  {
+    "name": "sidebiz-25-minimal-proposal-master",
+    "title": "展签 25｜高留白极简提案母版",
+    "description": "给建筑、工业与产品提案的高留白极简 PPT 母版：7 种版式、3 种比例、可调 12 列网格；在线调参，导出 PPTX / PDF / Figma token。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/",
+    "repo": "https://github.com/wulinjun007/sidebiz-25-minimal-proposal-master",
+    "image": "sidebiz-25-minimal-proposal-master.webp",
+    "image_alt": "展签 25｜高留白极简提案母版 网站首页截图"
+  },
+  {
+    "name": "sidebiz-26-grad-demo-prototype-kit",
+    "title": "方向 26｜毕设与设计大赛答辩原型",
+    "description": "可点击、可切状态、可讲解的交互演示原型模板，和按时长分秒排页的答辩页序生成器；只做模板，不代做。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-26-grad-demo-prototype-kit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-26-grad-demo-prototype-kit",
+    "image": "sidebiz-26-grad-demo-prototype-kit.webp",
+    "image_alt": "方向 26｜毕设与设计大赛答辩原型 网站首页截图"
+  },
+  {
+    "name": "sidebiz-27-chrome-desk-widgets",
+    "title": "方向 27｜Desk27 铬面桌面组件与壁纸套装",
+    "description": "Desk27 铬面桌面组件与壁纸套装：Canvas 预览器、6 种分辨率导出、Lively / Übersicht / Scriptable 模板与 GitHub 仓库调研。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-27-chrome-desk-widgets/",
+    "repo": "https://github.com/wulinjun007/sidebiz-27-chrome-desk-widgets",
+    "image": "sidebiz-27-chrome-desk-widgets.webp",
+    "image_alt": "方向 27｜Desk27 铬面桌面组件与壁纸套装 网站首页截图"
+  },
+  {
+    "name": "sidebiz-28-ev-cockpit-configurator",
+    "title": "座舱横评 · 一眼看懂座舱，算清落地价",
+    "description": "4 款新能源车、15 项座舱参数；只用官方公开资料，每一格都能点回原文，缺值留空标待核验，不估算也不当 0 分。",
+    "category": "智能座舱与 HMI",
+    "url": "https://wulinjun007.github.io/sidebiz-28-ev-cockpit-configurator/",
+    "repo": "https://github.com/wulinjun007/sidebiz-28-ev-cockpit-configurator",
+    "image": "sidebiz-28-ev-cockpit-configurator.webp",
+    "image_alt": "座舱横评 · 一眼看懂座舱，算清落地价 网站首页截图"
+  },
+  {
+    "name": "sidebiz-29-en-interview-phrasebank",
+    "title": "方向 29｜英文作品集讲解与面试语料练习器",
+    "description": "70 条自写英文语料：作品集叙述、STAR、作品走查、薪资沟通、远程协作；检索、句型替换、浏览器朗读、改写比对与 Anki / CSV 导出。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/sidebiz-29-en-interview-phrasebank/",
+    "repo": "https://github.com/wulinjun007/sidebiz-29-en-interview-phrasebank",
+    "image": "sidebiz-29-en-interview-phrasebank.webp",
+    "image_alt": "方向 29｜英文作品集讲解与面试语料练习器 网站首页截图"
+  },
+  {
+    "name": "sidebiz-30-xhs-bento-card-kit",
+    "title": "便当格｜把一段干货排成一套卡片",
+    "description": "给知识博主的 3:4 便当格干货卡片系统：写几行字自动排成流程图、对比表、清单、步骤卡，导出 1080×1440 PNG 或整套 ZIP；纯浏览器本地完成。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/sidebiz-30-xhs-bento-card-kit/",
+    "repo": "https://github.com/wulinjun007/sidebiz-30-xhs-bento-card-kit",
+    "image": "sidebiz-30-xhs-bento-card-kit.webp",
+    "image_alt": "便当格｜把一段干货排成一套卡片 网站首页截图"
+  },
+  {
+    "name": "silver-economy",
+    "title": "银发经济 · 3.23 亿人的长寿社会",
+    "description": "基于民政部、国家统计局、复旦老龄研究院等权威数据，可视化解读中国老龄化与银发经济五大子赛道、市场规模、消费结构与政策走向。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/silver-economy/",
+    "repo": "https://github.com/wulinjun007/silver-economy",
+    "image": "silver-economy.webp",
+    "image_alt": "银发经济 · 3.23 亿人的长寿社会 网站首页截图"
+  },
+  {
+    "name": "similar-sites-top500",
+    "title": "五百站 SiteAtlas",
+    "description": "从 846 个候选逐一访问核验后选出的 500 个知识型网站；每张卡片取自该站首页截图与自述，点开直达原站。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/similar-sites-top500/",
+    "repo": "https://github.com/wulinjun007/similar-sites-top500",
+    "image": "similar-sites-top500.webp",
+    "image_alt": "五百站 SiteAtlas 网站首页截图"
+  },
+  {
+    "name": "style-diagnosis",
+    "title": "风格诊断 · 个人形象系统",
+    "description": "基于色彩季型、骨相量感、骨架与脸型四个维度，把身体读成一套可执行的穿搭规则，并快速换上不同 look 对照。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/style-diagnosis/",
+    "repo": "https://github.com/wulinjun007/style-diagnosis",
+    "image": "style-diagnosis.webp",
+    "image_alt": "风格诊断 · 个人形象系统 网站首页截图"
+  },
+  {
+    "name": "style-folio",
+    "title": "衣序 Drape · 个人穿搭试衣间",
+    "description": "选一套喜欢的造型，比较领口配色、换一件上衣，用自己的照片和尺寸生成一份私人穿搭手册。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/style-folio/",
+    "repo": "https://github.com/wulinjun007/style-folio",
+    "image": "style-folio.webp",
+    "image_alt": "衣序 Drape · 个人穿搭试衣间 网站首页截图"
+  },
+  {
+    "name": "wulinjun007.github.io",
+    "title": "现场之间 · 机器人产品方案工程师工作底稿",
+    "description": "机器人产品方案工程师的工作底稿：付费价值公式、成长阶梯、AI 工作流、20 个已核验的 GitHub 自动化工作台、三条异常恢复路径和 5 套可执行验证方案。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/",
+    "repo": "https://github.com/wulinjun007/wulinjun007.github.io",
+    "image": "wulinjun007.github.io.webp",
+    "image_alt": "现场之间 · 机器人产品方案工程师工作底稿 网站首页截图"
+  },
+  {
+    "name": "yiju-style",
+    "title": "衣据 · 个人形象诊断与穿搭依据",
+    "description": "上传一张照片、填四个围度，得到一张能照着买、照着搭的男装诊断卡。每条建议都注明依据，计算在浏览器本地完成。",
+    "category": "生活与知识探索",
+    "url": "https://wulinjun007.github.io/yiju-style/",
+    "repo": "https://github.com/wulinjun007/yiju-style",
+    "image": "yiju-style.webp",
+    "image_alt": "衣据 · 个人形象诊断与穿搭依据 网站首页截图"
   }
 ];
