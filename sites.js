@@ -7,7 +7,9 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/forward-decision/pathwise/",
     "repo": "https://github.com/wulinjun007/forward-decision/tree/main/pathwise",
     "image": "pathwise.webp",
-    "image_alt": "远见 Pathwise 决策工作台首页截图"
+    "image_alt": "远见 Pathwise 决策工作台首页截图",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "portfolio-room",
@@ -16,7 +18,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/portfolio-room/",
     "repo": "https://github.com/wulinjun007/portfolio-room",
-    "image": "portfolio-room.webp"
+    "image": "portfolio-room.webp",
+    "tier": "C"
   },
   {
     "name": "game-ux-lab",
@@ -25,7 +28,9 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/game-ux-lab/",
     "repo": "https://github.com/wulinjun007/game-ux-lab",
-    "image": "game-ux-lab.webp"
+    "image": "game-ux-lab.webp",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "siyang-suo-hmi",
@@ -35,7 +40,9 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/siyang-suo-hmi/#project-4",
     "repo": "https://github.com/wulinjun007/siyang-suo-hmi",
     "image": "siyang-suo-hmi.webp",
-    "image_alt": "SIYANG SUO 原作 · S-Class 三维线框第 04 屏"
+    "image_alt": "SIYANG SUO 原作 · S-Class 三维线框第 04 屏",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "hmi-design-knowledge",
@@ -44,7 +51,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/hmi-design-knowledge/",
     "repo": "https://github.com/wulinjun007/hmi-design-knowledge",
-    "image": "hmi-design-knowledge.webp"
+    "image": "hmi-design-knowledge.webp",
+    "tier": "A"
   },
   {
     "name": "github-skill-atlas-zh",
@@ -53,7 +61,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/github-skill-atlas-zh/",
     "repo": "https://github.com/wulinjun007/github-skill-atlas-zh",
-    "image": "github-skill-atlas-zh.webp"
+    "image": "github-skill-atlas-zh.webp",
+    "tier": "A"
   },
   {
     "name": "game-ux-hmi-atlas",
@@ -62,7 +71,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/game-ux-hmi-atlas/",
     "repo": "https://github.com/wulinjun007/game-ux-hmi-atlas",
-    "image": "game-ux-hmi-atlas.webp"
+    "image": "game-ux-hmi-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "motion-arcade",
@@ -71,7 +81,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/motion-arcade/",
     "repo": "https://github.com/wulinjun007/motion-arcade",
-    "image": "motion-arcade.webp"
+    "image": "motion-arcade.webp",
+    "tier": "B"
   },
   {
     "name": "portfolio-3d",
@@ -80,7 +91,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/portfolio-3d/",
     "repo": "https://github.com/wulinjun007/portfolio-3d",
-    "image": "portfolio-3d.webp"
+    "image": "portfolio-3d.webp",
+    "tier": "A"
   },
   {
     "name": "hmi-pattern-library",
@@ -89,7 +101,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/hmi-pattern-library/",
     "repo": "https://github.com/wulinjun007/hmi-pattern-library",
-    "image": "hmi-pattern-library.webp"
+    "image": "hmi-pattern-library.webp",
+    "tier": "S"
   },
   {
     "name": "folio-lens",
@@ -98,7 +111,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/folio-lens/",
     "repo": "https://github.com/wulinjun007/folio-lens",
-    "image": "folio-lens.webp"
+    "image": "folio-lens.webp",
+    "tier": "A"
   },
   {
     "name": "design-spec-atlas",
@@ -107,7 +121,9 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-spec-atlas/",
     "repo": "https://github.com/wulinjun007/design-spec-atlas",
-    "image": "design-spec-atlas.webp"
+    "image": "design-spec-atlas.webp",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "robotics-solution-fieldwork",
@@ -116,7 +132,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/robotics-solution-fieldwork/",
     "repo": "https://github.com/wulinjun007/robotics-solution-fieldwork",
-    "image": "robotics-solution-fieldwork.webp"
+    "image": "robotics-solution-fieldwork.webp",
+    "tier": "S"
   },
   {
     "name": "ordo-robotics",
@@ -125,7 +142,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/ordo-robotics/",
     "repo": "https://github.com/wulinjun007/ordo-robotics",
-    "image": "ordo-robotics.webp"
+    "image": "ordo-robotics.webp",
+    "tier": "A"
   },
   {
     "name": "ai-ux-workflow-atlas",
@@ -134,7 +152,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/ai-ux-workflow-atlas/",
     "repo": "https://github.com/wulinjun007/ai-ux-workflow-atlas",
-    "image": "ai-ux-workflow-atlas.webp"
+    "image": "ai-ux-workflow-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "ai-video-business-lab",
@@ -143,7 +162,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/ai-video-business-lab/",
     "repo": "https://github.com/wulinjun007/ai-video-business-lab",
-    "image": "ai-video-business-lab.webp"
+    "image": "ai-video-business-lab.webp",
+    "tier": "B"
   },
   {
     "name": "agent-stack-50",
@@ -152,7 +172,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/agent-stack-50/",
     "repo": "https://github.com/wulinjun007/agent-stack-50",
-    "image": "agent-stack-50.webp"
+    "image": "agent-stack-50.webp",
+    "tier": "S"
   },
   {
     "name": "narrative-os",
@@ -161,7 +182,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/narrative-os/",
     "repo": "https://github.com/wulinjun007/narrative-os",
-    "image": "narrative-os.webp"
+    "image": "narrative-os.webp",
+    "tier": "A"
   },
   {
     "name": "knowledge-research-lab",
@@ -170,7 +192,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/knowledge-research-lab/",
     "repo": "https://github.com/wulinjun007/knowledge-research-lab",
-    "image": "knowledge-research-lab.webp"
+    "image": "knowledge-research-lab.webp",
+    "tier": "A"
   },
   {
     "name": "launchroom",
@@ -179,7 +202,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/launchroom/",
     "repo": "https://github.com/wulinjun007/launchroom",
-    "image": "launchroom.webp"
+    "image": "launchroom.webp",
+    "tier": "A"
   },
   {
     "name": "deployment-smoke-20261002",
@@ -188,7 +212,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/deployment-smoke-20261002/",
     "repo": "https://github.com/wulinjun007/deployment-smoke-20261002",
-    "image": "deployment-smoke-20261002.webp"
+    "image": "deployment-smoke-20261002.webp",
+    "tier": "C"
   },
   {
     "name": "agent-workbench-atlas",
@@ -197,7 +222,9 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/agent-workbench-atlas/",
     "repo": "https://github.com/wulinjun007/agent-workbench-atlas",
-    "image": "agent-workbench-atlas.webp"
+    "image": "agent-workbench-atlas.webp",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "robotics-solution-fieldbook",
@@ -206,7 +233,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/robotics-solution-fieldbook/",
     "repo": "https://github.com/wulinjun007/robotics-solution-fieldbook",
-    "image": "robotics-solution-fieldbook.webp"
+    "image": "robotics-solution-fieldbook.webp",
+    "tier": "A"
   },
   {
     "name": "embodied-atlas",
@@ -215,7 +243,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/embodied-atlas/",
     "repo": "https://github.com/wulinjun007/embodied-atlas",
-    "image": "embodied-atlas.webp"
+    "image": "embodied-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "rehab-device-workbench",
@@ -224,7 +253,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/rehab-device-workbench/",
     "repo": "https://github.com/wulinjun007/rehab-device-workbench",
-    "image": "rehab-device-workbench.webp"
+    "image": "rehab-device-workbench.webp",
+    "tier": "S"
   },
   {
     "name": "care-workbench-atlas",
@@ -233,7 +263,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/care-workbench-atlas/",
     "repo": "https://github.com/wulinjun007/care-workbench-atlas",
-    "image": "care-workbench-atlas.webp"
+    "image": "care-workbench-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "geriatric-ai-workbench",
@@ -242,7 +273,8 @@ window.SITES = [
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/geriatric-ai-workbench/",
     "repo": "https://github.com/wulinjun007/geriatric-ai-workbench",
-    "image": "geriatric-ai-workbench.webp"
+    "image": "geriatric-ai-workbench.webp",
+    "tier": "S"
   },
   {
     "name": "industry-product-lab",
@@ -251,7 +283,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/industry-product-lab/",
     "repo": "https://github.com/wulinjun007/industry-product-lab",
-    "image": "industry-product-lab.webp"
+    "image": "industry-product-lab.webp",
+    "tier": "S"
   },
   {
     "name": "income-opportunity-atlas",
@@ -260,7 +293,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-opportunity-atlas/",
     "repo": "https://github.com/wulinjun007/income-opportunity-atlas",
-    "image": "income-opportunity-atlas.webp"
+    "image": "income-opportunity-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "fuye-atlas",
@@ -269,7 +303,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/fuye-atlas/",
     "repo": "https://github.com/wulinjun007/fuye-atlas",
-    "image": "fuye-atlas.webp"
+    "image": "fuye-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "side-hustle-atlas",
@@ -278,7 +313,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/side-hustle-atlas/",
     "repo": "https://github.com/wulinjun007/side-hustle-atlas",
-    "image": "side-hustle-atlas.webp"
+    "image": "side-hustle-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "sidework-atlas",
@@ -287,7 +323,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/sidework-atlas/",
     "repo": "https://github.com/wulinjun007/sidework-atlas",
-    "image": "sidework-atlas.webp"
+    "image": "sidework-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "forward-decision",
@@ -296,7 +333,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/forward-decision/",
     "repo": "https://github.com/wulinjun007/forward-decision",
-    "image": "forward-decision.webp"
+    "image": "forward-decision.webp",
+    "tier": "S"
   },
   {
     "name": "income-research",
@@ -305,7 +343,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-research/",
     "repo": "https://github.com/wulinjun007/income-research",
-    "image": "income-research.webp"
+    "image": "income-research.webp",
+    "tier": "A"
   },
   {
     "name": "local-value-atlas",
@@ -314,7 +353,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/local-value-atlas/",
     "repo": "https://github.com/wulinjun007/local-value-atlas",
-    "image": "local-value-atlas.webp"
+    "image": "local-value-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "stall-guide",
@@ -323,7 +363,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/stall-guide/",
     "repo": "https://github.com/wulinjun007/stall-guide",
-    "image": "stall-guide.webp"
+    "image": "stall-guide.webp",
+    "tier": "A"
   },
   {
     "name": "business-exit-archive",
@@ -332,7 +373,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/business-exit-archive/",
     "repo": "https://github.com/wulinjun007/business-exit-archive",
-    "image": "business-exit-archive.webp"
+    "image": "business-exit-archive.webp",
+    "tier": "A"
   },
   {
     "name": "industry-problem-atlas",
@@ -341,7 +383,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/industry-problem-atlas/",
     "repo": "https://github.com/wulinjun007/industry-problem-atlas",
-    "image": "industry-problem-atlas.webp"
+    "image": "industry-problem-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "who-pays",
@@ -350,7 +393,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/who-pays/",
     "repo": "https://github.com/wulinjun007/who-pays",
-    "image": "who-pays.webp"
+    "image": "who-pays.webp",
+    "tier": "S"
   },
   {
     "name": "problem-economy",
@@ -359,7 +403,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/problem-economy/",
     "repo": "https://github.com/wulinjun007/problem-economy",
-    "image": "problem-economy.webp"
+    "image": "problem-economy.webp",
+    "tier": "A"
   },
   {
     "name": "qilue-survey-site",
@@ -368,7 +413,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/qilue-survey-site/",
     "repo": "https://github.com/wulinjun007/qilue-survey-site",
-    "image": "qilue-survey-site.webp"
+    "image": "qilue-survey-site.webp",
+    "tier": "C"
   },
   {
     "name": "charging-network-atlas",
@@ -377,7 +423,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/charging-network-atlas/",
     "repo": "https://github.com/wulinjun007/charging-network-atlas",
-    "image": "charging-network-atlas.webp"
+    "image": "charging-network-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "hmi-folio",
@@ -386,7 +433,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/hmi-folio/",
     "repo": "https://github.com/wulinjun007/hmi-folio",
-    "image": "hmi-folio.webp"
+    "image": "hmi-folio.webp",
+    "tier": "A"
   },
   {
     "name": "hmi-job-companion",
@@ -395,7 +443,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/hmi-job-companion/",
     "repo": "https://github.com/wulinjun007/hmi-job-companion",
-    "image": "hmi-job-companion.webp"
+    "image": "hmi-job-companion.webp",
+    "tier": "B"
   },
   {
     "name": "zeekr-9x-showroom",
@@ -404,7 +453,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://zeekr-9x-showroom.vercel.app",
     "repo": "https://github.com/wulinjun007/zeekr-9x-showroom",
-    "image": "zeekr-9x-showroom.webp"
+    "image": "zeekr-9x-showroom.webp",
+    "tier": "S"
   },
   {
     "name": "china-ev-sites-study",
@@ -413,7 +463,8 @@ window.SITES = [
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/china-ev-sites-study/",
     "repo": "https://github.com/wulinjun007/china-ev-sites-study",
-    "image": "china-ev-sites-study.webp"
+    "image": "china-ev-sites-study.webp",
+    "tier": "S"
   },
   {
     "name": "hmi-transition-notes",
@@ -423,7 +474,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-transition-notes/",
     "repo": "https://github.com/wulinjun007/hmi-transition-notes",
     "image": "hmi-transition-notes.webp",
-    "image_alt": "座舱 HMI 转型笔记 网站首页截图"
+    "image_alt": "座舱 HMI 转型笔记 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "arena-of-valor-rebuild",
@@ -432,7 +484,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/arena-of-valor-rebuild/",
     "repo": "https://github.com/wulinjun007/arena-of-valor-rebuild",
-    "image": "arena-of-valor-rebuild.webp"
+    "image": "arena-of-valor-rebuild.webp",
+    "tier": "A"
   },
   {
     "name": "lienquan-aov-site",
@@ -441,7 +494,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/lienquan-aov-site/",
     "repo": "https://github.com/wulinjun007/lienquan-aov-site",
-    "image": "lienquan-aov-site.webp"
+    "image": "lienquan-aov-site.webp",
+    "tier": "A"
   },
   {
     "name": "gameui-ref",
@@ -450,7 +504,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/gameui-ref/",
     "repo": "https://github.com/wulinjun007/gameui-ref",
-    "image": "gameui-ref.webp"
+    "image": "gameui-ref.webp",
+    "tier": "S"
   },
   {
     "name": "honor-of-kings-site",
@@ -459,7 +514,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/honor-of-kings-site/",
     "repo": "https://github.com/wulinjun007/honor-of-kings-site",
-    "image": "honor-of-kings-site.webp"
+    "image": "honor-of-kings-site.webp",
+    "tier": "B"
   },
   {
     "name": "nova-arena-site",
@@ -468,7 +524,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/nova-arena-site/",
     "repo": "https://github.com/wulinjun007/nova-arena-site",
-    "image": "nova-arena-site.webp"
+    "image": "nova-arena-site.webp",
+    "tier": "B"
   },
   {
     "name": "ux-review-studio",
@@ -477,7 +534,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/ux-review-studio/",
     "repo": "https://github.com/wulinjun007/ux-review-studio",
-    "image": "ux-review-studio.webp"
+    "image": "ux-review-studio.webp",
+    "tier": "A"
   },
   {
     "name": "aov-moba-redesign",
@@ -486,7 +544,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/aov-moba-redesign/",
     "repo": "https://github.com/wulinjun007/aov-moba-redesign",
-    "image": "aov-moba-redesign.webp"
+    "image": "aov-moba-redesign.webp",
+    "tier": "A"
   },
   {
     "name": "canyon-arena",
@@ -495,7 +554,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/canyon-arena/",
     "repo": "https://github.com/wulinjun007/canyon-arena",
-    "image": "canyon-arena.webp"
+    "image": "canyon-arena.webp",
+    "tier": "B"
   },
   {
     "name": "game-ux-service-research",
@@ -504,7 +564,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/game-ux-service-research/",
     "repo": "https://github.com/wulinjun007/game-ux-service-research",
-    "image": "game-ux-service-research.webp"
+    "image": "game-ux-service-research.webp",
+    "tier": "B"
   },
   {
     "name": "gameux-career-coach",
@@ -513,7 +574,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/gameux-career-coach/",
     "repo": "https://github.com/wulinjun007/gameux-career-coach",
-    "image": "gameux-career-coach.webp"
+    "image": "gameux-career-coach.webp",
+    "tier": "A"
   },
   {
     "name": "game-interaction-design-system",
@@ -522,7 +584,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/game-interaction-design-system/",
     "repo": "https://github.com/wulinjun007/game-interaction-design-system",
-    "image": "game-interaction-design-system.webp"
+    "image": "game-interaction-design-system.webp",
+    "tier": "A"
   },
   {
     "name": "ux-portfolio-pitch-teardown",
@@ -531,7 +594,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/ux-portfolio-pitch-teardown/",
     "repo": "https://github.com/wulinjun007/ux-portfolio-pitch-teardown",
-    "image": "ux-portfolio-pitch-teardown.webp"
+    "image": "ux-portfolio-pitch-teardown.webp",
+    "tier": "A"
   },
   {
     "name": "ludos",
@@ -540,7 +604,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/ludos/",
     "repo": "https://github.com/wulinjun007/ludos",
-    "image": "ludos.webp"
+    "image": "ludos.webp",
+    "tier": "S"
   },
   {
     "name": "social-casino-teardown",
@@ -549,7 +614,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/social-casino-teardown/",
     "repo": "https://github.com/wulinjun007/social-casino-teardown",
-    "image": "social-casino-teardown.webp"
+    "image": "social-casino-teardown.webp",
+    "tier": "S"
   },
   {
     "name": "life-needs",
@@ -558,7 +624,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/life-needs/",
     "repo": "https://github.com/wulinjun007/life-needs",
-    "image": "life-needs.webp"
+    "image": "life-needs.webp",
+    "tier": "S"
   },
   {
     "name": "life-skills-atlas",
@@ -567,7 +634,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/life-skills-atlas/",
     "repo": "https://github.com/wulinjun007/life-skills-atlas",
-    "image": "life-skills-atlas.webp"
+    "image": "life-skills-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "renliang-os",
@@ -576,7 +644,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/renliang-os/",
     "repo": "https://github.com/wulinjun007/renliang-os",
-    "image": "renliang-os.webp"
+    "image": "renliang-os.webp",
+    "tier": "A"
   },
   {
     "name": "death-education",
@@ -585,7 +654,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/death-education/",
     "repo": "https://github.com/wulinjun007/death-education",
-    "image": "death-education.webp"
+    "image": "death-education.webp",
+    "tier": "S"
   },
   {
     "name": "life-fears",
@@ -594,7 +664,9 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/life-fears/",
     "repo": "https://github.com/wulinjun007/life-fears",
-    "image": "life-fears.webp"
+    "image": "life-fears.webp",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "story-atlas",
@@ -603,7 +675,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/story-atlas/",
     "repo": "https://github.com/wulinjun007/story-atlas",
-    "image": "story-atlas.webp"
+    "image": "story-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "safety-guide",
@@ -612,7 +685,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/safety-guide/",
     "repo": "https://github.com/wulinjun007/safety-guide",
-    "image": "safety-guide.webp"
+    "image": "safety-guide.webp",
+    "tier": "S"
   },
   {
     "name": "jiaju-jiadian-guide",
@@ -621,7 +695,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/jiaju-jiadian-guide/",
     "repo": "https://github.com/wulinjun007/jiaju-jiadian-guide",
-    "image": "jiaju-jiadian-guide.webp"
+    "image": "jiaju-jiadian-guide.webp",
+    "tier": "A"
   },
   {
     "name": "youbei",
@@ -630,7 +705,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/youbei/",
     "repo": "https://github.com/wulinjun007/youbei",
-    "image": "youbei.webp"
+    "image": "youbei.webp",
+    "tier": "S"
   },
   {
     "name": "zhixing-education",
@@ -639,7 +715,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/zhixing-education/",
     "repo": "https://github.com/wulinjun007/zhixing-education",
-    "image": "zhixing-education.webp"
+    "image": "zhixing-education.webp",
+    "tier": "A"
   },
   {
     "name": "tianya-reader",
@@ -648,7 +725,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/tianya-reader/",
     "repo": "https://github.com/wulinjun007/tianya-reader",
-    "image": "tianya-reader.webp"
+    "image": "tianya-reader.webp",
+    "tier": "S"
   },
   {
     "name": "elder-culture",
@@ -657,7 +735,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/elder-culture/",
     "repo": "https://github.com/wulinjun007/elder-culture",
-    "image": "elder-culture.webp"
+    "image": "elder-culture.webp",
+    "tier": "A"
   },
   {
     "name": "design-atlas",
@@ -666,7 +745,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-atlas/",
     "repo": "https://github.com/wulinjun007/design-atlas",
-    "image": "design-atlas.webp"
+    "image": "design-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "beyond-the-grid",
@@ -675,7 +755,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-atlas/beyond-the-grid/",
     "repo": "https://github.com/wulinjun007/design-atlas/tree/main/beyond-the-grid",
-    "image": "beyond-the-grid.webp"
+    "image": "beyond-the-grid.webp",
+    "tier": "A"
   },
   {
     "name": "design-md-workbench",
@@ -684,7 +765,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-md-workbench/",
     "repo": "https://github.com/wulinjun007/design-md-workbench",
-    "image": "design-md-workbench.webp"
+    "image": "design-md-workbench.webp",
+    "tier": "A"
   },
   {
     "name": "folio-atlas",
@@ -693,7 +775,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/folio-atlas/",
     "repo": "https://github.com/wulinjun007/folio-atlas",
-    "image": "folio-atlas.webp"
+    "image": "folio-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "folio-motion-atlas",
@@ -702,7 +785,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/folio-motion-atlas/",
     "repo": "https://github.com/wulinjun007/folio-motion-atlas",
-    "image": "folio-motion-atlas.webp"
+    "image": "folio-motion-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "formlens-studio",
@@ -711,7 +795,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://formlens-studio.vercel.app/",
     "repo": "https://github.com/wulinjun007/formlens-studio",
-    "image": "formlens-studio.webp"
+    "image": "formlens-studio.webp",
+    "tier": "A"
   },
   {
     "name": "lightvela-rebuild",
@@ -720,7 +805,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/lightvela-rebuild/",
     "repo": "https://github.com/wulinjun007/lightvela-rebuild",
-    "image": "lightvela-rebuild.webp"
+    "image": "lightvela-rebuild.webp",
+    "tier": "A"
   },
   {
     "name": "motion-atlas",
@@ -729,7 +815,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/motion-atlas/",
     "repo": "https://github.com/wulinjun007/motion-atlas",
-    "image": "motion-atlas.webp"
+    "image": "motion-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "web-motion-inspiration",
@@ -738,7 +825,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/web-motion-inspiration/",
     "repo": "https://github.com/wulinjun007/web-motion-inspiration/tree/gh-pages",
-    "image": "web-motion-inspiration.webp"
+    "image": "web-motion-inspiration.webp",
+    "tier": "A"
   },
   {
     "name": "open-web-atlas",
@@ -747,7 +835,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/open-web-atlas/",
     "repo": "https://github.com/wulinjun007/open-web-atlas",
-    "image": "open-web-atlas.webp"
+    "image": "open-web-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "interaction-skills-atlas",
@@ -756,7 +845,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/interaction-skills-atlas/",
     "repo": "https://github.com/wulinjun007/interaction-skills-atlas",
-    "image": "interaction-skills-atlas.webp"
+    "image": "interaction-skills-atlas.webp",
+    "tier": "A"
   },
   {
     "name": "enterprise-experience-lab",
@@ -765,7 +855,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/enterprise-experience-lab/",
     "repo": "https://github.com/wulinjun007/enterprise-experience-lab",
-    "image": "enterprise-experience-lab.webp"
+    "image": "enterprise-experience-lab.webp",
+    "tier": "A"
   },
   {
     "name": "chuangku-site",
@@ -774,7 +865,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/chuangku-site/",
     "repo": "https://github.com/wulinjun007/chuangku-site",
-    "image": "chuangku-site.webp"
+    "image": "chuangku-site.webp",
+    "tier": "B"
   },
   {
     "name": "form-design-index",
@@ -783,7 +875,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/form-design-index/",
     "repo": "https://github.com/wulinjun007/form-design-index",
-    "image": "form-design-index.webp"
+    "image": "form-design-index.webp",
+    "tier": "S"
   },
   {
     "name": "global-design-language-studio",
@@ -792,7 +885,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/global-design-language-studio/",
     "repo": "https://github.com/wulinjun007/global-design-language-studio",
-    "image": "global-design-language-studio.webp"
+    "image": "global-design-language-studio.webp",
+    "tier": "A"
   },
   {
     "name": "space-folding-site",
@@ -801,7 +895,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/space-folding-site/",
     "repo": "https://github.com/wulinjun007/space-folding-site",
-    "image": "space-folding-site.webp"
+    "image": "space-folding-site.webp",
+    "tier": "A"
   },
   {
     "name": "design-components-top50",
@@ -810,7 +905,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/design-components-top50/",
     "repo": "https://github.com/wulinjun007/design-components-top50",
-    "image": "design-components-top50.webp"
+    "image": "design-components-top50.webp",
+    "tier": "S"
   },
   {
     "name": "digital-asset-workbench",
@@ -819,7 +915,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/digital-asset-workbench/",
     "repo": "https://github.com/wulinjun007/digital-asset-workbench",
-    "image": "digital-asset-workbench.webp"
+    "image": "digital-asset-workbench.webp",
+    "tier": "A"
   },
   {
     "name": "age-friendly-design-site",
@@ -828,7 +925,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/age-friendly-design-site/",
     "repo": "https://github.com/wulinjun007/age-friendly-design-site",
-    "image": "age-friendly-design-site.webp"
+    "image": "age-friendly-design-site.webp",
+    "tier": "A"
   },
   {
     "name": "age-friendly-atlas",
@@ -837,7 +935,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/age-friendly-atlas/",
     "repo": "https://github.com/wulinjun007/age-friendly-atlas",
-    "image": "age-friendly-atlas.webp"
+    "image": "age-friendly-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "amigaga-tech",
@@ -846,7 +945,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/amigaga-tech/",
     "repo": "https://github.com/wulinjun007/amigaga-tech",
-    "image": "amigaga-tech.webp"
+    "image": "amigaga-tech.webp",
+    "tier": "A"
   },
   {
     "name": "amigaga",
@@ -855,7 +955,8 @@ window.SITES = [
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/amigaga/",
     "repo": "https://github.com/wulinjun007/amigaga",
-    "image": "amigaga.webp"
+    "image": "amigaga.webp",
+    "tier": "A"
   },
   {
     "name": "robotics-atlas",
@@ -864,7 +965,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/robotics-atlas/",
     "repo": "https://github.com/wulinjun007/robotics-atlas",
-    "image": "robotics-atlas.webp"
+    "image": "robotics-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "income-decision-site",
@@ -873,7 +975,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-decision-site/",
     "repo": "https://github.com/wulinjun007/income-decision-site",
-    "image": "income-decision-site.webp"
+    "image": "income-decision-site.webp",
+    "tier": "A"
   },
   {
     "name": "lianxiai",
@@ -882,7 +985,8 @@ window.SITES = [
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/lianxiai/",
     "repo": "https://github.com/wulinjun007/lianxiai",
-    "image": "lianxiai.webp"
+    "image": "lianxiai.webp",
+    "tier": "A"
   },
   {
     "name": "xuguang-story-atlas",
@@ -891,7 +995,8 @@ window.SITES = [
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/income-opportunity-atlas/story-atlas/",
     "repo": "https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas",
-    "image": "xuguang-story-atlas.webp"
+    "image": "xuguang-story-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "creator-research-atlas",
@@ -901,7 +1006,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/",
     "repo": "https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas",
     "image": "creator-research-atlas.webp",
-    "image_alt": "创作研究地图：站内 AI 生成的创作场景示意图"
+    "image_alt": "创作研究地图：站内 AI 生成的创作场景示意图",
+    "tier": "A"
   },
   {
     "name": "game-interaction-atlas",
@@ -910,7 +1016,8 @@ window.SITES = [
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/game-interaction-atlas/",
     "repo": "https://github.com/wulinjun007/game-interaction-atlas",
-    "image": "game-interaction-atlas.webp"
+    "image": "game-interaction-atlas.webp",
+    "tier": "S"
   },
   {
     "name": "folio-index",
@@ -920,7 +1027,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/design-atlas/folio-index/",
     "repo": "https://github.com/wulinjun007/design-atlas/tree/main/folio-index",
     "image": "folio-index.png",
-    "image_alt": "Folio Index作品集索引：本地工作流证据与恢复机制图，非首页截图"
+    "image_alt": "Folio Index作品集索引：本地工作流证据与恢复机制图，非首页截图",
+    "tier": "A"
   },
   {
     "name": "ai-game-remakes-visual",
@@ -930,7 +1038,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/ai-game-remakes-visual/",
     "repo": "https://github.com/wulinjun007/ai-game-remakes-visual",
     "image": "ai-game-remakes-visual.webp",
-    "image_alt": "AI 复刻游戏目录 网站首页截图"
+    "image_alt": "AI 复刻游戏目录 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "ai-intelligence-systems",
@@ -940,7 +1049,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/ai-intelligence-systems/",
     "repo": "https://github.com/wulinjun007/ai-intelligence-systems",
     "image": "ai-intelligence-systems.webp",
-    "image_alt": "AI 与智能体系 网站首页截图"
+    "image_alt": "AI 与智能体系 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "ai-strategy-workbench",
@@ -950,7 +1060,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/ai-strategy-workbench/",
     "repo": "https://github.com/wulinjun007/ai-strategy-workbench",
     "image": "ai-strategy-workbench.webp",
-    "image_alt": "AI 时代个人战略工作台 网站首页截图"
+    "image_alt": "AI 时代个人战略工作台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "ai-workflow-fieldguide",
@@ -960,7 +1071,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/ai-workflow-fieldguide/",
     "repo": "https://github.com/wulinjun007/ai-workflow-fieldguide",
     "image": "ai-workflow-fieldguide.webp",
-    "image_alt": "AI 工作流研究 网站首页截图"
+    "image_alt": "AI 工作流研究 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "appleslides-replica",
@@ -970,7 +1082,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/appleslides-replica/",
     "repo": "https://github.com/wulinjun007/appleslides-replica",
     "image": "appleslides-replica.webp",
-    "image_alt": "Apple Slides 网站首页截图"
+    "image_alt": "Apple Slides 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "art-practice-lab",
@@ -980,7 +1093,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/art-practice-lab/",
     "repo": "https://github.com/wulinjun007/art-practice-lab",
     "image": "art-practice-lab.webp",
-    "image_alt": "艺术定制实践所 网站首页截图"
+    "image_alt": "艺术定制实践所 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "career-skill-atlas",
@@ -990,7 +1104,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/career-skill-atlas/",
     "repo": "https://github.com/wulinjun007/career-skill-atlas",
     "image": "career-skill-atlas.webp",
-    "image_alt": "全球职业能力地图 · 职图 Atlas 网站首页截图"
+    "image_alt": "全球职业能力地图 · 职图 Atlas 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-01-echo-era-ip-bible",
@@ -1000,7 +1115,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-01-echo-era-ip-bible/",
     "repo": "https://github.com/wulinjun007/chat-01-echo-era-ip-bible",
     "image": "chat-01-echo-era-ip-bible.webp",
-    "image_alt": "回响纪元 · 原创 IP 设定库与矛盾检查台 网站首页截图"
+    "image_alt": "回响纪元 · 原创 IP 设定库与矛盾检查台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-02-fog-harbor-bookshop",
@@ -1010,7 +1126,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-02-fog-harbor-bookshop/",
     "repo": "https://github.com/wulinjun007/chat-02-fog-harbor-bookshop",
     "image": "chat-02-fog-harbor-bookshop.webp",
-    "image_alt": "雾山书港 WSG · 故事世界编号台账 网站首页截图"
+    "image_alt": "雾山书港 WSG · 故事世界编号台账 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-03-ux-evidence-ledger",
@@ -1020,7 +1137,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-03-ux-evidence-ledger/",
     "repo": "https://github.com/wulinjun007/chat-03-ux-evidence-ledger",
     "image": "chat-03-ux-evidence-ledger.webp",
-    "image_alt": "改版证据账本 网站首页截图"
+    "image_alt": "改版证据账本 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-04-indie-mechanic-table",
@@ -1030,7 +1148,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-04-indie-mechanic-table/",
     "repo": "https://github.com/wulinjun007/chat-04-indie-mechanic-table",
     "image": "chat-04-indie-mechanic-table.webp",
-    "image_alt": "机制周期表 · 独立游戏机制图谱 网站首页截图"
+    "image_alt": "机制周期表 · 独立游戏机制图谱 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-05-game-ui-component-system",
@@ -1040,7 +1159,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-05-game-ui-component-system/",
     "repo": "https://github.com/wulinjun007/chat-05-game-ui-component-system",
     "image": "chat-05-game-ui-component-system.webp",
-    "image_alt": "游戏交互组件体系 CH-05 网站首页截图"
+    "image_alt": "游戏交互组件体系 CH-05 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-06-complaint-cluster-local-tools",
@@ -1050,7 +1170,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-06-complaint-cluster-local-tools/",
     "repo": "https://github.com/wulinjun007/chat-06-complaint-cluster-local-tools",
     "image": "chat-06-complaint-cluster-local-tools.webp",
-    "image_alt": "抱怨小票 · 把差评变成更简单的工具 网站首页截图"
+    "image_alt": "抱怨小票 · 把差评变成更简单的工具 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-07-i18n-render-db",
@@ -1060,7 +1181,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-07-i18n-render-db/",
     "repo": "https://github.com/wulinjun007/chat-07-i18n-render-db",
     "image": "chat-07-i18n-render-db.webp",
-    "image_alt": "多语言组件验收数据库 网站首页截图"
+    "image_alt": "多语言组件验收数据库 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-08-procurement-signals",
@@ -1070,7 +1192,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-08-procurement-signals/",
     "repo": "https://github.com/wulinjun007/chat-08-procurement-signals",
     "image": "chat-08-procurement-signals.webp",
-    "image_alt": "采购公告拆账台 网站首页截图"
+    "image_alt": "采购公告拆账台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-09-ai-automation-cases",
@@ -1080,7 +1203,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-09-ai-automation-cases/",
     "repo": "https://github.com/wulinjun007/chat-09-ai-automation-cases",
     "image": "chat-09-ai-automation-cases.webp",
-    "image_alt": "AI 自动化落地案例 网站首页截图"
+    "image_alt": "AI 自动化落地案例 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-10-ai-work-benchmark",
@@ -1090,7 +1214,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-10-ai-work-benchmark/",
     "repo": "https://github.com/wulinjun007/chat-10-ai-work-benchmark",
     "image": "chat-10-ai-work-benchmark.webp",
-    "image_alt": "AI 模型工作能力基准 网站首页截图"
+    "image_alt": "AI 模型工作能力基准 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-11-neon-talk-cards",
@@ -1100,7 +1225,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-11-neon-talk-cards/",
     "repo": "https://github.com/wulinjun007/chat-11-neon-talk-cards",
     "image": "chat-11-neon-talk-cards.webp",
-    "image_alt": "今晚聊什么 — 100 张原创社交话题卡 网站首页截图"
+    "image_alt": "今晚聊什么 — 100 张原创社交话题卡 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-12-eldercare-procurement-db",
@@ -1110,7 +1236,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-12-eldercare-procurement-db/",
     "repo": "https://github.com/wulinjun007/chat-12-eldercare-procurement-db",
     "image": "chat-12-eldercare-procurement-db.webp",
-    "image_alt": "养老采购案例检索台 网站首页截图"
+    "image_alt": "养老采购案例检索台 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-13-eldercare-service-flow",
@@ -1120,7 +1247,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-13-eldercare-service-flow/",
     "repo": "https://github.com/wulinjun007/chat-13-eldercare-service-flow",
     "image": "chat-13-eldercare-service-flow.webp",
-    "image_alt": "养老机构适老化预约服务 网站首页截图"
+    "image_alt": "养老机构适老化预约服务 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-14-elder-ux-checklist",
@@ -1130,7 +1258,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-14-elder-ux-checklist/",
     "repo": "https://github.com/wulinjun007/chat-14-elder-ux-checklist",
     "image": "chat-14-elder-ux-checklist.webp",
-    "image_alt": "适老服务体验检查表 网站首页截图"
+    "image_alt": "适老服务体验检查表 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-15-social-event-demand",
@@ -1140,7 +1269,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-15-social-event-demand/",
     "repo": "https://github.com/wulinjun007/chat-15-social-event-demand",
     "image": "chat-15-social-event-demand.webp",
-    "image_alt": "线下兴趣活动需求库 · 复参簿 网站首页截图"
+    "image_alt": "线下兴趣活动需求库 · 复参簿 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-16-used-gadget-prices",
@@ -1150,7 +1280,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-16-used-gadget-prices/",
     "repo": "https://github.com/wulinjun007/chat-16-used-gadget-prices",
     "image": "chat-16-used-gadget-prices.webp",
-    "image_alt": "二手数码价签台 网站首页截图"
+    "image_alt": "二手数码价签台 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-17-xianyu-niche-validator",
@@ -1160,7 +1291,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-17-xianyu-niche-validator/",
     "repo": "https://github.com/wulinjun007/chat-17-xianyu-niche-validator",
     "image": "chat-17-xianyu-niche-validator.webp",
-    "image_alt": "闲鱼细分市场验证台 网站首页截图"
+    "image_alt": "闲鱼细分市场验证台 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-18-accessory-compat-guide",
@@ -1170,7 +1302,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-18-accessory-compat-guide/",
     "repo": "https://github.com/wulinjun007/chat-18-accessory-compat-guide",
     "image": "chat-18-accessory-compat-guide.webp",
-    "image_alt": "数码配件兼容性检查 网站首页截图"
+    "image_alt": "数码配件兼容性检查 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-19-micro-event-ledger",
@@ -1180,7 +1313,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-19-micro-event-ledger/",
     "repo": "https://github.com/wulinjun007/chat-19-micro-event-ledger",
     "image": "chat-19-micro-event-ledger.webp",
-    "image_alt": "小型活动经营账本 网站首页截图"
+    "image_alt": "小型活动经营账本 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-20-monitor-dispute-kit",
@@ -1190,7 +1324,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-20-monitor-dispute-kit/",
     "repo": "https://github.com/wulinjun007/chat-20-monitor-dispute-kit",
     "image": "chat-20-monitor-dispute-kit.webp",
-    "image_alt": "二手显示器争议卷宗 网站首页截图"
+    "image_alt": "二手显示器争议卷宗 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-21-unmet-needs-wall",
@@ -1200,7 +1335,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-21-unmet-needs-wall/",
     "repo": "https://github.com/wulinjun007/chat-21-unmet-needs-wall",
     "image": "chat-21-unmet-needs-wall.webp",
-    "image_alt": "消费者未满足需求墙 网站首页截图"
+    "image_alt": "消费者未满足需求墙 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-22-ecom-true-profit",
@@ -1210,7 +1346,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-22-ecom-true-profit/",
     "repo": "https://github.com/wulinjun007/chat-22-ecom-true-profit",
     "image": "chat-22-ecom-true-profit.webp",
-    "image_alt": "真实电商利润台 网站首页截图"
+    "image_alt": "真实电商利润台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-23-chengyu-rent-compare",
@@ -1220,7 +1357,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-23-chengyu-rent-compare/",
     "repo": "https://github.com/wulinjun007/chat-23-chengyu-rent-compare",
     "image": "chat-23-chengyu-rent-compare.webp",
-    "image_alt": "成渝租房同类对照 网站首页截图"
+    "image_alt": "成渝租房同类对照 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-24-reno-quote-audit",
@@ -1230,7 +1368,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-24-reno-quote-audit/",
     "repo": "https://github.com/wulinjun007/chat-24-reno-quote-audit",
     "image": "chat-24-reno-quote-audit.webp",
-    "image_alt": "装修报价体检 网站首页截图"
+    "image_alt": "装修报价体检 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-25-reno-handover-kit",
@@ -1240,7 +1379,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-25-reno-handover-kit/",
     "repo": "https://github.com/wulinjun007/chat-25-reno-handover-kit",
     "image": "chat-25-reno-handover-kit.webp",
-    "image_alt": "装修交付验收台 网站首页截图"
+    "image_alt": "装修交付验收台 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-26-agri-drone-rule-index",
@@ -1250,7 +1390,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-26-agri-drone-rule-index/",
     "repo": "https://github.com/wulinjun007/chat-26-agri-drone-rule-index",
     "image": "chat-26-agri-drone-rule-index.webp",
-    "image_alt": "农业无人机资料索引 网站首页截图"
+    "image_alt": "农业无人机资料索引 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "chat-27-agri-repeat-procurement",
@@ -1260,7 +1401,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-27-agri-repeat-procurement/",
     "repo": "https://github.com/wulinjun007/chat-27-agri-repeat-procurement",
     "image": "chat-27-agri-repeat-procurement.webp",
-    "image_alt": "农业重复采购筛选台 网站首页截图"
+    "image_alt": "农业重复采购筛选台 网站首页截图",
+    "tier": "C"
   },
   {
     "name": "chat-28-file-recovery-testset",
@@ -1270,7 +1412,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-28-file-recovery-testset/",
     "repo": "https://github.com/wulinjun007/chat-28-file-recovery-testset",
     "image": "chat-28-file-recovery-testset.webp",
-    "image_alt": "资料寻找测试台 网站首页截图"
+    "image_alt": "资料寻找测试台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-29-pet-memorial-kit",
@@ -1280,7 +1423,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-29-pet-memorial-kit/",
     "repo": "https://github.com/wulinjun007/chat-29-pet-memorial-kit",
     "image": "chat-29-pet-memorial-kit.webp",
-    "image_alt": "宠物纪念卡工作台 网站首页截图"
+    "image_alt": "宠物纪念卡工作台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-30-digital-asset-register",
@@ -1290,7 +1434,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-30-digital-asset-register/",
     "repo": "https://github.com/wulinjun007/chat-30-digital-asset-register",
     "image": "chat-30-digital-asset-register.webp",
-    "image_alt": "个人数字资产登记簿 网站首页截图"
+    "image_alt": "个人数字资产登记簿 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-31-family-handover-kit",
@@ -1300,7 +1445,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-31-family-handover-kit/",
     "repo": "https://github.com/wulinjun007/chat-31-family-handover-kit",
     "image": "chat-31-family-handover-kit.webp",
-    "image_alt": "家庭数字资料交接档案袋 网站首页截图"
+    "image_alt": "家庭数字资料交接档案袋 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "chat-32-pet-service-quote",
@@ -1310,7 +1456,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/chat-32-pet-service-quote/",
     "repo": "https://github.com/wulinjun007/chat-32-pet-service-quote",
     "image": "chat-32-pet-service-quote.webp",
-    "image_alt": "宠物服务透明报价夹板 网站首页截图"
+    "image_alt": "宠物服务透明报价夹板 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "circular-economy",
@@ -1320,7 +1467,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/circular-economy/",
     "repo": "https://github.com/wulinjun007/circular-economy",
     "image": "circular-economy.webp",
-    "image_alt": "循环经济 · 产业全景 网站首页截图"
+    "image_alt": "循环经济 · 产业全景 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "evidence-layer-atlas",
@@ -1330,7 +1478,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/evidence-layer-atlas/",
     "repo": "https://github.com/wulinjun007/evidence-layer-atlas",
     "image": "evidence-layer-atlas.webp",
-    "image_alt": "证据层 网站首页截图"
+    "image_alt": "证据层 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "family-care-evidence",
@@ -1340,7 +1489,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/family-care-evidence/",
     "repo": "https://github.com/wulinjun007/family-care-evidence",
     "image": "family-care-evidence.webp",
-    "image_alt": "家事证据所 网站首页截图"
+    "image_alt": "家事证据所 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "food-stall-lab",
@@ -1350,7 +1500,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/food-stall-lab/",
     "repo": "https://github.com/wulinjun007/food-stall-lab",
     "image": "food-stall-lab.webp",
-    "image_alt": "一餐计划 网站首页截图"
+    "image_alt": "一餐计划 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "going-global-command-center",
@@ -1360,7 +1511,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/going-global-command-center/",
     "repo": "https://github.com/wulinjun007/going-global-command-center",
     "image": "going-global-command-center.webp",
-    "image_alt": "出海作战室 网站首页截图"
+    "image_alt": "出海作战室 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "her-archive-gallery",
@@ -1370,7 +1522,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/her-archive-gallery/",
     "repo": "https://github.com/wulinjun007/her-archive-gallery",
     "image": "her-archive-gallery.webp",
-    "image_alt": "她的四季 · Her Archive 网站首页截图"
+    "image_alt": "她的四季 · Her Archive 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "hmi-ai-workbench-atlas",
@@ -1380,7 +1533,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-ai-workbench-atlas/",
     "repo": "https://github.com/wulinjun007/hmi-ai-workbench-atlas",
     "image": "hmi-ai-workbench-atlas.webp",
-    "image_alt": "个人 AI 工作流 · HMI/UX 转型工作台核验 网站首页截图"
+    "image_alt": "个人 AI 工作流 · HMI/UX 转型工作台核验 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "hmi-cockpit-system",
@@ -1390,7 +1544,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-cockpit-system/",
     "repo": "https://github.com/wulinjun007/hmi-cockpit-system",
     "image": "hmi-cockpit-system.webp",
-    "image_alt": "智能座舱 HMI 决策知识系统 网站首页截图"
+    "image_alt": "智能座舱 HMI 决策知识系统 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "hmi-knowledge-site",
@@ -1400,7 +1555,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-knowledge-site/",
     "repo": "https://github.com/wulinjun007/hmi-knowledge-site",
     "image": "hmi-knowledge-site.webp",
-    "image_alt": "座舱笔记 · HMI 设计知识库 网站首页截图"
+    "image_alt": "座舱笔记 · HMI 设计知识库 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "hmi-opportunity-lab",
@@ -1410,7 +1566,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-opportunity-lab/",
     "repo": "https://github.com/wulinjun007/hmi-opportunity-lab",
     "image": "hmi-opportunity-lab.webp",
-    "image_alt": "产业低效痛苦 · 交互与 HMI 的真正主场 网站首页截图"
+    "image_alt": "产业低效痛苦 · 交互与 HMI 的真正主场 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "hmi-transition-portfolio",
@@ -1420,7 +1577,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/hmi-transition-portfolio/",
     "repo": "https://github.com/wulinjun007/hmi-transition-portfolio",
     "image": "hmi-transition-portfolio.webp",
-    "image_alt": "座舱交互 · 林骏 — HMI 转岗作品集 网站首页截图"
+    "image_alt": "座舱交互 · 林骏 — HMI 转岗作品集 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "human-capital-upgrade",
@@ -1430,7 +1588,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/human-capital-upgrade/",
     "repo": "https://github.com/wulinjun007/human-capital-upgrade",
     "image": "human-capital-upgrade.webp",
-    "image_alt": "人力资本升级 网站首页截图"
+    "image_alt": "人力资本升级 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "human-pain-opportunities",
@@ -1440,7 +1599,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/human-pain-opportunities/",
     "repo": "https://github.com/wulinjun007/human-pain-opportunities",
     "image": "human-pain-opportunities.webp",
-    "image_alt": "人的痛苦，如何变成可验证的好生意｜PAIN / PROOF 网站首页截图"
+    "image_alt": "人的痛苦，如何变成可验证的好生意｜PAIN / PROOF 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "know-yourself",
@@ -1450,7 +1610,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/know-yourself/",
     "repo": "https://github.com/wulinjun007/know-yourself",
     "image": "know-yourself.webp",
-    "image_alt": "知己 · 关于身体和性，问清楚再决定 网站首页截图"
+    "image_alt": "知己 · 关于身体和性，问清楚再决定 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "local-service-ai-lab",
@@ -1460,7 +1621,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/local-service-ai-lab/",
     "repo": "https://github.com/wulinjun007/local-service-ai-lab",
     "image": "local-service-ai-lab.webp",
-    "image_alt": "邻里实验室 网站首页截图"
+    "image_alt": "邻里实验室 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "oil-book-replica",
@@ -1470,7 +1632,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/oil-book-replica/",
     "repo": "https://github.com/wulinjun007/oil-book-replica",
     "image": "oil-book-replica.webp",
-    "image_alt": "Oil Book · AI 时代最好的实战指南 网站首页截图"
+    "image_alt": "Oil Book · AI 时代最好的实战指南 网站首页截图",
+    "tier": "C"
   },
   {
     "name": "portrait-lab",
@@ -1480,7 +1643,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/portrait-lab/",
     "repo": "https://github.com/wulinjun007/portrait-lab",
     "image": "portrait-lab.webp",
-    "image_alt": "漫像 Portrait Lab · 漫画头像工作室 网站首页截图"
+    "image_alt": "漫像 Portrait Lab · 漫画头像工作室 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "side-projects-500",
@@ -1490,7 +1654,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/side-projects-500/",
     "repo": "https://github.com/wulinjun007/side-projects-500",
     "image": "side-projects-500.webp",
-    "image_alt": "副业图鉴 · GitHub 项目 2000 网站首页截图"
+    "image_alt": "副业图鉴 · GitHub 项目 2000 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-01-interactive-ppt-games",
@@ -1500,7 +1665,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-01-interactive-ppt-games/",
     "repo": "https://github.com/wulinjun007/sidebiz-01-interactive-ppt-games",
     "image": "sidebiz-01-interactive-ppt-games.webp",
-    "image_alt": "方向 01｜互动游戏型 PPT / 投屏小游戏工作台 网站首页截图"
+    "image_alt": "方向 01｜互动游戏型 PPT / 投屏小游戏工作台 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-02-portfolio-web-prototype",
@@ -1510,7 +1676,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/",
     "repo": "https://github.com/wulinjun007/sidebiz-02-portfolio-web-prototype",
     "image": "sidebiz-02-portfolio-web-prototype.webp",
-    "image_alt": "方向 02｜作品集展示网页 / 交互原型套餐 网站首页截图"
+    "image_alt": "方向 02｜作品集展示网页 / 交互原型套餐 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-03-portfolio-narrative-review",
@@ -1520,7 +1687,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/",
     "repo": "https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review",
     "image": "sidebiz-03-portfolio-narrative-review.webp",
-    "image_alt": "方向 03｜作品集叙事框架与评审自检 网站首页截图"
+    "image_alt": "方向 03｜作品集叙事框架与评审自检 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-04-figma-ai-workflow",
@@ -1530,7 +1698,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-04-figma-ai-workflow/",
     "repo": "https://github.com/wulinjun007/sidebiz-04-figma-ai-workflow",
     "image": "sidebiz-04-figma-ai-workflow.webp",
-    "image_alt": "方向 04｜Figma + AI 设计提效工作流 网站首页截图"
+    "image_alt": "方向 04｜Figma + AI 设计提效工作流 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-05-automotive-hmi-knowledge-base",
@@ -1540,7 +1709,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-05-automotive-hmi-knowledge-base/",
     "repo": "https://github.com/wulinjun007/sidebiz-05-automotive-hmi-knowledge-base",
     "image": "sidebiz-05-automotive-hmi-knowledge-base.webp",
-    "image_alt": "方向 05｜汽车 HMI / 智能座舱知识库 网站首页截图"
+    "image_alt": "方向 05｜汽车 HMI / 智能座舱知识库 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-06-high-stakes-workflow-templates",
@@ -1550,7 +1720,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-06-high-stakes-workflow-templates/",
     "repo": "https://github.com/wulinjun007/sidebiz-06-high-stakes-workflow-templates",
     "image": "sidebiz-06-high-stakes-workflow-templates.webp",
-    "image_alt": "最贵的那一步 · 高试错成本防呆流程表 网站首页截图"
+    "image_alt": "最贵的那一步 · 高试错成本防呆流程表 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-07-interaction-state-audit",
@@ -1560,7 +1731,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-07-interaction-state-audit/",
     "repo": "https://github.com/wulinjun007/sidebiz-07-interaction-state-audit",
     "image": "sidebiz-07-interaction-state-audit.webp",
-    "image_alt": "方向 07｜交互走查 + 状态机与异常流体检 网站首页截图"
+    "image_alt": "方向 07｜交互走查 + 状态机与异常流体检 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-08-micro-motion-spec-kit",
@@ -1570,7 +1742,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-08-micro-motion-spec-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-08-micro-motion-spec-kit",
     "image": "sidebiz-08-micro-motion-spec-kit.webp",
-    "image_alt": "MOTION 08 — 微动效规范母版 网站首页截图"
+    "image_alt": "MOTION 08 — 微动效规范母版 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-09-ai-automation-packages",
@@ -1580,7 +1753,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-09-ai-automation-packages/",
     "repo": "https://github.com/wulinjun007/sidebiz-09-ai-automation-packages",
     "image": "sidebiz-09-ai-automation-packages.webp",
-    "image_alt": "兜底 09 — 坏了也有人兜底的 AI 自动化套餐 网站首页截图"
+    "image_alt": "兜底 09 — 坏了也有人兜底的 AI 自动化套餐 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-10-game-hmi-job-board",
@@ -1590,7 +1764,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-10-game-hmi-job-board/",
     "repo": "https://github.com/wulinjun007/sidebiz-10-game-hmi-job-board",
     "image": "sidebiz-10-game-hmi-job-board.webp",
-    "image_alt": "方向 10｜游戏 / HMI 设计岗位日更表 网站首页截图"
+    "image_alt": "方向 10｜游戏 / HMI 设计岗位日更表 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-11-interactive-dashboard-templates",
@@ -1600,7 +1775,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-11-interactive-dashboard-templates/",
     "repo": "https://github.com/wulinjun007/sidebiz-11-interactive-dashboard-templates",
     "image": "sidebiz-11-interactive-dashboard-templates.webp",
-    "image_alt": "方向 11｜可交互网页版数据汇报页模板 网站首页截图"
+    "image_alt": "方向 11｜可交互网页版数据汇报页模板 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-12-lottie-rive-motion-pack",
@@ -1610,7 +1786,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-12-lottie-rive-motion-pack/",
     "repo": "https://github.com/wulinjun007/sidebiz-12-lottie-rive-motion-pack",
     "image": "sidebiz-12-lottie-rive-motion-pack.webp",
-    "image_alt": "Motion Pack 12 · 小动效，大反馈 网站首页截图"
+    "image_alt": "Motion Pack 12 · 小动效，大反馈 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-13-ai-b2b-pattern-library",
@@ -1620,7 +1797,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/",
     "repo": "https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library",
     "image": "sidebiz-13-ai-b2b-pattern-library.webp",
-    "image_alt": "方向 13｜AI 产品与 B 端交互模式库 网站首页截图"
+    "image_alt": "方向 13｜AI 产品与 B 端交互模式库 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-14-indie-game-system-ui-kit",
@@ -1630,7 +1808,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-14-indie-game-system-ui-kit",
     "image": "sidebiz-14-indie-game-system-ui-kit.webp",
-    "image_alt": "System UI Kit — 独立游戏系统 UI 规范 网站首页截图"
+    "image_alt": "System UI Kit — 独立游戏系统 UI 规范 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-15-product-demo-video-templates",
@@ -1640,7 +1819,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/",
     "repo": "https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates",
     "image": "sidebiz-15-product-demo-video-templates.webp",
-    "image_alt": "Sidebiz 15 · 产品演示视频模板 网站首页截图"
+    "image_alt": "Sidebiz 15 · 产品演示视频模板 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-16-cockpit-teardown-weekly",
@@ -1650,7 +1830,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-16-cockpit-teardown-weekly/",
     "repo": "https://github.com/wulinjun007/sidebiz-16-cockpit-teardown-weekly",
     "image": "sidebiz-16-cockpit-teardown-weekly.webp",
-    "image_alt": "方向 16｜智能座舱交互拆解周刊 网站首页截图"
+    "image_alt": "方向 16｜智能座舱交互拆解周刊 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-17-3d-scene-icon-pack",
@@ -1660,7 +1841,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-17-3d-scene-icon-pack/",
     "repo": "https://github.com/wulinjun007/sidebiz-17-3d-scene-icon-pack",
     "image": "sidebiz-17-3d-scene-icon-pack.webp",
-    "image_alt": "Plaster Studio — 轻量 3D 图标资产包 网站首页截图"
+    "image_alt": "Plaster Studio — 轻量 3D 图标资产包 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-18-multimodal-voice-test-cases",
@@ -1670,7 +1852,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-18-multimodal-voice-test-cases/",
     "repo": "https://github.com/wulinjun007/sidebiz-18-multimodal-voice-test-cases",
     "image": "sidebiz-18-multimodal-voice-test-cases.webp",
-    "image_alt": "方向 18｜多模态语音 + 屏幕交互异常用例集 网站首页截图"
+    "image_alt": "方向 18｜多模态语音 + 屏幕交互异常用例集 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-19-figma-handoff-plugin",
@@ -1680,7 +1863,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-19-figma-handoff-plugin/",
     "repo": "https://github.com/wulinjun007/sidebiz-19-figma-handoff-plugin",
     "image": "sidebiz-19-figma-handoff-plugin.webp",
-    "image_alt": "方向 19｜Figma 提效小插件 网站首页截图"
+    "image_alt": "方向 19｜Figma 提效小插件 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-20-job-clip-extension",
@@ -1690,7 +1874,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-20-job-clip-extension/",
     "repo": "https://github.com/wulinjun007/sidebiz-20-job-clip-extension",
     "image": "sidebiz-20-job-clip-extension.webp",
-    "image_alt": "JD 摘录板 · 把招聘页上的 JD 摘成卡片 网站首页截图"
+    "image_alt": "JD 摘录板 · 把招聘页上的 JD 摘成卡片 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-21-interview-drill-board",
@@ -1700,7 +1885,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-21-interview-drill-board/",
     "repo": "https://github.com/wulinjun007/sidebiz-21-interview-drill-board",
     "image": "sidebiz-21-interview-drill-board.webp",
-    "image_alt": "面试刷题板｜游戏交互 × HMI 模拟面试 网站首页截图"
+    "image_alt": "面试刷题板｜游戏交互 × HMI 模拟面试 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-22-prompt-eval-toolbox",
@@ -1710,7 +1896,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/",
     "repo": "https://github.com/wulinjun007/sidebiz-22-prompt-eval-toolbox",
     "image": "sidebiz-22-prompt-eval-toolbox.webp",
-    "image_alt": "提示词评估台 网站首页截图"
+    "image_alt": "提示词评估台 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-23-minimal-card-booking",
@@ -1720,7 +1907,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-23-minimal-card-booking/",
     "repo": "https://github.com/wulinjun007/sidebiz-23-minimal-card-booking",
     "image": "sidebiz-23-minimal-card-booking.webp",
-    "image_alt": "方向 23｜极简个人名片 / 服务预约页模板 网站首页截图"
+    "image_alt": "方向 23｜极简个人名片 / 服务预约页模板 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-24-review-deck-kit",
@@ -1730,7 +1918,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-24-review-deck-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-24-review-deck-kit",
     "image": "sidebiz-24-review-deck-kit.webp",
-    "image_alt": "方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板 网站首页截图"
+    "image_alt": "方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-25-minimal-proposal-master",
@@ -1740,7 +1929,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/",
     "repo": "https://github.com/wulinjun007/sidebiz-25-minimal-proposal-master",
     "image": "sidebiz-25-minimal-proposal-master.webp",
-    "image_alt": "展签 25｜高留白极简提案母版 网站首页截图"
+    "image_alt": "展签 25｜高留白极简提案母版 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-26-grad-demo-prototype-kit",
@@ -1750,7 +1940,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-26-grad-demo-prototype-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-26-grad-demo-prototype-kit",
     "image": "sidebiz-26-grad-demo-prototype-kit.webp",
-    "image_alt": "方向 26｜毕设与设计大赛答辩原型 网站首页截图"
+    "image_alt": "方向 26｜毕设与设计大赛答辩原型 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-27-chrome-desk-widgets",
@@ -1760,7 +1951,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-27-chrome-desk-widgets/",
     "repo": "https://github.com/wulinjun007/sidebiz-27-chrome-desk-widgets",
     "image": "sidebiz-27-chrome-desk-widgets.webp",
-    "image_alt": "方向 27｜Desk27 铬面桌面组件与壁纸套装 网站首页截图"
+    "image_alt": "方向 27｜Desk27 铬面桌面组件与壁纸套装 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "sidebiz-28-ev-cockpit-configurator",
@@ -1770,7 +1962,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-28-ev-cockpit-configurator/",
     "repo": "https://github.com/wulinjun007/sidebiz-28-ev-cockpit-configurator",
     "image": "sidebiz-28-ev-cockpit-configurator.webp",
-    "image_alt": "座舱横评 · 一眼看懂座舱，算清落地价 网站首页截图"
+    "image_alt": "座舱横评 · 一眼看懂座舱，算清落地价 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-29-en-interview-phrasebank",
@@ -1780,7 +1973,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-29-en-interview-phrasebank/",
     "repo": "https://github.com/wulinjun007/sidebiz-29-en-interview-phrasebank",
     "image": "sidebiz-29-en-interview-phrasebank.webp",
-    "image_alt": "方向 29｜英文作品集讲解与面试语料练习器 网站首页截图"
+    "image_alt": "方向 29｜英文作品集讲解与面试语料练习器 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "sidebiz-30-xhs-bento-card-kit",
@@ -1790,7 +1984,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/sidebiz-30-xhs-bento-card-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-30-xhs-bento-card-kit",
     "image": "sidebiz-30-xhs-bento-card-kit.webp",
-    "image_alt": "便当格｜把一段干货排成一套卡片 网站首页截图"
+    "image_alt": "便当格｜把一段干货排成一套卡片 网站首页截图",
+    "tier": "B"
   },
   {
     "name": "silver-economy",
@@ -1800,7 +1995,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/silver-economy/",
     "repo": "https://github.com/wulinjun007/silver-economy",
     "image": "silver-economy.webp",
-    "image_alt": "银发经济 · 3.23 亿人的长寿社会 网站首页截图"
+    "image_alt": "银发经济 · 3.23 亿人的长寿社会 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "similar-sites-top500",
@@ -1810,7 +2006,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/similar-sites-top500/",
     "repo": "https://github.com/wulinjun007/similar-sites-top500",
     "image": "similar-sites-top500.webp",
-    "image_alt": "五百站 SiteAtlas 网站首页截图"
+    "image_alt": "五百站 SiteAtlas 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "style-diagnosis",
@@ -1820,7 +2017,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/style-diagnosis/",
     "repo": "https://github.com/wulinjun007/style-diagnosis",
     "image": "style-diagnosis.webp",
-    "image_alt": "风格诊断 · 个人形象系统 网站首页截图"
+    "image_alt": "风格诊断 · 个人形象系统 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "style-folio",
@@ -1830,7 +2028,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/style-folio/",
     "repo": "https://github.com/wulinjun007/style-folio",
     "image": "style-folio.webp",
-    "image_alt": "衣序 Drape · 个人穿搭试衣间 网站首页截图"
+    "image_alt": "衣序 Drape · 个人穿搭试衣间 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "wulinjun007.github.io",
@@ -1840,7 +2039,8 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/",
     "repo": "https://github.com/wulinjun007/wulinjun007.github.io",
     "image": "wulinjun007.github.io.webp",
-    "image_alt": "现场之间 · 机器人产品方案工程师工作底稿 网站首页截图"
+    "image_alt": "现场之间 · 机器人产品方案工程师工作底稿 网站首页截图",
+    "tier": "A"
   },
   {
     "name": "yiju-style",
@@ -1850,6 +2050,7 @@ window.SITES = [
     "url": "https://wulinjun007.github.io/yiju-style/",
     "repo": "https://github.com/wulinjun007/yiju-style",
     "image": "yiju-style.webp",
-    "image_alt": "衣据 · 个人形象诊断与穿搭依据 网站首页截图"
+    "image_alt": "衣据 · 个人形象诊断与穿搭依据 网站首页截图",
+    "tier": "A"
   }
 ];

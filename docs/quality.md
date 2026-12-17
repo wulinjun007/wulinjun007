@@ -51,6 +51,13 @@
 - 最终逐项 HTTP 检查（2026-12-17 UTC）：195/195 返回 200，195 张截图文件齐全。`sidebiz-04-figma-ai-workflow` 与 `sidebiz-05-automotive-hmi-knowledge-base` 线上页面存在 `\</script>` 转义问题导致浏览器无法渲染正文，截图时仅修正脚本闭合标签以采集首屏画面。
 - 公开范围、页面功能与截图素材权利仍以本文前述声明为限。
 
+## 2026-12-18 图集改版与价值分级
+
+- 信息架构改为六大类型分区 + S/A/B/C 四级价值分层（S 旗舰 41、A 精选 100、B 实用 49、C 实验 5）；新增「本期旗舰」6 项、首屏 Bento 截图索引、固定类型导航与滚动高亮、搜索、分级筛选、空结果与重置、大图预览（上一个 / 下一个 / 方向键 / Esc）、浅色 / 深色主题切换与本地记忆。
+- 设计参考 Apple Human Interface Guidelines 的布局与动效原则、appleslides.com 的深色侧栏与截图 Bento 语言，以及 GitHub 上 Primer、Radix、shadcn/ui、Carbon、Material 3、Fluent UI、React Aria 等设计系统的公开规范；完整记录见 [设计说明](design-notes.html)。
+- 本地 Chromium 验证（桌面 1440×900、平板 1024×800、移动 390×844）：195 个站点、6 个分类、分级筛选（S = 41）、搜索、空结果与重置、灯箱与键盘关闭、主题切换与刷新持久化、移动端类型导航、`prefers-reduced-motion` 减弱动态效果全部通过；无横向溢出、无控制台错误与失败请求；完整滚动后 206 张截图（Bento 5 + 旗舰 6 + 目录 195）全部加载成功。
+- `tools/sync-gallery.py` 同步升级：README 按类型与 S→A→B→C 分级排序生成，并标注等级；`sites.js`、README 与脚本缓存哈希保持一致。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

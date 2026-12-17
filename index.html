@@ -1,18 +1,160 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="吴林骏的项目目录：用网站首页截图浏览游戏交互、HMI、设计研究与创作实验。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="吴林骏的项目目录：用真实首页截图，按类型与价值分级浏览游戏交互、智能座舱、设计工具、AI 工作流、商业研究与生活探索网站。">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0a0b">
   <title>网站图集 | 吴林骏</title>
   <link rel="stylesheet" href="style.css">
-  <script defer src="sites.js?v=f8b855002908"></script>
-  <script defer src="app.js?v=d41b864aa365"></script>
+  <script defer src="sites.js?v=a297003bad18"></script>
+  <script defer src="app.js?v=36747329a799"></script>
 </head>
 <body>
-  <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#top" aria-label="网站图集首页"><span class="brand-mark" aria-hidden="true">W</span><span>吴林骏 <span class="brand-sep">/</span> 网站图集</span></a><a class="top-link" href="https://github.com/wulinjun007">GitHub 主页 <span aria-hidden="true">↗</span></a></div></header>
-  <main id="top">
-    <section class="hero wrap"><div class="hero-copy"><p class="eyebrow">设计 · 探索 · 实践</p><h1>把想法，<br>变成真实的作品。</h1><p class="intro">从游戏交互、智能座舱，到设计知识与生活研究。这里收集我创建的网站，用真实首页截图，带你直达每一个项目。</p><div class="hero-actions"><a class="primary" href="#explore">浏览网站 <span aria-hidden="true">↓</span></a><a class="secondary" href="https://github.com/wulinjun007?tab=repositories">查看全部仓库 <span aria-hidden="true">↗</span></a></div></div><div class="hero-visual" aria-hidden="true"><div class="hero-window"><div class="window-bar"><i></i><i></i><i></i><span>项目预览</span></div><div class="hero-mosaic" id="hero-mosaic"></div></div><div class="visual-caption"><span>一张图，找到一个想法。</span><span id="hero-count"></span></div></div></section>
-    <section id="explore" class="explore"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">发现项目</p><h2>找到你感兴趣的。</h2><p>搜索名称或关键词，也可以按主题筛选。</p></div><span id="total" class="count"></span></div><div class="controls"><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">搜索网站</span><input id="search" type="search" placeholder="搜索网站、主题或关键词" autocomplete="off"></label><div class="filters" id="filters" aria-label="网站分类"></div></div><p id="result-count" class="result-count" aria-live="polite"></p><div id="grid" class="grid"></div><div id="empty" class="empty" hidden><strong>没有找到相关网站</strong><p>换一个关键词，或选择“全部”。</p><button id="reset" type="button">清除筛选</button></div><p class="note">截图记录于 2026 年 12 月，网站可能随更新发生变化。项目页面和仓库链接均指向各自的原始地址。</p></div></section>
-  </main><footer><div class="wrap footer-inner"><p>吴林骏的网站图集<br><span>从一个问题出发，持续探索与创造。</span></p><div><a href="https://github.com/wulinjun007">GitHub</a><a href="docs/quality.html">项目说明</a><a href="docs/strategy.html">设计与策略</a><a href="docs/automation-research.html">AI 工作流研究</a><a href="docs/performance.html">性能分析</a></div></div></footer>
-</body></html>
+  <a class="skip-link" href="#directory">跳到网站目录</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="图集导航">
+      <div class="sidebar-head">
+        <a class="brand" href="#top" aria-label="网站图集首页">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span class="brand-text">吴林骏<small>网站图集</small></span>
+        </a>
+        <a class="github-link" href="https://github.com/wulinjun007" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav class="cat-nav" id="cat-nav" aria-label="按类型浏览"></nav>
+      <div class="side-legend" aria-label="价值分级说明">
+        <p class="side-label">价值分级</p>
+        <ul>
+          <li><span class="tier-dot tier-dot-s">S</span><span><b>旗舰</b>深度与原创性最突出</span></li>
+          <li><span class="tier-dot tier-dot-a">A</span><span><b>精选</b>完成度高、可反复使用</span></li>
+          <li><span class="tier-dot tier-dot-b">B</span><span><b>实用</b>范围清晰、解决具体问题</span></li>
+          <li><span class="tier-dot tier-dot-c">C</span><span><b>实验</b>原型、演示与探索项目</span></li>
+        </ul>
+      </div>
+      <div class="side-foot">
+        <a href="docs/design-notes.html">设计说明</a>
+        <a href="docs/quality.html">项目说明</a>
+        <a href="docs/strategy.html">设计与策略</a>
+        <a href="https://github.com/wulinjun007?tab=repositories" target="_blank" rel="noopener noreferrer">全部仓库 ↗</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <label class="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="sr-only">搜索网站</span>
+            <input id="search" type="search" placeholder="搜索网站、主题或关键词" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <div class="tier-filter" id="tier-filter" role="group" aria-label="按价值分级筛选"></div>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换浅色 / 深色外观" title="切换外观">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.2 14.2A8.2 8.2 0 0 1 9.8 3.8 8.4 8.4 0 1 0 20.2 14.2Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero wrap">
+          <div class="hero-copy">
+            <p class="eyebrow">设计 · 探索 · 实践</p>
+            <h1>把想法，<br><span>变成真实的作品。</span></h1>
+            <p class="intro">从游戏交互、智能座舱，到设计工具、AI 工作流与生活研究。这里按类型与价值整理我创建的 195 个公开网站，用真实首页截图，帮你快速找到值得打开的那一个。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#directory">浏览全部网站 <span aria-hidden="true">↓</span></a>
+              <a class="btn btn-quiet" href="https://github.com/wulinjun007?tab=repositories" target="_blank" rel="noopener noreferrer">查看全部仓库 <span aria-hidden="true">↗</span></a>
+            </div>
+            <dl class="hero-stats" id="hero-stats">
+              <div><dt>195</dt><dd>个可访问网站</dd></div>
+              <div><dt>6</dt><dd>大内容类型</dd></div>
+              <div><dt>4</dt><dd>级价值分层</dd></div>
+            </dl>
+          </div>
+          <div class="hero-visual">
+            <div class="mosaic" id="hero-mosaic" aria-label="精选网站首页截图"></div>
+            <div class="mosaic-caption"><span>一张图，找到一个想法。</span><span>采集于 2026.12</span></div>
+          </div>
+        </section>
+
+        <section class="featured wrap" id="featured" aria-labelledby="featured-title">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Editor's Selection</p>
+              <h2 id="featured-title">本期旗舰</h2>
+              <p class="section-sub">先看最值得打开的 6 个站点：深度、完整度与原创性最突出。</p>
+            </div>
+            <a class="text-link" href="#directory">按类型浏览全部 <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="featured-grid" id="featured-grid"></div>
+        </section>
+
+        <section class="directory" id="directory" aria-labelledby="directory-title">
+          <div class="wrap">
+            <div class="section-head directory-head">
+              <div>
+                <p class="eyebrow">Browse by Category</p>
+                <h2 id="directory-title">按类型浏览</h2>
+                <p class="section-sub">六大类型分开呈现，每个类型内按质量与价值分级排序，高价值优先。</p>
+              </div>
+              <div class="result-pill" aria-live="polite"><span id="result-count">显示 195 个网站</span><span class="result-dot" aria-hidden="true">·</span><span>高价值优先</span></div>
+            </div>
+            <div class="tier-legend" id="tier-legend"></div>
+            <div id="sections"></div>
+            <div id="empty" class="empty" hidden>
+              <strong>没有找到相关网站</strong>
+              <p>换一个关键词，或清除当前的类型与分级筛选。</p>
+              <button id="reset" class="btn btn-primary" type="button">清除筛选</button>
+            </div>
+            <p class="note">截图记录于 2026 年 12 月，网站可能随更新发生变化。项目页面和仓库链接均指向各自的原始地址。价值分级为编辑判断，用于帮助快速浏览。</p>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="wrap footer-inner">
+            <div class="footer-brand">
+              <p>吴林骏的网站图集</p>
+              <span>从一个问题出发，持续探索与创造。</span>
+            </div>
+            <div class="footer-links">
+              <a href="https://github.com/wulinjun007" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="docs/design-notes.html">设计说明</a>
+              <a href="docs/quality.html">项目说明</a>
+              <a href="docs/strategy.html">设计与策略</a>
+              <a href="docs/automation-research.html">AI 工作流研究</a>
+              <a href="docs/performance.html">性能分析</a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lb-inner">
+      <button class="lb-close icon-btn" id="lb-close" type="button" aria-label="关闭大图预览">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="lb-media">
+        <img id="lb-img" src="" alt="" width="960" height="600">
+      </div>
+      <div class="lb-info">
+        <div class="lb-badges" id="lb-badges"></div>
+        <h2 id="lb-title"></h2>
+        <p id="lb-desc"></p>
+        <div class="lb-actions">
+          <a class="btn btn-primary" id="lb-visit" href="#" target="_blank" rel="noopener noreferrer">访问网站 <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-quiet" id="lb-repo" href="#" target="_blank" rel="noopener noreferrer">查看源码 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="lb-nav">
+          <button class="lb-step" id="lb-prev" type="button">← 上一个</button>
+          <span id="lb-pos"></span>
+          <button class="lb-step" id="lb-next" type="button">下一个 →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

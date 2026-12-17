@@ -1,1 +1,53 @@
-:root{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;color:#1d1d1f;background:#f5f5f7;line-height:1.8}body{max-width:1000px;margin:0 auto;padding:55px 28px 90px}body:before{content:'网站图集 / 项目资料';display:block;color:#6e6e73;font-size:14px;margin-bottom:32px}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.03em;line-height:1.2}h2{margin-top:54px;letter-spacing:-.02em;border-bottom:1px solid #d2d2d7;padding-bottom:12px}h3{margin-top:38px}a{color:#06c}p,li{max-width:80ch}table{display:block;width:100%;overflow:auto;border-collapse:collapse;font-size:14px;background:white}td,th{padding:11px 14px;border-bottom:1px solid #dedee3;text-align:left;vertical-align:top;min-width:90px}pre{overflow:auto;background:#1d1d1f;color:#f5f5f7;border-radius:12px;padding:20px}code{font-size:.9em}blockquote{border-left:3px solid #a5a5aa;margin-left:0;padding-left:18px;color:#6e6e73}img{max-width:100%;height:auto}@media(max-width:600px){body{padding:35px 18px 60px}}
+:root {
+  color-scheme: light dark;
+  --doc-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --doc-bg: #f5f5f7;
+  --doc-surface: #ffffff;
+  --doc-text: #1d1d1f;
+  --doc-muted: #6e6e73;
+  --doc-line: #dedee3;
+  --doc-link: #0066cc;
+  --doc-code-bg: #1d1d1f;
+  --doc-code-fg: #f5f5f7;
+  font-family: var(--doc-font);
+  color: var(--doc-text);
+  background: var(--doc-bg);
+  line-height: 1.82;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --doc-bg: #0a0a0b;
+    --doc-surface: #151518;
+    --doc-text: #f5f5f7;
+    --doc-muted: #a1a1a6;
+    --doc-line: rgba(255,255,255,.12);
+    --doc-link: #4da3ff;
+    --doc-code-bg: #1c1c20;
+    --doc-code-fg: #f5f5f7;
+  }
+}
+* { box-sizing: border-box; }
+body { max-width: 940px; margin: 0 auto; padding: 52px 28px 96px; }
+body::before { content: '网站图集 / 项目资料'; display: block; color: var(--doc-muted); font-size: 12px; letter-spacing: .1em; margin-bottom: 34px; }
+h1, h2, h3, h4 { letter-spacing: -0.03em; line-height: 1.25; font-weight: 700; }
+h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 26px; }
+h2 { margin-top: 52px; padding-bottom: 12px; border-bottom: 1px solid var(--doc-line); font-size: 26px; }
+h3 { margin-top: 34px; font-size: 19px; }
+a { color: var(--doc-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+p, li { max-width: 78ch; color: var(--doc-text); }
+p { color: var(--doc-muted); }
+strong { color: var(--doc-text); }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .9em; background: color-mix(in srgb, var(--doc-text) 8%, transparent); padding: 2px 5px; border-radius: 5px; }
+pre { overflow: auto; background: var(--doc-code-bg); color: var(--doc-code-fg); border-radius: 14px; padding: 18px 20px; border: 1px solid var(--doc-line); }
+pre code { background: transparent; padding: 0; color: inherit; }
+table { display: block; width: 100%; overflow: auto; border-collapse: collapse; font-size: 13.5px; background: var(--doc-surface); border: 1px solid var(--doc-line); border-radius: 14px; margin: 18px 0; }
+td, th { padding: 11px 14px; border-bottom: 1px solid var(--doc-line); text-align: left; vertical-align: top; min-width: 90px; }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 650; }
+blockquote { border-left: 3px solid var(--doc-link); margin-left: 0; padding-left: 18px; color: var(--doc-muted); }
+img { max-width: 100%; height: auto; border-radius: 12px; }
+hr { border: 0; border-top: 1px solid var(--doc-line); margin: 42px 0; }
+@media (max-width: 600px) { body { padding: 34px 18px 64px; } }
