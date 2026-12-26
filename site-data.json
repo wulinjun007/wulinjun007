@@ -2151,5 +2151,16 @@
     "image": "framer-login-replica.webp",
     "image_alt": "Framer 注册完成页 1:1 复刻 网站首屏截图",
     "tier": "C"
+  },
+  {
+    "name": "stitch-homepage-replica",
+    "title": "Stitch 官网首页 1:1 复刻",
+    "description": "Google Labs 的 AI UI 设计工具 Stitch 官网首页 1:1 复刻：极光取景与指针镜头、点阵跟随、提示词输入框与模型切换、滚动缩放的演示视频、7 张模板轮播与 FAQ，纯 HTML/CSS/JS 实现，桌面逐像素还原、移动端完整适配。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/stitch-homepage-replica/",
+    "repo": "https://github.com/wulinjun007/stitch-homepage-replica",
+    "image": "stitch-homepage-replica.webp",
+    "image_alt": "Stitch 官网首页 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ]

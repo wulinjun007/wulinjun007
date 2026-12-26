@@ -213,6 +213,13 @@
 - 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/ai-atlas.webp`；线上 Chromium 在 1440×900 与 390×844 实测首屏星野画布、星区卡片、路线与编辑精选渲染正常，0 控制台错误、0 失败请求、无横向溢出；另逐项检查 302 个详情页标题与大图加载成功，搜索、收藏、筛选深链、404 与深浅主题正常。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 203 → 204。
 
+## 2026-12-27 增量：Stitch 官网首页 1:1 复刻
+
+- 新增「Stitch 官网首页 1:1 复刻」（`stitch-homepage-replica`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/stitch-homepage-replica/ ，源码仓库 https://github.com/wulinjun007/stitch-homepage-replica 。图集当前共 **205 项**（S 旗舰 43 项、A 精选 110 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://stitch.google.com/ ：纯 HTML/CSS/JS，无构建步骤、无外部运行时依赖；Google Sans / Display / Flex / Symbols 字体、极光素材、7 张模板与 2 张功能配图、演示视频均已本地化；原站登录与 AI 生成依赖 Google 后端，以演示登录弹窗代替，不发送数据；页脚 Google Labs 上方留白与原站线上表现一致（原站第三方动效未渲染）。
+- 首页 HTTP 200（GitHub Pages），线上 Chromium 1440×900 与 390×844 实测无横向溢出、控制台无报错，本地资源全部 200，字体加载、双极光画布与演示视频（readyState 4）正常；本地 1280×720 关键区块与原站截图对比平均像素差 0–0.41（Hero 0.41、CTA 0.03、FAQ 0.00、页脚 0.00，整页高度 5521 px 一致）；模型菜单、附件、模板轮播、Intro 视频弹窗、FAQ 与登录演示均已实测；采集 960×600 WebP 首屏截图 `assets/stitch-homepage-replica.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 204 → 205。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

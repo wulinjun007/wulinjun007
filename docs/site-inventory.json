@@ -2242,5 +2242,16 @@
     "final_url": "https://wulinjun007.github.io/ai-atlas/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T18:39:24Z"
+  },
+  {
+    "name": "stitch-homepage-replica",
+    "site_url": "https://wulinjun007.github.io/stitch-homepage-replica/",
+    "repo_url": "https://github.com/wulinjun007/stitch-homepage-replica",
+    "description": "Google Labs 的 AI UI 设计工具 Stitch 官网首页 1:1 复刻：极光取景与指针镜头、点阵跟随、提示词输入框与模型切换、滚动缩放的演示视频、7 张模板轮播与 FAQ，纯 HTML/CSS/JS 实现，桌面逐像素还原、移动端完整适配。",
+    "title": "Stitch 官网首页 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/stitch-homepage-replica/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T18:43:47Z"
   }
 ]

@@ -1426,5 +1426,12 @@
     "status": 200,
     "title": "AI ATLAS · 全球 AI 精品图鉴 — 302 个值得打开的 AI 网站、模型、Skill、工作流、MCP 与 CLI",
     "finalUrl": "https://wulinjun007.github.io/ai-atlas/"
+  },
+  {
+    "name": "stitch-homepage-replica",
+    "url": "https://wulinjun007.github.io/stitch-homepage-replica/",
+    "status": 200,
+    "title": "Stitch - Design with AI",
+    "finalUrl": "https://wulinjun007.github.io/stitch-homepage-replica/"
   }
 ]
