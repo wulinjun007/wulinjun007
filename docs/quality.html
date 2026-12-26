@@ -295,6 +295,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-01-echo-era-ip-bible.webp</code>（含完整首屏与六格关键数字）；线上 Chromium 1440×900 实测无控制台错误、无横向溢出；线上 UI 测试 26/26 通过（含 axe WCAG A/AA 0 违规、390px 无页面级横向溢出、<code>prefers-reduced-motion</code> 检查），核心单测 15/15；首页 md5 与本地一致（<code>104673e5…</code>）。</li>
 <li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code> 的简介与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
 </ul>
+<h2 id="2026-12-26-同步展签-25-提案母版改版">2026-12-26 同步：展签 25 提案母版改版</h2>
+<ul>
+<li>「展签 25｜高留白极简提案母版」（<code>sidebiz-25-minimal-proposal-master</code>，设计与创意工具）完成 Apple 编辑风改版：首屏改为深色展台与 5 张矢量版式叠放，新增 7 版式 × 3 比例 bento 画廊、可交互网格解剖、版式详情弹层、GitHub 20 个候选仓库筛选与实测证据、50 个设计参照仓库与 8 条规则、小生意验证与 6 组完整档案；工具页改为 Live Studio 并嵌入首页。全站无外部请求、无 AI 生成图，21 张版式示意与 3 张场景插画均由代码生成。地址与仓库不变：<a href="https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/">wulinjun007.github.io/sidebiz-25-minimal-proposal-master/</a>，源码仓库 <a href="https://github.com/wulinjun007/sidebiz-25-minimal-proposal-master">github.com/wulinjun007/sidebiz-25-minimal-proposal-master</a>。分级由 B 实用调整为 A 精选，图集仍为 <strong>198 项</strong>（A 精选 106 项、B 实用 46 项）。</li>
+<li>首页 HTTP 200（md5 <code>aedc8191…</code>），重新采集 960×600 WebP 首屏截图 <code>assets/sidebiz-25-minimal-proposal-master.webp</code>（深色展台首屏，与线上一致）；线上 Chromium 在 1440 / 960 / 390 三个宽度实测无横向溢出、无控制台错误、无失败请求；站点实测 t1 31/31、t5 本地 23/23 与线上 22/22、首页 33/33、axe WCAG 2 A/AA 0 违规、线上逐文件字节比对 39/39。</li>
+<li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code> 的简介、分级与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并刷新 <code>index.html</code> 的脚本缓存参数。</li>
+</ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在
 <code>assets/</code>。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行

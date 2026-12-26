@@ -150,6 +150,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-01-echo-era-ip-bible.webp`（含完整首屏与六格关键数字）；线上 Chromium 1440×900 实测无控制台错误、无横向溢出；线上 UI 测试 26/26 通过（含 axe WCAG A/AA 0 违规、390px 无页面级横向溢出、`prefers-reduced-motion` 检查），核心单测 15/15；首页 md5 与本地一致（`104673e5…`）。
 - 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
+## 2026-12-26 同步：展签 25 提案母版改版
+
+- 「展签 25｜高留白极简提案母版」（`sidebiz-25-minimal-proposal-master`，设计与创意工具）完成 Apple 编辑风改版：首屏改为深色展台与 5 张矢量版式叠放，新增 7 版式 × 3 比例 bento 画廊、可交互网格解剖、版式详情弹层、GitHub 20 个候选仓库筛选与实测证据、50 个设计参照仓库与 8 条规则、小生意验证与 6 组完整档案；工具页改为 Live Studio 并嵌入首页。全站无外部请求、无 AI 生成图，21 张版式示意与 3 张场景插画均由代码生成。地址与仓库不变：https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/ ，源码仓库 https://github.com/wulinjun007/sidebiz-25-minimal-proposal-master 。分级由 B 实用调整为 A 精选，图集仍为 **198 项**（A 精选 106 项、B 实用 46 项）。
+- 首页 HTTP 200（md5 `aedc8191…`），重新采集 960×600 WebP 首屏截图 `assets/sidebiz-25-minimal-proposal-master.webp`（深色展台首屏，与线上一致）；线上 Chromium 在 1440 / 960 / 390 三个宽度实测无横向溢出、无控制台错误、无失败请求；站点实测 t1 31/31、t5 本地 23/23 与线上 22/22、首页 33/33、axe WCAG 2 A/AA 0 违规、线上逐文件字节比对 39/39。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的简介、分级与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。
