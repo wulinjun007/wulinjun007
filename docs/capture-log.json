@@ -1377,5 +1377,12 @@
     "status": 200,
     "title": "ORBIT 轨道日志 — 在代码与想象之间，记录思想的轨道",
     "finalUrl": "https://wulinjun007.github.io/orbit-blog/"
+  },
+  {
+    "name": "astra-blog",
+    "url": "https://wulinjun007.github.io/astra-blog/",
+    "status": 200,
+    "title": "Astra 个人博客",
+    "finalUrl": "https://wulinjun007.github.io/astra-blog/"
   }
 ]

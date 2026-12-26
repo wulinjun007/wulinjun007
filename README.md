@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 197 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 198 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -713,6 +713,16 @@
 <br><sub>给知识博主的 3:4 便当格干货卡片系统：写几行字自动排成流程图、对比表、清单、步骤卡，导出 1080×1440 PNG 或整套 ZIP；纯浏览器本地完成。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-30-xhs-bento-card-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-30-xhs-bento-card-kit">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/astra-blog/"><img src="assets/astra-blog.webp" width="100%" alt="Astra 个人博客 网站首页截图"></a>
+<br><strong>Astra 个人博客</strong> <sub>B · 实用</sub>
+<br><sub>深空点阵星球与钴蓝纸面交替的个人博客：12 篇设计、工程与 AI 实践文章，支持全文搜索、深色模式、文内目录与点阵雕塑动效</sub>
+<br><br><a href="https://wulinjun007.github.io/astra-blog/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/astra-blog">查看仓库 ↗</a>
+</td>
+<td width="50%"></td>
 </tr></table>
 
 ---

@@ -2165,5 +2165,16 @@
     "final_url": "https://wulinjun007.github.io/zhixing-education/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-17T17:44:21Z"
+  },
+  {
+    "name": "astra-blog",
+    "site_url": "https://wulinjun007.github.io/astra-blog/",
+    "repo_url": "https://github.com/wulinjun007/astra-blog",
+    "description": "深空点阵星球与钴蓝纸面交替的个人博客：12 篇设计、工程与 AI 实践文章，支持全文搜索、深色模式、文内目录与点阵雕塑动效",
+    "title": "Astra 个人博客",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/astra-blog/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T11:50:00Z"
   }
 ]

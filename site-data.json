@@ -2074,5 +2074,16 @@
     "image": "orbit-blog.webp",
     "image_alt": "ORBIT 轨道日志博客首页截图",
     "tier": "A"
+  },
+  {
+    "name": "astra-blog",
+    "title": "Astra 个人博客",
+    "description": "深空点阵星球与钴蓝纸面交替的个人博客：12 篇设计、工程与 AI 实践文章，支持全文搜索、深色模式、文内目录与点阵雕塑动效",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/astra-blog/",
+    "repo": "https://github.com/wulinjun007/astra-blog",
+    "image": "astra-blog.webp",
+    "image_alt": "Astra 个人博客 网站首页截图",
+    "tier": "B"
   }
 ]
