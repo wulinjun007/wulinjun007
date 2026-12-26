@@ -43,6 +43,17 @@
     "tier": "A"
   },
   {
+    "name": "ai-atlas",
+    "title": "AI ATLAS · 全球 AI 精品图鉴",
+    "description": "302 个全球 AI 坐标的可视化星图：导航、模型、AI Skill、自动化工作流、MCP、CLI、排行榜与隐藏宝藏；285 张实拍截图 / 官方卡片，配中文导语、亮点与上手建议，支持筛选、搜索与收藏。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/ai-atlas/",
+    "repo": "https://github.com/wulinjun007/ai-atlas",
+    "image": "ai-atlas.webp",
+    "image_alt": "AI ATLAS 全球 AI 精品图鉴 网站首页截图",
+    "tier": "S"
+  },
+  {
     "name": "github-skill-atlas-zh",
     "title": "趋势译站",
     "description": "中文检索 GitHub Trending、AI 技能、工具与模型的公开资源工作台",

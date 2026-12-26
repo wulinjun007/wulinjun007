@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 203 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以
+完成全量归档同步，当前图集共 204 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻、AI ATLAS · 全球 AI 精品图鉴；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -350,6 +350,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>复刻自 Framer 注册完成页链接 <code>https://framer.com/login/complete-sign-up/df6982c5-fd23-4b14-9451-cdcc8026cf2a/</code>；采集时链接已过期，页面展示「Cannot log you in / This link has expired」，本次复刻的是该过期状态，未包含有效注册表单。纯 HTML/CSS/JS，自托管原站 Inter Variable UI 字体，使用原站 Framer 标志 SVG、favicon 与 PWA 元数据，无构建步骤、无外部运行时依赖；「Back to login」按钮跳转 <a href="https://framer.com/login">framer.com/login</a>。</li>
 <li>首页 HTTP 200（GitHub Pages），线上 Chromium 实测字体与全部本地资源 200、桌面 1280×720 坐标与原站一致；本地 1280×720 截图与原站逐像素对比 0 像素差异，390×844 移动端最大色值差 1/255；按钮悬停与跳转已实测；采集 960×600 WebP 首屏截图 <code>assets/framer-login-replica.webp</code>。</li>
 <li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 202 → 203。</li>
+</ul>
+<h2 id="2026-12-27-增量ai-atlas-全球-ai-精品图鉴">2026-12-27 增量：AI ATLAS · 全球 AI 精品图鉴</h2>
+<ul>
+<li>新增「AI ATLAS · 全球 AI 精品图鉴」（<code>ai-atlas</code>，AI 与工作流 · S 旗舰）：<a href="https://wulinjun007.github.io/ai-atlas/">wulinjun007.github.io/ai-atlas/</a>，源码仓库 <a href="https://github.com/wulinjun007/ai-atlas">github.com/wulinjun007/ai-atlas</a>。302 个全球 AI 坐标，8 大星区（导航与发现、模型与实验室、AI Skill、自动化工作流、MCP 生态、CLI 与编程智能体、排行榜与基准、隐藏宝藏）、47 个子类；285 张首页实拍截图 / GitHub 官方卡片 / 官网社交预览图加 17 张原创 SVG 封面；支持 ⌘K 搜索、按星区 / 子类 / 类型 / 价格 / 地区筛选、网格与列表视图、收藏与深浅主题。图集当前共 <strong>204 项</strong>（S 旗舰 43 项、A 精选 109 项、B 实用 46 项、C 实验 6 项）。</li>
+<li>首页 HTTP 200，采集 960×600 WebP 首屏截图 <code>assets/ai-atlas.webp</code>；线上 Chromium 在 1440×900 与 390×844 实测首屏星野画布、星区卡片、路线与编辑精选渲染正常，0 控制台错误、0 失败请求、无横向溢出；另逐项检查 302 个详情页标题与大图加载成功，搜索、收藏、筛选深链、404 与深浅主题正常。</li>
+<li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 203 → 204。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在

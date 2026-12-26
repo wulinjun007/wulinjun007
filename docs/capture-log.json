@@ -1419,5 +1419,12 @@
     "status": 200,
     "title": "Create account – Framer",
     "finalUrl": "https://wulinjun007.github.io/framer-login-replica/"
+  },
+  {
+    "name": "ai-atlas",
+    "url": "https://wulinjun007.github.io/ai-atlas/",
+    "status": 200,
+    "title": "AI ATLAS · 全球 AI 精品图鉴 — 302 个值得打开的 AI 网站、模型、Skill、工作流、MCP 与 CLI",
+    "finalUrl": "https://wulinjun007.github.io/ai-atlas/"
   }
 ]
