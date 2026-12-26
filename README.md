@@ -1407,7 +1407,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-29-pet-memorial-kit/"><img src="assets/chat-29-pet-memorial-kit.webp" width="100%" alt="宠物纪念卡工作台 网站首页截图"></a>
 <br><strong>宠物纪念卡工作台</strong> <sub>A · 精选</sub>
-<br><sub>30 套原创宠物纪念文字与构图说明，配一个在浏览器里出纪念卡、排相册页、下载源文件的工具。</sub>
+<br><sub>30 套原创宠物纪念文字与构图说明，在浏览器里出纪念卡、排相册页、下载源文件；另收 12 条全球哀伤支持与用词指引、8 个同题 GitHub 项目和设计依据。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-29-pet-memorial-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-29-pet-memorial-kit">查看仓库 ↗</a>
 </td>
 </tr></table>

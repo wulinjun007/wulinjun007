@@ -132,6 +132,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/similar-sites-top500.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，500 张卡片与 6 张拼图渲染正常，资源请求无失败。
 - 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目描述、标题与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
+## 2026-12-26 同步：chat-29 宠物纪念卡工作台改版
+
+- 「宠物纪念卡工作台」（`chat-29-pet-memorial-kit`，生活与知识探索 · A 精选）视觉改版为 Apple 风纯黑 bento 版面（参考 appleslides.com），新增「全球怎么做」（12 条逐条打开原页面核对：热线 3 条、用词指引 4+3 条、纪念地与纪念日 3 条、行业标准 2 条、彩虹桥、APPA、Exif）、「同题仓库」（8 个，最高 12★，6 个未声明许可证）与「这次改版参考了什么」（从设计系统源文件取的动效 / 圆角 / 暗色阶数值与星数前 50 清单）。站点数仍为 **198 项**，分类与分级不变：https://wulinjun007.github.io/chat-29-pet-memorial-kit/ ，源码仓库 https://github.com/wulinjun007/chat-29-pet-memorial-kit 。
+- 线上首页 HTTP 200（标题「宠物纪念卡工作台」），重新采集 960×600 WebP 首屏截图 `assets/chat-29-pet-memorial-kit.webp`；线上 Chromium 在 960×600、1440×900、390×844 三档实测无控制台错误、无失败请求、无横向溢出，axe-core 4.10.3 在 1440×900 为 0 违规，线上页面断言 32/32 通过。
+- 已更新 `site-data.json` 与 `docs/site-inventory.json` 的简介与核验时间（2026-12-26T12:06:32Z），重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。
