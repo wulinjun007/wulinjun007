@@ -573,9 +573,9 @@
 <br><br><a href="https://wulinjun007.github.io/sidebiz-12-lottie-rive-motion-pack/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-12-lottie-rive-motion-pack">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/"><img src="assets/sidebiz-13-ai-b2b-pattern-library.webp" width="100%" alt="方向 13｜AI 产品与 B 端交互模式库 网站首页截图"></a>
-<br><strong>方向 13｜AI 产品与 B 端交互模式库</strong> <sub>A · 精选</sub>
-<br><sub>20 张 AI 产品与 B 端后台交互模式卡：正常流程、四个异常状态、反例、可访问性与座舱迁移，附 GitHub 项目评估与缺口清单。</sub>
+<a href="https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/"><img src="assets/sidebiz-13-ai-b2b-pattern-library.webp" width="100%" alt="Pattern 13 · AI 产品与 B 端交互模式库首页截图（深色画廊与 Bento 模式卡预览）"></a>
+<br><strong>Pattern 13 · AI 产品与 B 端交互模式库</strong> <sub>A · 精选</sub>
+<br><sub>Apple Slides 式深色画廊：20 张自绘界面缩略图的 AI 产品与 B 端交互模式卡，覆盖 9 个场景与 4 个必填异常状态；支持详情拆解、并排对照与缺口清单下载，附 GitHub 20 项目评分榜、19 条全球规范参考与 6 个可运行线框。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library">查看仓库 ↗</a>
 </td>
 </tr></table>

@@ -156,6 +156,12 @@
 - 首页 HTTP 200（md5 `aedc8191…`），重新采集 960×600 WebP 首屏截图 `assets/sidebiz-25-minimal-proposal-master.webp`（深色展台首屏，与线上一致）；线上 Chromium 在 1440 / 960 / 390 三个宽度实测无横向溢出、无控制台错误、无失败请求；站点实测 t1 31/31、t5 本地 23/23 与线上 22/22、首页 33/33、axe WCAG 2 A/AA 0 违规、线上逐文件字节比对 39/39。
 - 已更新 `site-data.json`、`docs/site-inventory.json` 的简介、分级与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
 
+## 2026-12-26 同步：Pattern 13 交互模式库改版
+
+- 「Pattern 13 · AI 产品与 B 端交互模式库」（`sidebiz-13-ai-b2b-pattern-library`，设计与创意工具 · A 精选）改版为 Apple Slides 式深色画廊与 Bento 首屏：20 张自绘界面缩略图替代纸张档案卡，新增四个异常状态视觉区、详情抽屉（标准解法 / 4 个异常状态 / 反例 / 可访问性 / 座舱迁移 / 检查项 / 依据）、两张并排对照、缺口清单 Markdown / CSV 下载、GitHub 20 项目评分榜、19 条全球规范参考（8 张来源卡）、6 个可运行线框入口与 10 节研究档案页；地址与仓库不变：https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/ ，源码仓库 https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library 。图集仍为 **198 项**（未新增条目），分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/sidebiz-13-ai-b2b-pattern-library.webp`（深色画廊首屏与 3 张 Bento 模式预览）；线上 Chromium 960×600 / 1440×900 / 390×844 实测渲染正常、无控制台错误、390px 无横向溢出；站点自动检查 `trials/shot13.mjs` 54/54 通过，axe-core（WCAG 2.0/2.1/2.2 A/AA + best-practice）首页、详情、对照、缺口抽屉、研究档案与线框页均 0 违规，线框 APG 键盘与行为检查 17/17。
+- 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目标题、简介、替代文字与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

@@ -1730,12 +1730,12 @@
     "name": "sidebiz-13-ai-b2b-pattern-library",
     "site_url": "https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/",
     "repo_url": "https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library",
-    "description": "20 张 AI 产品与 B 端后台交互模式卡：正常流程、四个异常状态、反例、可访问性与座舱迁移，附 GitHub 项目评估与缺口清单。",
-    "title": "方向 13｜AI 产品与 B 端交互模式库",
+    "description": "Apple Slides 式深色画廊：20 张自绘界面缩略图的 AI 产品与 B 端交互模式卡，覆盖 9 个场景与 4 个必填异常状态；支持详情拆解、并排对照与缺口清单下载，附 GitHub 20 项目评分榜、19 条全球规范参考与 6 个可运行线框。",
+    "title": "Pattern 13 · AI 产品与 B 端交互模式库",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:07:20Z"
   },
   {
     "name": "sidebiz-14-indie-game-system-ui-kit",
