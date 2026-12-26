@@ -126,6 +126,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/sidebiz-15-product-demo-video-templates.webp`（真实样片演示帧）；线上 Chromium 复核首屏与 12.6 秒样片加载、20 行项目排名、9 张全球参照卡片与生成器 16:9 / 9:16 切换正常，无页面脚本错误与失败请求。
 - 更新 `site-data.json` 的描述与等级（B 实用 → A 精选；A 精选 105 项、B 实用 47 项），并同步 `docs/site-inventory.json`、`docs/capture-log.json` 的标题、描述与核对时间；重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，`index.html` 仅更新脚本缓存版本号，站点总数仍为 **198 项**（未新增条目）。
 
+## 2026-12-26 同步：五百站 SiteAtlas 改版
+
+- 「五百站 SiteAtlas」（`similar-sites-top500`，生活与知识探索 · A 精选）整体换版为深色画廊版式：首屏 6 张 S 级站点首页拼图、左侧带封面的品类栏、三列卡片网格与快速预览弹层（键盘 ← → 切换、Esc 关闭）；地址与仓库不变：https://wulinjun007.github.io/similar-sites-top500/ ，源码仓库 https://github.com/wulinjun007/similar-sites-top500 。图集仍为 **198 项**（未新增条目）。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/similar-sites-top500.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，500 张卡片与 6 张拼图渲染正常，资源请求无失败。
+- 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目描述、标题与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

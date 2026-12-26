@@ -277,6 +277,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/sidebiz-15-product-demo-video-templates.webp</code>（真实样片演示帧）；线上 Chromium 复核首屏与 12.6 秒样片加载、20 行项目排名、9 张全球参照卡片与生成器 16:9 / 9:16 切换正常，无页面脚本错误与失败请求。</li>
 <li>更新 <code>site-data.json</code> 的描述与等级（B 实用 → A 精选；A 精选 105 项、B 实用 47 项），并同步 <code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code> 的标题、描述与核对时间；重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，<code>index.html</code> 仅更新脚本缓存版本号，站点总数仍为 <strong>198 项</strong>（未新增条目）。</li>
 </ul>
+<h2 id="2026-12-26-同步五百站-siteatlas-改版">2026-12-26 同步：五百站 SiteAtlas 改版</h2>
+<ul>
+<li>「五百站 SiteAtlas」（<code>similar-sites-top500</code>，生活与知识探索 · A 精选）整体换版为深色画廊版式：首屏 6 张 S 级站点首页拼图、左侧带封面的品类栏、三列卡片网格与快速预览弹层（键盘 ← → 切换、Esc 关闭）；地址与仓库不变：<a href="https://wulinjun007.github.io/similar-sites-top500/">https://wulinjun007.github.io/similar-sites-top500/</a> ，源码仓库 <a href="https://github.com/wulinjun007/similar-sites-top500">https://github.com/wulinjun007/similar-sites-top500</a> 。图集仍为 <strong>198 项</strong>（未新增条目）。</li>
+<li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/similar-sites-top500.webp</code>；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，500 张卡片与 6 张拼图渲染正常，资源请求无失败。</li>
+<li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code> 的该条目描述、标题与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
+</ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在
 <code>assets/</code>。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行

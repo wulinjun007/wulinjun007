@@ -2012,7 +2012,7 @@
   {
     "name": "similar-sites-top500",
     "title": "五百站 SiteAtlas",
-    "description": "从 846 个候选逐一访问核验后选出的 500 个知识型网站；每张卡片取自该站首页截图与自述，点开直达原站。",
+    "description": "从 846 个候选逐一访问核验后选出的 500 个知识型网站；深色画廊版式，每张卡片是首页截图与自述，支持快速预览，点开直达原站。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/similar-sites-top500/",
     "repo": "https://github.com/wulinjun007/similar-sites-top500",

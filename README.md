@@ -1446,7 +1446,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/similar-sites-top500/"><img src="assets/similar-sites-top500.webp" width="100%" alt="五百站 SiteAtlas 网站首页截图"></a>
 <br><strong>五百站 SiteAtlas</strong> <sub>A · 精选</sub>
-<br><sub>从 846 个候选逐一访问核验后选出的 500 个知识型网站；每张卡片取自该站首页截图与自述，点开直达原站。</sub>
+<br><sub>从 846 个候选逐一访问核验后选出的 500 个知识型网站；深色画廊版式，每张卡片是首页截图与自述，支持快速预览，点开直达原站。</sub>
 <br><br><a href="https://wulinjun007.github.io/similar-sites-top500/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/similar-sites-top500">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
