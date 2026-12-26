@@ -108,6 +108,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-17-xianyu-niche-validator.webp`；线上复跑 t1 59/59、t5 axe WCAG 2.1 / 2.2 AA 0 违规且 390–1440 八个宽度无横向溢出、t6 9/9（对比度最低 4.59、外链 97/97 可达）、全部 46 个文件返回 200。
 - 已更新 `site-data.json`、`docs/site-inventory.json` 的该条目描述与分级，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
+## 2026-12-26 同步：二手显示器争议卷宗改版
+
+- 「二手显示器争议卷宗」（`chat-20-monitor-dispute-kit`，生活与知识探索 · B 实用）改版为苹果发布会 Keynote 式便当格与黑舞台：首屏纯色测试示意（五种纯色切换，一颗常亮的红色子像素）、六类争议板随披露表实时联动，新增全球参照（厂商坏点政策、平台成色分级、消费者法律原文并逐条标注核对状态）、GitHub 设计系统与组件库 star 前 50、15 条来源的动效依据对照与去 AI 味规则；地址与仓库不变：https://wulinjun007.github.io/chat-20-monitor-dispute-kit/ ，源码仓库 https://github.com/wulinjun007/chat-20-monitor-dispute-kit 。图集仍为 **198 项**（未新增条目），分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-20-monitor-dispute-kit.webp`（全白测试画面）；线上 Chromium 1440×900 实测渲染正常、无控制台错误、无横向溢出；线上界面测试 37/37 通过，axe-core 4.14.1 WCAG A/AA 0 违规；首页 md5 与本地一致（`dc877f89…`）。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

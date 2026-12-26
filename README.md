@@ -1497,7 +1497,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-20-monitor-dispute-kit/"><img src="assets/chat-20-monitor-dispute-kit.webp" width="100%" alt="二手显示器争议卷宗 网站首页截图"></a>
 <br><strong>二手显示器争议卷宗</strong> <sub>B · 实用</sub>
-<br><sub>把六类二手显示器交易争议和五份模板做成可填写的卷宗：披露表体检、商品介绍生成、照片与打包清单、交易成本核算。</sub>
+<br><sub>六类二手显示器交易争议各一张表：披露表体检、不含模糊词的商品介绍、照片与打包清单、成本核算；附 GitHub 仓库榜与厂商、平台、法律参照。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-20-monitor-dispute-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-20-monitor-dispute-kit">查看仓库 ↗</a>
 </td>
 </tr></table>

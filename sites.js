@@ -1330,7 +1330,7 @@ window.SITES = [
   {
     "name": "chat-20-monitor-dispute-kit",
     "title": "二手显示器争议卷宗",
-    "description": "把六类二手显示器交易争议和五份模板做成可填写的卷宗：披露表体检、商品介绍生成、照片与打包清单、交易成本核算。",
+    "description": "六类二手显示器交易争议各一张表：披露表体检、不含模糊词的商品介绍、照片与打包清单、成本核算；附 GitHub 仓库榜与厂商、平台、法律参照。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/chat-20-monitor-dispute-kit/",
     "repo": "https://github.com/wulinjun007/chat-20-monitor-dispute-kit",
