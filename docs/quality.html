@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版），项目数以
+完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -282,6 +282,11 @@ href="design-notes.html">设计说明</a>。</li>
 <li>「五百站 SiteAtlas」（<code>similar-sites-top500</code>，生活与知识探索 · A 精选）整体换版为深色画廊版式：首屏 6 张 S 级站点首页拼图、左侧带封面的品类栏、三列卡片网格与快速预览弹层（键盘 ← → 切换、Esc 关闭）；地址与仓库不变：<a href="https://wulinjun007.github.io/similar-sites-top500/">https://wulinjun007.github.io/similar-sites-top500/</a> ，源码仓库 <a href="https://github.com/wulinjun007/similar-sites-top500">https://github.com/wulinjun007/similar-sites-top500</a> 。图集仍为 <strong>198 项</strong>（未新增条目）。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/similar-sites-top500.webp</code>；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，500 张卡片与 6 张拼图渲染正常，资源请求无失败。</li>
 <li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code> 的该条目描述、标题与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
+<h2 id="2026-12-26-同步chat-22-真实电商利润台改版apple-发布会-bento-一百格头版">2026-12-26 同步：chat-22 真实电商利润台改版（Apple 发布会 bento · 一百格头版）</h2>
+<ul>
+<li>「真实电商利润台」（<code>chat-22-ecom-true-profit</code>，商业与职业研究 · A 精选）视觉改版为 Apple 发布会式黑底 bento：头版是一张「一百格」去向图（每格 1 元，走完只剩 8 格绿色），共 13 节，新增「全球对照」（6 个平台美国站官方费率 + 4 个基准，带来源）与「设计依据」（Top 50 设计体系、7 套动效令牌原文、8 条规则），仓库清单增加 12 个补充候选；地址与仓库不变：<a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/">wulinjun007.github.io/chat-22-ecom-true-profit/</a>，源码仓库 <a href="https://github.com/wulinjun007/chat-22-ecom-true-profit">github.com/wulinjun007/chat-22-ecom-true-profit</a>。图集仍为 <strong>198 项</strong>（未新增条目），分类与分级不变。</li>
+<li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-22-ecom-true-profit.webp</code>；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，axe-core 0 违规，核心 22/22、图表 21/21、界面 56/56 通过；首页 md5 与本地一致（<code>07879eb2…</code>）。</li>
+<li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code> 的简介与图注，并同步 <code>docs/capture-log.json</code> 的标题；重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README。</li>
 </ul>
 <h2 id="2026-12-26-同步system-ui-kit-改版">2026-12-26 同步：System UI Kit 改版</h2>
 <ul>

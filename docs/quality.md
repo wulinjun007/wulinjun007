@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -161,6 +161,12 @@
 - 「Pattern 13 · AI 产品与 B 端交互模式库」（`sidebiz-13-ai-b2b-pattern-library`，设计与创意工具 · A 精选）改版为 Apple Slides 式深色画廊与 Bento 首屏：20 张自绘界面缩略图替代纸张档案卡，新增四个异常状态视觉区、详情抽屉（标准解法 / 4 个异常状态 / 反例 / 可访问性 / 座舱迁移 / 检查项 / 依据）、两张并排对照、缺口清单 Markdown / CSV 下载、GitHub 20 项目评分榜、19 条全球规范参考（8 张来源卡）、6 个可运行线框入口与 10 节研究档案页；地址与仓库不变：https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/ ，源码仓库 https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library 。图集仍为 **198 项**（未新增条目），分类与分级不变。
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/sidebiz-13-ai-b2b-pattern-library.webp`（深色画廊首屏与 3 张 Bento 模式预览）；线上 Chromium 960×600 / 1440×900 / 390×844 实测渲染正常、无控制台错误、390px 无横向溢出；站点自动检查 `trials/shot13.mjs` 54/54 通过，axe-core（WCAG 2.0/2.1/2.2 A/AA + best-practice）首页、详情、对照、缺口抽屉、研究档案与线框页均 0 违规，线框 APG 键盘与行为检查 17/17。
 - 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目标题、简介、替代文字与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
+## 2026-12-26 同步：chat-22 真实电商利润台改版（Apple 发布会 bento · 一百格头版）
+
+- 「真实电商利润台」（`chat-22-ecom-true-profit`，商业与职业研究 · A 精选）视觉改版为 Apple 发布会式黑底 bento：头版是一张「一百格」去向图（每格 1 元，走完只剩 8 格绿色），共 13 节，新增「全球对照」（6 个平台美国站官方费率 + 4 个基准，带来源）与「设计依据」（Top 50 设计体系、7 套动效令牌原文、8 条规则），仓库清单增加 12 个补充候选；地址与仓库不变：https://wulinjun007.github.io/chat-22-ecom-true-profit/ ，源码仓库 https://github.com/wulinjun007/chat-22-ecom-true-profit 。图集仍为 **198 项**（未新增条目），分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-22-ecom-true-profit.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，axe-core 0 违规，核心 22/22、图表 21/21、界面 56/56 通过；首页 md5 与本地一致（`07879eb2…`）。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与图注，并同步 `docs/capture-log.json` 的标题；重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README。
 
 ## 维护
 
