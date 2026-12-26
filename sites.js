@@ -1825,13 +1825,13 @@ window.SITES = [
   {
     "name": "sidebiz-15-product-demo-video-templates",
     "title": "Sidebiz 15 · 产品演示视频模板",
-    "description": "一套换录屏就能出片的产品演示视频模板：12.6 秒样片、分镜生成器、可重录录屏脚本、自动缩放与按拍剪切，一次出多比例；附开源项目实测。",
+    "description": "第 3 秒先给结果的产品演示视频模板：12.6 秒横竖双版样片、45 种组合的分镜生成器、点击跟随缩放与按拍剪切；附 20 个开源项目实测与 50 个设计参考。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/",
     "repo": "https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates",
     "image": "sidebiz-15-product-demo-video-templates.webp",
     "image_alt": "Sidebiz 15 · 产品演示视频模板 网站首页截图",
-    "tier": "B"
+    "tier": "A"
   },
   {
     "name": "sidebiz-16-cockpit-teardown-weekly",

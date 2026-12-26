@@ -582,76 +582,76 @@
 
 <table><tr>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/"><img src="assets/sidebiz-15-product-demo-video-templates.webp" width="100%" alt="Sidebiz 15 · 产品演示视频模板 网站首页截图"></a>
+<br><strong>Sidebiz 15 · 产品演示视频模板</strong> <sub>A · 精选</sub>
+<br><sub>第 3 秒先给结果的产品演示视频模板：12.6 秒横竖双版样片、45 种组合的分镜生成器、点击跟随缩放与按拍剪切；附 20 个开源项目实测与 50 个设计参考。</sub>
+<br><br><a href="https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates">查看仓库 ↗</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/orbit-blog/"><img src="assets/orbit-blog.webp" width="100%" alt="ORBIT 轨道日志博客首页截图"></a>
 <br><strong>ORBIT 轨道日志</strong> <sub>A · 精选</sub>
 <br><sub>在代码与想象之间，记录思想的轨道：关于设计、工程与 AI 的独立博客，含专题星图、全文阅读器、搜索与每周通讯。</sub>
 <br><br><a href="https://wulinjun007.github.io/orbit-blog/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/orbit-blog">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chuangku-site/"><img src="assets/chuangku-site.webp" width="100%" alt="创酷 CHUANGKU 网站首页截图"></a>
 <br><strong>创酷 CHUANGKU</strong> <sub>B · 实用</sub>
 <br><sub>创酷 CHUANGKU 设计创意社区（站酷风格演示站）· 豆包 Semi Design 设计语言</sub>
 <br><br><a href="https://wulinjun007.github.io/chuangku-site/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chuangku-site">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/art-practice-lab/"><img src="assets/art-practice-lab.webp" width="100%" alt="艺术定制实践所 网站首页截图"></a>
 <br><strong>艺术定制实践所</strong> <sub>B · 实用</sub>
 <br><sub>抽象绘画、肖像与艺术定制：从需求、报价到验证的实践指南。</sub>
 <br><br><a href="https://wulinjun007.github.io/art-practice-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/art-practice-lab">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-01-interactive-ppt-games/"><img src="assets/sidebiz-01-interactive-ppt-games.webp" width="100%" alt="方向 01｜互动游戏型 PPT / 投屏小游戏工作台 网站首页截图"></a>
 <br><strong>方向 01｜互动游戏型 PPT / 投屏小游戏工作台</strong> <sub>B · 实用</sub>
 <br><sub>企业团建、年会、婚礼接亲、课堂破冰——可投屏互动小游戏模板库的深度研究、AI 工作流与可验证上线交付。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-01-interactive-ppt-games/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-01-interactive-ppt-games">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/"><img src="assets/sidebiz-02-portfolio-web-prototype.webp" width="100%" alt="方向 02｜作品集展示网页 / 交互原型套餐 网站首页截图"></a>
 <br><strong>方向 02｜作品集展示网页 / 交互原型套餐</strong> <sub>B · 实用</sub>
 <br><sub>固定范围的作品集网页与可点击原型半标品：深度需求、AI 分层工作流、GitHub 研究、范围计算器、风险与验证。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-02-portfolio-web-prototype">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-04-figma-ai-workflow/"><img src="assets/sidebiz-04-figma-ai-workflow.webp" width="100%" alt="方向 04｜Figma + AI 设计提效工作流 网站首页截图"></a>
 <br><strong>方向 04｜Figma + AI 设计提效工作流</strong> <sub>B · 实用</sub>
 <br><sub>面向设计师的 Figma+AI 工程手册：Token 校验、命名治理、状态矩阵、可运行交付与差异报告。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-04-figma-ai-workflow/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-04-figma-ai-workflow">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-06-high-stakes-workflow-templates/"><img src="assets/sidebiz-06-high-stakes-workflow-templates.webp" width="100%" alt="最贵的那一步 · 高试错成本防呆流程表 网站首页截图"></a>
 <br><strong>最贵的那一步 · 高试错成本防呆流程表</strong> <sub>B · 实用</sub>
 <br><sub>装修、婚礼、跨部门上线、签证的防呆流程表：交互漏项检测器、20 个 GitHub 项目核验、全球防呆样本与 7 天验证方案。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-06-high-stakes-workflow-templates/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-06-high-stakes-workflow-templates">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-07-interaction-state-audit/"><img src="assets/sidebiz-07-interaction-state-audit.webp" width="100%" alt="方向 07｜交互走查 + 状态机与异常流体检 网站首页截图"></a>
 <br><strong>方向 07｜交互走查 + 状态机与异常流体检</strong> <sub>B · 实用</sub>
 <br><sub>给 AI 速成产品做状态机与异常流体检：在线体检台、20 个 GitHub 项目核验、XState/Playwright/axe 实测与 7 天验证方案。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-07-interaction-state-audit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-07-interaction-state-audit">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-11-interactive-dashboard-templates/"><img src="assets/sidebiz-11-interactive-dashboard-templates.webp" width="100%" alt="方向 11｜可交互网页版数据汇报页模板 网站首页截图"></a>
 <br><strong>方向 11｜可交互网页版数据汇报页模板</strong> <sub>B · 实用</sub>
 <br><sub>CSV 进、单文件 HTML 出的可交互汇报页模板：自动识别列类型并推荐图表，筛选、钻取、16:9 讲述模式；附 GitHub 项目核验与库实测。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-11-interactive-dashboard-templates/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-11-interactive-dashboard-templates">查看仓库 ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/"><img src="assets/sidebiz-15-product-demo-video-templates.webp" width="100%" alt="Sidebiz 15 · 产品演示视频模板 网站首页截图"></a>
-<br><strong>Sidebiz 15 · 产品演示视频模板</strong> <sub>B · 实用</sub>
-<br><sub>一套换录屏就能出片的产品演示视频模板：12.6 秒样片、分镜生成器、可重录录屏脚本、自动缩放与按拍剪切，一次出多比例；附开源项目实测。</sub>
-<br><br><a href="https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates">查看仓库 ↗</a>
 </td>
 </tr></table>
 

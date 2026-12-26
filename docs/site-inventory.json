@@ -1752,12 +1752,12 @@
     "name": "sidebiz-15-product-demo-video-templates",
     "site_url": "https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/",
     "repo_url": "https://github.com/wulinjun007/sidebiz-15-product-demo-video-templates",
-    "description": "一套换录屏就能出片的产品演示视频模板：12.6 秒样片、分镜生成器、可重录录屏脚本、自动缩放与按拍剪切，一次出多比例；附开源项目实测。",
+    "description": "第 3 秒先给结果的产品演示视频模板：12.6 秒横竖双版样片、45 种组合的分镜生成器、点击跟随缩放与按拍剪切；附 20 个开源项目实测与 50 个设计参考。",
     "title": "Sidebiz 15 · 产品演示视频模板",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/sidebiz-15-product-demo-video-templates/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:05:21Z"
   },
   {
     "name": "sidebiz-16-cockpit-teardown-weekly",
