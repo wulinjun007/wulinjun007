@@ -1433,5 +1433,12 @@
     "status": 200,
     "title": "Stitch - Design with AI",
     "finalUrl": "https://wulinjun007.github.io/stitch-homepage-replica/"
+  },
+  {
+    "name": "axure-homepage-replica",
+    "url": "https://wulinjun007.github.io/axure-homepage-replica/",
+    "status": 200,
+    "title": "Axure RP 原型工具 - 悠識 UserXper | 專為企劃人員而設計的原型工具",
+    "finalUrl": "https://wulinjun007.github.io/axure-homepage-replica/"
   }
 ]

@@ -2162,5 +2162,16 @@ window.SITES = [
     "image": "stitch-homepage-replica.webp",
     "image_alt": "Stitch 官网首页 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "axure-homepage-replica",
+    "title": "Axure RP 官网首页 1:1 复刻",
+    "description": "Axure RP 11 官网首页（悠識 UserXper）1:1 复刻：渐层首屏与产品界面长图、数据横幅、三组功能展示、无代码互动、团队分享、合作伙伴与 CTA；固定导航滚动收缩、下拉菜单、全屏滑出菜单与进场动画，桌机 / 平板 / 手机三档断点完整适配，Vite + 原生 HTML/CSS/JS 静态站。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/axure-homepage-replica/",
+    "repo": "https://github.com/wulinjun007/axure-homepage-replica",
+    "image": "axure-homepage-replica.webp",
+    "image_alt": "Axure RP 官网首页 1:1 复刻 网站首页截图",
+    "tier": "A"
   }
 ];

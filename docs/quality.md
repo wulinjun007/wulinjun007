@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 204 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻、AI ATLAS · 全球 AI 精品图鉴；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 206 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻、AI ATLAS · 全球 AI 精品图鉴、Stitch 官网首页 1:1 复刻、Axure RP 官网首页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -219,6 +219,13 @@
 - 复刻自 https://stitch.google.com/ ：纯 HTML/CSS/JS，无构建步骤、无外部运行时依赖；Google Sans / Display / Flex / Symbols 字体、极光素材、7 张模板与 2 张功能配图、演示视频均已本地化；原站登录与 AI 生成依赖 Google 后端，以演示登录弹窗代替，不发送数据；页脚 Google Labs 上方留白与原站线上表现一致（原站第三方动效未渲染）。
 - 首页 HTTP 200（GitHub Pages），线上 Chromium 1440×900 与 390×844 实测无横向溢出、控制台无报错，本地资源全部 200，字体加载、双极光画布与演示视频（readyState 4）正常；本地 1280×720 关键区块与原站截图对比平均像素差 0–0.41（Hero 0.41、CTA 0.03、FAQ 0.00、页脚 0.00，整页高度 5521 px 一致）；模型菜单、附件、模板轮播、Intro 视频弹窗、FAQ 与登录演示均已实测；采集 960×600 WebP 首屏截图 `assets/stitch-homepage-replica.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 204 → 205。
+
+## 2026-12-27 增量：Axure RP 官网首页 1:1 复刻
+
+- 新增「Axure RP 官网首页 1:1 复刻」（`axure-homepage-replica`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/axure-homepage-replica/ ，源码仓库 https://github.com/wulinjun007/axure-homepage-replica 。图集当前共 **206 项**（S 旗舰 43 项、A 精选 111 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://axure.userxper.com/ ：Vite + 原生 HTML/CSS/JS 静态站，自托管原站 Noto Sans / Plus Jakarta Sans 字体、9 张产品与功能图片和 favicon，无外部运行时依赖；固定导航滚动由 120px 缩至 80px，下拉菜单、手机全屏滑出菜单、进场动画与回到顶部按钮均已还原，内页链接指向原站。
+- 首页 HTTP 200（GitHub Pages），线上 Chromium 1440×900 与 390×844 实测无横向溢出、控制台无报错，字体与全部本地资源 200；桌面整页高度 5900px 与原站一致，关键元素误差在 1px 内（1440 整页对比平均绝对差 0.96/255），并在 1024 / 768 / 390 视口核对尺寸与交互；采集 960×600 WebP 首屏截图 `assets/axure-homepage-replica.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 205 → 206。
 
 ## 维护
 
