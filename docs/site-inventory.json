@@ -476,12 +476,12 @@
     "name": "chat-22-ecom-true-profit",
     "site_url": "https://wulinjun007.github.io/chat-22-ecom-true-profit/",
     "repo_url": "https://github.com/wulinjun007/chat-22-ecom-true-profit",
-    "description": "按对话 22 的公式算单品净利润：平台费、广告、退货之后卖 100 元到手 7.8 元；含利润瀑布图、退货敏感度与带公式 Excel 模型。",
+    "description": "按对话 22 公式算单品净利润：卖 100 元到手 7.8 元，一百格去向图、利润瀑布、五平台费率、退货敏感度与带公式 Excel 模型；新增全球费率对照与 Top 50 设计系统依据。",
     "title": "真实电商利润台",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/chat-22-ecom-true-profit/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:02:48Z"
   },
   {
     "name": "chat-23-chengyu-rent-compare",

@@ -1101,9 +1101,9 @@
 <br><br><a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-21-unmet-needs-wall">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/"><img src="assets/chat-22-ecom-true-profit.webp" width="100%" alt="真实电商利润台 网站首页截图"></a>
+<a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/"><img src="assets/chat-22-ecom-true-profit.webp" width="100%" alt="真实电商利润台 网站首页截图（一百格去向图）"></a>
 <br><strong>真实电商利润台</strong> <sub>A · 精选</sub>
-<br><sub>按对话 22 的公式算单品净利润：平台费、广告、退货之后卖 100 元到手 7.8 元；含利润瀑布图、退货敏感度与带公式 Excel 模型。</sub>
+<br><sub>按对话 22 公式算单品净利润：卖 100 元到手 7.8 元，一百格去向图、利润瀑布、五平台费率、退货敏感度与带公式 Excel 模型；新增全球费率对照与 Top 50 设计系统依据。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-22-ecom-true-profit">查看仓库 ↗</a>
 </td>
 </tr></table>

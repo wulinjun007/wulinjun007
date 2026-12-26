@@ -1352,12 +1352,12 @@ window.SITES = [
   {
     "name": "chat-22-ecom-true-profit",
     "title": "真实电商利润台",
-    "description": "按对话 22 的公式算单品净利润：平台费、广告、退货之后卖 100 元到手 7.8 元；含利润瀑布图、退货敏感度与带公式 Excel 模型。",
+    "description": "按对话 22 公式算单品净利润：卖 100 元到手 7.8 元，一百格去向图、利润瀑布、五平台费率、退货敏感度与带公式 Excel 模型；新增全球费率对照与 Top 50 设计系统依据。",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/chat-22-ecom-true-profit/",
     "repo": "https://github.com/wulinjun007/chat-22-ecom-true-profit",
     "image": "chat-22-ecom-true-profit.webp",
-    "image_alt": "真实电商利润台 网站首页截图",
+    "image_alt": "真实电商利润台 网站首页截图（一百格去向图）",
     "tier": "A"
   },
   {
