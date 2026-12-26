@@ -144,6 +144,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/sidebiz-14-indie-game-system-ui-kit.webp`；线上 Chromium 实测 1440×900 与 390×844 无横向溢出、无控制台错误；axe-core 4.14.1 在桌面端与移动端全部视图、详情弹层与伪本地化 Demo 状态 0 违规；界面筛选、详情键盘切换、返回栈焦点恢复、模拟存档失败拦截与溢出计数均已实测。
 - 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的标题、简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新脚本缓存版本号，站点总数不变。
 
+## 2026-12-26 同步：回响纪元改版
+
+- 「回响纪元 · 原创 IP 设定库与矛盾检查台」（`chat-01-echo-era-ip-bible`，设计与创意工具 · A 精选）由暗房档案风改版为 Apple 发布会 Keynote 式曜黑便当格：新增 `#atlas` 世界图谱（100 个事件的分段放大时间线、11 条泳道与主线筛选、17 节点 12 条边的人物关系网、20 张角色卡、30 张场景卡，全部由 `data/seed.js` 实时渲染）与 `#global` 全球坐标（10 部记忆题材作品、7 个世界观与写作工具对照），检查台新增 8 格实时规则状态网格并支持方向键切换页签；地址与仓库不变：https://wulinjun007.github.io/chat-01-echo-era-ip-bible/ ，源码仓库 https://github.com/wulinjun007/chat-01-echo-era-ip-bible 。图集仍为 **198 项**（未新增条目），分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-01-echo-era-ip-bible.webp`（含完整首屏与六格关键数字）；线上 Chromium 1440×900 实测无控制台错误、无横向溢出；线上 UI 测试 26/26 通过（含 axe WCAG A/AA 0 违规、390px 无页面级横向溢出、`prefers-reduced-motion` 检查），核心单测 15/15；首页 md5 与本地一致（`104673e5…`）。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

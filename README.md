@@ -524,7 +524,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-01-echo-era-ip-bible/"><img src="assets/chat-01-echo-era-ip-bible.webp" width="100%" alt="回响纪元 · 原创 IP 设定库与矛盾检查台 网站首页截图"></a>
 <br><strong>回响纪元 · 原创 IP 设定库与矛盾检查台</strong> <sub>A · 精选</sub>
-<br><sub>20 角色、30 场景、100 事件、10 主线的原创故事设定库，带 8 类矛盾检查、版本记录、世界图谱和四种改编导出。</sub>
+<br><sub>20 角色、30 场景、100 事件、10 主线的原创故事设定库：Apple 发布会便当格风格的世界图谱（事件时间线、人物关系网、角色与场景卡）、8 类矛盾检查、版本判级与四种改编导出，并附全球记忆题材作品与写作工具坐标。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-01-echo-era-ip-bible/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-01-echo-era-ip-bible">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
