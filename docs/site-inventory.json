@@ -1741,12 +1741,12 @@
     "name": "sidebiz-14-indie-game-system-ui-kit",
     "site_url": "https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/",
     "repo_url": "https://github.com/wulinjun007/sidebiz-14-indie-game-system-ui-kit",
-    "description": "11 个界面的自绘线框、进入与返回规则、默认焦点、平台差异和四类异常态，附可操作 Demo、文档生成器、GitHub 项目实测与开源设计参考。",
-    "title": "System UI Kit — 独立游戏系统 UI 规范",
+    "description": "11 个界面的 SVG 自绘线框、返回栈与默认焦点规则、三平台差异和四类异常态；附可操作 Demo、文档生成器、20 个 GitHub 项目实测与 50 个开源设计参考。",
+    "title": "System UI Kit — 独立游戏系统 UI 与交互规范",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:05:03Z"
   },
   {
     "name": "sidebiz-15-product-demo-video-templates",

@@ -138,6 +138,12 @@
 - 线上首页 HTTP 200（标题「宠物纪念卡工作台」），重新采集 960×600 WebP 首屏截图 `assets/chat-29-pet-memorial-kit.webp`；线上 Chromium 在 960×600、1440×900、390×844 三档实测无控制台错误、无失败请求、无横向溢出，axe-core 4.10.3 在 1440×900 为 0 违规，线上页面断言 32/32 通过。
 - 已更新 `site-data.json` 与 `docs/site-inventory.json` 的简介与核验时间（2026-12-26T12:06:32Z），重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
 
+## 2026-12-26 同步：System UI Kit 改版
+
+- 已有站点改版同步（不是新增，图集仍 **198 项**）：「System UI Kit — 独立游戏系统 UI 与交互规范」（`sidebiz-14-indie-game-system-ui-kit`，游戏交互与作品集 · A 精选）整站改版为 appleslides.com 风格的深色画廊壳、左侧章节栏、Bento 首屏与浅色线框幻灯片；11 个界面全部改为 SVG / CSS 自绘线框，下线 AI 配图，新增可筛选的界面库与规则详情弹层、50 个开源设计参考与 8 个全球规范来源、可操作 Demo 与文档生成器；地址与仓库不变：https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/ ，源码仓库 https://github.com/wulinjun007/sidebiz-14-indie-game-system-ui-kit 。分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/sidebiz-14-indie-game-system-ui-kit.webp`；线上 Chromium 实测 1440×900 与 390×844 无横向溢出、无控制台错误；axe-core 4.14.1 在桌面端与移动端全部视图、详情弹层与伪本地化 Demo 状态 0 违规；界面筛选、详情键盘切换、返回栈焦点恢复、模拟存档失败拦截与溢出计数均已实测。
+- 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的标题、简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新脚本缓存版本号，站点总数不变。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

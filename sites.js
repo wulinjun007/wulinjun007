@@ -1813,13 +1813,13 @@ window.SITES = [
   },
   {
     "name": "sidebiz-14-indie-game-system-ui-kit",
-    "title": "System UI Kit — 独立游戏系统 UI 规范",
-    "description": "11 个界面的自绘线框、进入与返回规则、默认焦点、平台差异和四类异常态，附可操作 Demo、文档生成器、GitHub 项目实测与开源设计参考。",
+    "title": "System UI Kit — 独立游戏系统 UI 与交互规范",
+    "description": "11 个界面的 SVG 自绘线框、返回栈与默认焦点规则、三平台差异和四类异常态；附可操作 Demo、文档生成器、20 个 GitHub 项目实测与 50 个开源设计参考。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/sidebiz-14-indie-game-system-ui-kit/",
     "repo": "https://github.com/wulinjun007/sidebiz-14-indie-game-system-ui-kit",
     "image": "sidebiz-14-indie-game-system-ui-kit.webp",
-    "image_alt": "System UI Kit — 独立游戏系统 UI 规范 网站首页截图",
+    "image_alt": "System UI Kit — 独立游戏系统 UI 与交互规范 网站首页截图",
     "tier": "A"
   },
   {
