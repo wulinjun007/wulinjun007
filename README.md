@@ -1208,7 +1208,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-16-used-gadget-prices/"><img src="assets/chat-16-used-gadget-prices.webp" width="100%" alt="二手数码价签台 网站首页截图"></a>
 <br><strong>二手数码价签台</strong> <sub>B · 实用</sub>
-<br><sub>100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；下架不算成交。</sub>
+<br><sub>100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；发布会式价签墙首屏，下架不算成交。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-16-used-gadget-prices/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-16-used-gadget-prices">查看仓库 ↗</a>
 </td>
 </tr></table>

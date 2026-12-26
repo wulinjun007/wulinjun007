@@ -1286,7 +1286,7 @@ window.SITES = [
   {
     "name": "chat-16-used-gadget-prices",
     "title": "二手数码价签台",
-    "description": "100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；下架不算成交。",
+    "description": "100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；发布会式价签墙首屏，下架不算成交。",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/chat-16-used-gadget-prices/",
     "repo": "https://github.com/wulinjun007/chat-16-used-gadget-prices",

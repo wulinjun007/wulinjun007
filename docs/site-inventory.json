@@ -410,12 +410,12 @@
     "name": "chat-16-used-gadget-prices",
     "site_url": "https://wulinjun007.github.io/chat-16-used-gadget-prices/",
     "repo_url": "https://github.com/wulinjun007/chat-16-used-gadget-prices",
-    "description": "100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；下架不算成交。",
+    "description": "100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；发布会式价签墙首屏，下架不算成交。",
     "title": "二手数码价签台",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/chat-16-used-gadget-prices/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:01:00Z"
   },
   {
     "name": "chat-17-xianyu-niche-validator",

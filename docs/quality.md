@@ -84,6 +84,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-13-eldercare-service-flow.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，axe-core 4.14.1 桌面与手机均 0 违规，原版交互断言 18/18 与改版断言 27/27 通过；首页 md5 与本地一致（`bc2d7697…`）。
 - 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目标题与描述，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
+## 2026-12-26 更新：二手数码价签台改版
+
+- 「二手数码价签台」（`chat-16-used-gadget-prices`，商业与职业研究 · B 实用）整站改版为发布会式 bento 版面：首屏改用构造示例算出的深色价签（价格 × 成色散点、四分位带），新增全球参考、GitHub 相关项目与设计参考 Top 50 版块。站点数仍为 **198 项**（B 实用 50 项），分类与分级不变。
+- 线上首页 HTTP 200（标题「二手数码价签台」），重新采集 960×600 WebP 首屏截图 `assets/chat-16-used-gadget-prices.webp`（替换改版前旧图）；线上 Chromium 1440×900 实测无控制台错误、无失败请求、无横向溢出。
+- 已更新 `site-data.json` 与 `docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。
