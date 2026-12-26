@@ -1252,8 +1252,8 @@ window.SITES = [
   },
   {
     "name": "chat-13-eldercare-service-flow",
-    "title": "养老机构适老化预约服务",
-    "description": "养老机构非医疗服务的适老化预约流程：状态、文案、异常与验收，可交互演练。",
+    "title": "养老机构适老化预约服务：流程、文案、异常与验收",
+    "description": "发布会便当格分镜的适老化预约演练：10 个状态、6 类异常、7 条一键场景、可预览状态图、两套标准验收检查器，外加 7 条全球适老标准来源与 50 个设计仓库核验对照。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/chat-13-eldercare-service-flow/",
     "repo": "https://github.com/wulinjun007/chat-13-eldercare-service-flow",

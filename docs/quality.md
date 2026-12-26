@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13 适老化预约服务改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -77,6 +77,12 @@
 - 新增「Astra 个人博客」（`astra-blog`，设计与创意工具 · B 实用）：https://wulinjun007.github.io/astra-blog/ ，源码仓库 https://github.com/wulinjun007/astra-blog 。图集当前共 **198 项**（B 实用 50 项）。
 - 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/astra-blog.webp`；线上 Chromium 在 960×600 与 1440×900 实测渲染正常、无控制台错误；本地已实测 12 篇文章阅读页与目录、⌘K 搜索、分类筛选、深浅色切换、390px 移动端与 `prefers-reduced-motion`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 197 → 198。
+
+## 2026-12-26 同步：chat-13 适老化预约服务改版
+
+- 「养老机构适老化预约服务」（`chat-13-eldercare-service-flow`，生活与知识探索 · B 实用）视觉改版为苹果发布会 Keynote 式分镜与便当格，并新增全球适老标准对照、设计仓库 Top 50、借鉴落地三节；地址与仓库不变：https://wulinjun007.github.io/chat-13-eldercare-service-flow/ ，源码仓库 https://github.com/wulinjun007/chat-13-eldercare-service-flow 。图集仍为 **198 项**（未新增条目）。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-13-eldercare-service-flow.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，axe-core 4.14.1 桌面与手机均 0 违规，原版交互断言 18/18 与改版断言 27/27 通过；首页 md5 与本地一致（`bc2d7697…`）。
+- 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json` 的该条目标题与描述，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
 ## 维护
 
