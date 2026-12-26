@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 201 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以
+完成全量归档同步，当前图集共 202 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -335,6 +335,14 @@ href="design-notes.html">设计说明</a>。</li>
 <li>新增「摹客官网首页 1:1 复刻」（<code>mockplus-homepage-replica</code>，设计与创意工具 · A 精选）：<a href="https://wulinjun007.github.io/mockplus-homepage-replica/">wulinjun007.github.io/mockplus-homepage-replica/</a>，源码仓库 <a href="https://github.com/wulinjun007/mockplus-homepage-replica">github.com/wulinjun007/mockplus-homepage-replica</a>。图集当前共 <strong>201 项</strong>（S 旗舰 42 项、A 精选 108 项、B 实用 46 项、C 实验 5 项）。</li>
 <li>首页 HTTP 200，采集 960×600 WebP 首屏截图 <code>assets/mockplus-homepage-replica.webp</code>；线上 Chromium 1440×900 验证首屏、字体、导航、产品切换、评价轮播与视频弹窗正常；本地 1440×900 与 390×844 共 25 项自动化验收全部通过，桌面整页与原站逐像素对比平均差异 0.0%，无控制台错误、无失败请求、无外部请求；5 个演示视频由 1080p 压缩为 1280×720，仓库体积约 35 MB。</li>
 <li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 200 → 201。</li>
+</ul>
+<h2 id="2026-12-27-增量koyoi-今宵-11-复刻">2026-12-27 增量：Koyoi · 今宵 1:1 复刻</h2>
+<ul>
+<li>新增「Koyoi · 今宵 1:1 复刻」（<code>koyoi-replica</code>，设计与创意工具 · A 精选）：<a href="https://wulinjun007.github.io/koyoi-replica/">wulinjun007.github.io/koyoi-replica/</a>，源码仓库 <a href="https://github.com/wulinjun007/koyoi-replica">github.com/wulinjun007/koyoi-replica</a>。图集当前共 <strong>202 项</strong>（S 旗舰 42 项、A 精选 109 项、B 实用 46 项、C 实验 5 项）。</li>
+<li>复刻自 <a href="https://koyoi.fun/">koyoi.fun</a>（上游公开仓库 ashstarry/echoing-green 的快照 <code>koyoi2-cp74-b0b446353607</code>，提交 <code>b58b288</code>，已获原作者授权）：仓库 4168 个文件、约 262 MB；仅移除原站 <code>CNAME</code> 以适配 GitHub Pages 子路径 <code>/koyoi-replica/</code>，并更新 README 的复刻说明与署名；线上 <code>index.html</code> 与原站逐字节一致（sha1 <code>833c9cf52600</code>）。</li>
+<li>首页 HTTP 200（GitHub Pages），抽查首页、字体、<code>town.glb</code>（15.4 MB）、开场影片、背景音乐与 <code>action-list.html</code> 均返回 200；无头 Chromium 1440×900 实测 WebGL 可用、页面含 5 个 canvas，播放开场影片后完成与实时小镇的交接，401 个资源响应无 4xx/5xx、无页面脚本错误；输入「Let it snow」后小镇以本地倾听规则回应「Paper snow settles on the roofs. (guessing)」并落下纸雪；采集 960×600 WebP 首屏截图 <code>assets/koyoi-replica.webp</code>。</li>
+<li>说明：原站语义心愿网关只允许 <code>https://koyoi.fun</code> 跨域，本站域名下 <code>/api/health</code> 与 <code>/api/decision</code> 被 CORS 拒绝（控制台 2 条 CORS 报错），页面按设计回退到内置的中英文关键词倾听规则、快捷心愿与手记动作；本次只验证了开场、交接、一次文字心愿与关键资源，未重跑原站全部动作用例。</li>
+<li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 201 → 202。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在

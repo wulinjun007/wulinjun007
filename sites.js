@@ -2118,5 +2118,16 @@ window.SITES = [
     "image": "mockplus-homepage-replica.webp",
     "image_alt": "摹客官网首页 1:1 复刻 网站首页截图",
     "tier": "A"
+  },
+  {
+    "name": "koyoi-replica",
+    "title": "Koyoi · 今宵 1:1 复刻",
+    "description": "音乐盒里的纸艺小镇：开场影片之后，在实时 3D 小镇里输入一句话，天气、光线、居民、电车、灯笼树、烟花与远海都会回应；已获原作者授权的 1:1 复刻。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/koyoi-replica/",
+    "repo": "https://github.com/wulinjun007/koyoi-replica",
+    "image": "koyoi-replica.webp",
+    "image_alt": "Koyoi · 今宵 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ];
