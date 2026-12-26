@@ -265,6 +265,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-20-monitor-dispute-kit.webp</code>（全白测试画面）；线上 Chromium 1440×900 实测渲染正常、无控制台错误、无横向溢出；线上界面测试 37/37 通过，axe-core 4.14.1 WCAG A/AA 0 违规；首页 md5 与本地一致（<code>dc877f89…</code>）。</li>
 <li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code> 的简介与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
 </ul>
+<h2 id="2026-12-26-更新方向-24-逻辑型-ppt-模板改版">2026-12-26 更新：方向 24 逻辑型 PPT 模板改版</h2>
+<ul>
+<li>「方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板」（<code>sidebiz-24-review-deck-kit</code>，设计与创意工具 · B 实用）整站改为 Apple Keynote 式深色舞台与 bento 画廊：30 张预览全部由真实 <code>.pptx</code> 渲染，新增六段故事线标签页、样例灯箱、仓库筛选与可展开实测记录，移除 AI 插图。站点数仍为 <strong>198 项</strong>（B 实用 50 项），分类与分级不变。</li>
+<li>线上首页 HTTP 200（标题「方向 24｜晋升答辩 / 复盘 / 立项汇报：逻辑型 PPT 模板」），重新采集 960×600 WebP 首屏截图 <code>assets/sidebiz-24-review-deck-kit.webp</code>（新封面包含右侧 bento 样例墙，替换旧图）；线上 Chromium 实测无控制台错误、无横向溢出，t6 复测 51/51，axe critical 0 / serious 0，对外请求 0 个。</li>
+<li>已更新 <code>site-data.json</code> 与 <code>docs/site-inventory.json</code> 的简介与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并刷新 <code>index.html</code> 的脚本缓存参数。</li>
+</ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在
 <code>assets/</code>。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行

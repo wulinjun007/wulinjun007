@@ -114,6 +114,12 @@
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-20-monitor-dispute-kit.webp`（全白测试画面）；线上 Chromium 1440×900 实测渲染正常、无控制台错误、无横向溢出；线上界面测试 37/37 通过，axe-core 4.14.1 WCAG A/AA 0 违规；首页 md5 与本地一致（`dc877f89…`）。
 - 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
+## 2026-12-26 更新：方向 24 逻辑型 PPT 模板改版
+
+- 「方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板」（`sidebiz-24-review-deck-kit`，设计与创意工具 · B 实用）整站改为 Apple Keynote 式深色舞台与 bento 画廊：30 张预览全部由真实 `.pptx` 渲染，新增六段故事线标签页、样例灯箱、仓库筛选与可展开实测记录，移除 AI 插图。站点数仍为 **198 项**（B 实用 50 项），分类与分级不变。
+- 线上首页 HTTP 200（标题「方向 24｜晋升答辩 / 复盘 / 立项汇报：逻辑型 PPT 模板」），重新采集 960×600 WebP 首屏截图 `assets/sidebiz-24-review-deck-kit.webp`（新封面包含右侧 bento 样例墙，替换旧图）；线上 Chromium 实测无控制台错误、无横向溢出，t6 复测 51/51，axe critical 0 / serious 0，对外请求 0 个。
+- 已更新 `site-data.json` 与 `docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

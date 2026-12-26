@@ -680,7 +680,7 @@
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-24-review-deck-kit/"><img src="assets/sidebiz-24-review-deck-kit.webp" width="100%" alt="方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板 网站首页截图"></a>
 <br><strong>方向 24｜晋升答辩 / 复盘 / 立项汇报 PPT 模板</strong> <sub>B · 实用</sub>
-<br><sub>逻辑型 PPT 模板与结构生成器：每页讲什么、证据放哪，加一个会挑毛病的检查器；视觉为包豪斯一套。</sub>
+<br><sub>逻辑型 PPT 模板与结构生成器：深色 Keynote bento 画廊展示 30 页真实 .pptx 样例，六段故事线、图片灯箱与说过头检查，填要点导出 .pptx / Markdown。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-24-review-deck-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-24-review-deck-kit">查看仓库 ↗</a>
 </td>
 </tr></table>
