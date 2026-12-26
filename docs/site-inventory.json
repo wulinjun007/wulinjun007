@@ -2198,5 +2198,16 @@
     "final_url": "https://wulinjun007.github.io/texture-atlas/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T17:35:44Z"
+  },
+  {
+    "name": "mockplus-homepage-replica",
+    "site_url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
+    "repo_url": "https://github.com/wulinjun007/mockplus-homepage-replica",
+    "description": "高保真复刻摹客（Mockplus）官网首页：双 12 活动横幅、下拉导航、产品区块切换、评价轮播与 5 个本地演示视频，桌面整页逐像素还原，移动端完整适配。",
+    "title": "摹客官网首页 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T17:44:34Z"
   }
 ]

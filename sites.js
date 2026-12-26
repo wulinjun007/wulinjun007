@@ -2107,5 +2107,16 @@ window.SITES = [
     "image": "texture-atlas.webp",
     "image_alt": "Texture Atlas 500 纹理图谱网站首页截图",
     "tier": "S"
+  },
+  {
+    "name": "mockplus-homepage-replica",
+    "title": "摹客官网首页 1:1 复刻",
+    "description": "高保真复刻摹客（Mockplus）官网首页：双 12 活动横幅、下拉导航、产品区块切换、评价轮播与 5 个本地演示视频，桌面整页逐像素还原，移动端完整适配。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
+    "repo": "https://github.com/wulinjun007/mockplus-homepage-replica",
+    "image": "mockplus-homepage-replica.webp",
+    "image_alt": "摹客官网首页 1:1 复刻 网站首页截图",
+    "tier": "A"
   }
 ];
