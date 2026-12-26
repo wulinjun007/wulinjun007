@@ -2096,5 +2096,16 @@ window.SITES = [
     "image": "protopie-clone.webp",
     "image_alt": "ProtoPie 中文官网复刻 网站首页截图",
     "tier": "A"
+  },
+  {
+    "name": "texture-atlas",
+    "title": "Texture Atlas 500",
+    "description": "500 个网站与风格入口的视觉纹理图谱：77 种程序化纹理配方与 500 张实时预览切片，点击任意条目速览动画纹理、色板、配方说明与 CSS 速写，支持搜索、视觉族筛选、随机漫游与深链分享。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/texture-atlas/",
+    "repo": "https://github.com/wulinjun007/texture-atlas",
+    "image": "texture-atlas.webp",
+    "image_alt": "Texture Atlas 500 纹理图谱网站首页截图",
+    "tier": "S"
   }
 ];

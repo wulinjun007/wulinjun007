@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 199 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 200 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -167,6 +167,12 @@
 - 「真实电商利润台」（`chat-22-ecom-true-profit`，商业与职业研究 · A 精选）视觉改版为 Apple 发布会式黑底 bento：头版是一张「一百格」去向图（每格 1 元，走完只剩 8 格绿色），共 13 节，新增「全球对照」（6 个平台美国站官方费率 + 4 个基准，带来源）与「设计依据」（Top 50 设计体系、7 套动效令牌原文、8 条规则），仓库清单增加 12 个补充候选；地址与仓库不变：https://wulinjun007.github.io/chat-22-ecom-true-profit/ ，源码仓库 https://github.com/wulinjun007/chat-22-ecom-true-profit 。图集仍为 **198 项**（未新增条目），分类与分级不变。
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-22-ecom-true-profit.webp`；线上 Chromium 实测 1440px 与 390px 无横向溢出、控制台无报错，axe-core 0 违规，核心 22/22、图表 21/21、界面 56/56 通过；首页 md5 与本地一致（`07879eb2…`）。
 - 已更新 `site-data.json`、`docs/site-inventory.json` 的简介与图注，并同步 `docs/capture-log.json` 的标题；重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README。
+
+## 2026-12-27 增量：Texture Atlas 500
+
+- 新增「Texture Atlas 500」（`texture-atlas`，设计与创意工具 · S 旗舰）：https://wulinjun007.github.io/texture-atlas/ ，源码仓库 https://github.com/wulinjun007/texture-atlas 。500 个参考条目（204 个直达网站 + 296 个风格检索入口），按材质、印刷、光学、数字、构成、字体、界面、艺术、空间 9 个视觉族与 77 种程序化纹理配方组织；点击任意条目可打开实时 Canvas 纹理速览、视觉配方、5 色色板与 CSS 速写，支持搜索、筛选、随机漫游与 `#ref=023` 深链分享。图集当前共 **200 项**（S 旗舰 42 项、A 精选 107 项、B 实用 46 项、C 实验 5 项）。
+- 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/texture-atlas.webp`；线上 Chromium 在 1440×900 与 390×844 实测首屏、实时纹理循环、速览弹层、搜索筛选与复制交互正常，无控制台错误、无失败请求、390px 无横向溢出。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 199 → 200。
 
 ## 2026-12-27 增量：ProtoPie 中文官网复刻
 

@@ -2187,5 +2187,16 @@
     "final_url": "https://wulinjun007.github.io/protopie-clone/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T17:20:52Z"
+  },
+  {
+    "name": "texture-atlas",
+    "site_url": "https://wulinjun007.github.io/texture-atlas/",
+    "repo_url": "https://github.com/wulinjun007/texture-atlas",
+    "description": "500 个网站与风格入口的视觉纹理图谱：77 种程序化纹理配方与 500 张实时预览切片，点击任意条目速览动画纹理、色板、配方说明与 CSS 速写，支持搜索、视觉族筛选、随机漫游与深链分享。",
+    "title": "Texture Atlas 500",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/texture-atlas/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T17:35:44Z"
   }
 ]
