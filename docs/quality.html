@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版），项目数以
+完成全量归档同步，当前图集共 199 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -311,6 +311,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>「Pattern 13 · AI 产品与 B 端交互模式库」（<code>sidebiz-13-ai-b2b-pattern-library</code>，设计与创意工具 · A 精选）改版为 Apple Slides 式深色画廊与 Bento 首屏：20 张自绘界面缩略图替代纸张档案卡，新增四个异常状态视觉区、详情抽屉（标准解法 / 4 个异常状态 / 反例 / 可访问性 / 座舱迁移 / 检查项 / 依据）、两张并排对照、缺口清单 Markdown / CSV 下载、GitHub 20 项目评分榜、19 条全球规范参考（8 张来源卡）、6 个可运行线框入口与 10 节研究档案页；地址与仓库不变：<a href="https://wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/">wulinjun007.github.io/sidebiz-13-ai-b2b-pattern-library/</a>，源码仓库 <a href="https://github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library">github.com/wulinjun007/sidebiz-13-ai-b2b-pattern-library</a>。图集仍为 <strong>198 项</strong>（未新增条目），分类与分级不变。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/sidebiz-13-ai-b2b-pattern-library.webp</code>（深色画廊首屏与 3 张 Bento 模式预览）；线上 Chromium 960×600 / 1440×900 / 390×844 实测渲染正常、无控制台错误、390px 无横向溢出；站点自动检查 <code>trials/shot13.mjs</code> 54/54 通过，axe-core（WCAG 2.0/2.1/2.2 A/AA + best-practice）首页、详情、对照、缺口抽屉、研究档案与线框页均 0 违规，线框 APG 键盘与行为检查 17/17。</li>
 <li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code> 的该条目标题、简介、替代文字与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
+</ul>
+<h2 id="2026-12-27-增量protopie-中文官网复刻">2026-12-27 增量：ProtoPie 中文官网复刻</h2>
+<ul>
+<li>新增「ProtoPie 中文官网复刻」（<code>protopie-clone</code>，设计与创意工具 · A 精选）：<a href="https://wulinjun007.github.io/protopie-clone/">wulinjun007.github.io/protopie-clone/</a>，源码仓库 <a href="https://github.com/wulinjun007/protopie-clone">github.com/wulinjun007/protopie-clone</a>。图集当前共 <strong>199 项</strong>（A 精选 107 项、B 实用 46 项）。</li>
+<li>首页 HTTP 200，采集 960×600 WebP 首屏截图 <code>assets/protopie-clone.webp</code>；线上 Chromium 1440×900 验证首屏、字体、编辑器演示与导航正常。演示视频由 47MB 压缩至 3.3MB 后重新部署，线上资源全部返回 200；另在本地 1440×900 与 390×844 实测 5 步编辑器演示、硬件场景切换、客户案例切换与视频弹窗、功能手风琴、聊天浮窗与移动端抽屉，无横向溢出。</li>
+<li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 198 → 199（同时将重复的 4 个 <code>sites.js</code> 引用合并为 1 个）。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在

@@ -2085,5 +2085,16 @@
     "image": "astra-blog.webp",
     "image_alt": "Astra 个人博客 网站首页截图",
     "tier": "B"
+  },
+  {
+    "name": "protopie-clone",
+    "title": "ProtoPie 中文官网复刻",
+    "description": "高保真复刻 ProtoPie 中文官网：5 步可交互原型编辑器演示、6 个硬件场景切换、滚动驱动深色—紫色—浅粉背景、客户案例与竞品对比，纯 HTML/CSS/JS 实现。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/protopie-clone/",
+    "repo": "https://github.com/wulinjun007/protopie-clone",
+    "image": "protopie-clone.webp",
+    "image_alt": "ProtoPie 中文官网复刻 网站首页截图",
+    "tier": "A"
   }
 ]

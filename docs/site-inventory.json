@@ -2176,5 +2176,16 @@
     "final_url": "https://wulinjun007.github.io/astra-blog/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T11:50:00Z"
+  },
+  {
+    "name": "protopie-clone",
+    "site_url": "https://wulinjun007.github.io/protopie-clone/",
+    "repo_url": "https://github.com/wulinjun007/protopie-clone",
+    "description": "高保真复刻 ProtoPie 中文官网：5 步可交互原型编辑器演示、6 个硬件场景切换、滚动驱动深色—紫色—浅粉背景、客户案例与竞品对比，纯 HTML/CSS/JS 实现。",
+    "title": "ProtoPie 中文官网复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/protopie-clone/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T17:20:52Z"
   }
 ]
