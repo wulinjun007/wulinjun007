@@ -1297,13 +1297,13 @@
   {
     "name": "chat-17-xianyu-niche-validator",
     "title": "闲鱼细分市场验证台",
-    "description": "把对话里的 20 个闲鱼细分市场按证据级别排开，再用手动抽样记录挂牌价、想要人数、卖掉了标识与评价，算出建议结论。",
+    "description": "Apple 发布会便当格风格：把 20 个闲鱼细分按 7 级证据阶梯排开，用 12 字段手动抽样、四道阈值圆环与价格散点算出「要不要继续抽样」；附 GitHub 仓库调研与设计系统参照。",
     "category": "商业与职业研究",
     "url": "https://wulinjun007.github.io/chat-17-xianyu-niche-validator/",
     "repo": "https://github.com/wulinjun007/chat-17-xianyu-niche-validator",
     "image": "chat-17-xianyu-niche-validator.webp",
-    "image_alt": "闲鱼细分市场验证台 网站首页截图",
-    "tier": "B"
+    "image_alt": "闲鱼细分市场验证台 网站首页截图：黑底便当格与证据阶梯数字",
+    "tier": "A"
   },
   {
     "name": "chat-18-accessory-compat-guide",

@@ -1086,139 +1086,139 @@
 <br><br><a href="https://wulinjun007.github.io/chat-08-procurement-signals/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-08-procurement-signals">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/chat-17-xianyu-niche-validator/"><img src="assets/chat-17-xianyu-niche-validator.webp" width="100%" alt="闲鱼细分市场验证台 网站首页截图：黑底便当格与证据阶梯数字"></a>
+<br><strong>闲鱼细分市场验证台</strong> <sub>A · 精选</sub>
+<br><sub>Apple 发布会便当格风格：把 20 个闲鱼细分按 7 级证据阶梯排开，用 12 字段手动抽样、四道阈值圆环与价格散点算出「要不要继续抽样」；附 GitHub 仓库调研与设计系统参照。</sub>
+<br><br><a href="https://wulinjun007.github.io/chat-17-xianyu-niche-validator/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-17-xianyu-niche-validator">查看仓库 ↗</a>
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/"><img src="assets/chat-21-unmet-needs-wall.webp" width="100%" alt="消费者未满足需求墙 网站首页截图"></a>
 <br><strong>消费者未满足需求墙</strong> <sub>A · 精选</sub>
 <br><sub>把六类消费者痛点拆成 22 张便利贴，粘贴评论自动归类并找出跨品牌重复的问题，计算抽样量并给机会点打分。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-21-unmet-needs-wall">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/"><img src="assets/chat-22-ecom-true-profit.webp" width="100%" alt="真实电商利润台 网站首页截图"></a>
 <br><strong>真实电商利润台</strong> <sub>A · 精选</sub>
 <br><sub>按对话 22 的公式算单品净利润：平台费、广告、退货之后卖 100 元到手 7.8 元；含利润瀑布图、退货敏感度与带公式 Excel 模型。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-22-ecom-true-profit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-22-ecom-true-profit">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/circular-economy/"><img src="assets/circular-economy.webp" width="100%" alt="循环经济 · 产业全景 网站首页截图"></a>
 <br><strong>循环经济 · 产业全景</strong> <sub>A · 精选</sub>
 <br><sub>把废弃物重新变成资源：动力电池回收、家电以旧换新、工业固废与再生材料四条回收产业链的公开数据、政策、市场与风险地图。</sub>
 <br><br><a href="https://wulinjun007.github.io/circular-economy/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/circular-economy">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/evidence-layer-atlas/"><img src="assets/evidence-layer-atlas.webp" width="100%" alt="证据层 网站首页截图"></a>
 <br><strong>证据层</strong> <sub>A · 精选</sub>
 <br><sub>电商测评超级网站的专家级需求、一手素材、方法与工具、客观验证、分档 AI 用法、GitHub 工作台 Top 20 与本机试跑记录。</sub>
 <br><br><a href="https://wulinjun007.github.io/evidence-layer-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/evidence-layer-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/family-care-evidence/"><img src="assets/family-care-evidence.webp" width="100%" alt="家事证据所 网站首页截图"></a>
 <br><strong>家事证据所</strong> <sub>A · 精选</sub>
 <br><sub>从育儿、养老、资产安全与家庭关系的一手证据出发，验证谁愿意为什么结果付费；含 20 个 GitHub 工作流项目、真实本地模型试跑与可恢复人审闭环。</sub>
 <br><br><a href="https://wulinjun007.github.io/family-care-evidence/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/family-care-evidence">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/going-global-command-center/"><img src="assets/going-global-command-center.webp" width="100%" alt="出海作战室 网站首页截图"></a>
 <br><strong>出海作战室</strong> <sub>A · 精选</sub>
 <br><sub>中国成熟硬件、新能源、游戏内容、SaaS、跨境服务面向东南亚/中东/拉美的深度作战地图：市场数据、AI 工作流、智能体工作台与风险雷达。</sub>
 <br><br><a href="https://wulinjun007.github.io/going-global-command-center/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/going-global-command-center">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/human-capital-upgrade/"><img src="assets/human-capital-upgrade.webp" width="100%" alt="人力资本升级 网站首页截图"></a>
 <br><strong>人力资本升级</strong> <sub>A · 精选</sub>
 <br><sub>AI 时代的岗位、技能与人才系统：基于 WEF / McKinsey / Goldman / ILO / OECD / BLS 一手数据，覆盖 AI 就业冲击、分层用法、GitHub 自动化工作台与思维模型。</sub>
 <br><br><a href="https://wulinjun007.github.io/human-capital-upgrade/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/human-capital-upgrade">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/human-pain-opportunities/"><img src="assets/human-pain-opportunities.webp" width="100%" alt="人的痛苦，如何变成可验证的好生意｜PAIN / PROOF 网站首页截图"></a>
 <br><strong>人的痛苦，如何变成可验证的好生意｜PAIN / PROOF</strong> <sub>A · 精选</sub>
 <br><sub>未来十年情绪、精力、孤独、衰老、收入与认知痛点中，哪些机会真正可交付、可验证、可持续？附原始证据、GitHub 工作流和 90 天实验。</sub>
 <br><br><a href="https://wulinjun007.github.io/human-pain-opportunities/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/human-pain-opportunities">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/side-projects-500/"><img src="assets/side-projects-500.webp" width="100%" alt="副业图鉴 · GitHub 项目 2000 网站首页截图"></a>
 <br><strong>副业图鉴 · GitHub 项目 2000</strong> <sub>A · 精选</sub>
 <br><sub>按副业方向、上手门槛和交付方式查找 2,000 个 GitHub 应用与源码，浏览项目配图、网站和演示并收藏。</sub>
 <br><br><a href="https://wulinjun007.github.io/side-projects-500/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/side-projects-500">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/"><img src="assets/sidebiz-03-portfolio-narrative-review.webp" width="100%" alt="方向 03｜作品集叙事框架与评审自检 网站首页截图"></a>
 <br><strong>方向 03｜作品集叙事框架与评审自检</strong> <sub>A · 精选</sub>
 <br><sub>六段叙事框架、大厂评审红线自检、18 个 GitHub 评审工作台与 1v1 结构诊断，做成可扫读、可核验的评审批注台。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-10-game-hmi-job-board/"><img src="assets/sidebiz-10-game-hmi-job-board.webp" width="100%" alt="方向 10｜游戏 / HMI 设计岗位日更表 网站首页截图"></a>
 <br><strong>方向 10｜游戏 / HMI 设计岗位日更表</strong> <sub>A · 精选</sub>
 <br><sub>只收企业官方公开来源的游戏交互、HMI、座舱 UX、动效、3D 设计岗位表：筛选、过期标记、CSV 与每日简报导出。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-10-game-hmi-job-board/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-10-game-hmi-job-board">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-21-interview-drill-board/"><img src="assets/sidebiz-21-interview-drill-board.webp" width="100%" alt="面试刷题板｜游戏交互 × HMI 模拟面试 网站首页截图"></a>
 <br><strong>面试刷题板｜游戏交互 × HMI 模拟面试</strong> <sub>A · 精选</sub>
 <br><sub>40 道自编题：选择题即时判分，开放题计时作答并按四项量表自评，错题按天复习；附 GitHub 项目核验与全球规范坐标。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-21-interview-drill-board/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-21-interview-drill-board">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-29-en-interview-phrasebank/"><img src="assets/sidebiz-29-en-interview-phrasebank.webp" width="100%" alt="方向 29｜英文作品集讲解与面试语料练习器 网站首页截图"></a>
 <br><strong>方向 29｜英文作品集讲解与面试语料练习器</strong> <sub>A · 精选</sub>
 <br><sub>70 条自写英文语料：作品集叙述、STAR、作品走查、薪资沟通、远程协作；检索、句型替换、浏览器朗读、改写比对与 Anki / CSV 导出。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-29-en-interview-phrasebank/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-29-en-interview-phrasebank">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/"><img src="assets/wulinjun007.github.io.webp" width="100%" alt="现场之间 · 机器人产品方案工程师工作底稿 网站首页截图"></a>
 <br><strong>现场之间 · 机器人产品方案工程师工作底稿</strong> <sub>A · 精选</sub>
 <br><sub>机器人产品方案工程师的工作底稿：付费价值公式、成长阶梯、AI 工作流、20 个已核验的 GitHub 自动化工作台、三条异常恢复路径和 5 套可执行验证方案。</sub>
 <br><br><a href="https://wulinjun007.github.io/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/wulinjun007.github.io">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-06-complaint-cluster-local-tools/"><img src="assets/chat-06-complaint-cluster-local-tools.webp" width="100%" alt="抱怨小票 · 把差评变成更简单的工具 网站首页截图"></a>
 <br><strong>抱怨小票 · 把差评变成更简单的工具</strong> <sub>B · 实用</sub>
 <br><sub>把差评粘进来，本地分成 6 类抱怨、算出机会分，再把最值得做的小工具写成可验证的范围卡；不上传、断网可用。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-06-complaint-cluster-local-tools/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-06-complaint-cluster-local-tools">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-15-social-event-demand/"><img src="assets/chat-15-social-event-demand.webp" width="100%" alt="线下兴趣活动需求库 · 复参簿 网站首页截图"></a>
 <br><strong>线下兴趣活动需求库 · 复参簿</strong> <sub>B · 实用</sub>
 <br><sub>把桌游、城市散步、读书会、写生、兴趣交友的人数、价格、频率、结构和回头信号整理成可查的库，并配到场与回头统计工具。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-15-social-event-demand/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-15-social-event-demand">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-16-used-gadget-prices/"><img src="assets/chat-16-used-gadget-prices.webp" width="100%" alt="二手数码价签台 网站首页截图"></a>
 <br><strong>二手数码价签台</strong> <sub>B · 实用</sub>
 <br><sub>100 个受控规格型号 + 观测表模板 + 浏览器端价格分布、成色价差、异常低价与数据可信度工具；发布会式价签墙首屏，下架不算成交。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-16-used-gadget-prices/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-16-used-gadget-prices">查看仓库 ↗</a>
-</td>
-</tr></table>
-
-<table><tr>
-<td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/chat-17-xianyu-niche-validator/"><img src="assets/chat-17-xianyu-niche-validator.webp" width="100%" alt="闲鱼细分市场验证台 网站首页截图"></a>
-<br><strong>闲鱼细分市场验证台</strong> <sub>B · 实用</sub>
-<br><sub>把对话里的 20 个闲鱼细分市场按证据级别排开，再用手动抽样记录挂牌价、想要人数、卖掉了标识与评价，算出建议结论。</sub>
-<br><br><a href="https://wulinjun007.github.io/chat-17-xianyu-niche-validator/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-17-xianyu-niche-validator">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-19-micro-event-ledger/"><img src="assets/chat-19-micro-event-ledger.webp" width="100%" alt="小型活动经营账本 网站首页截图"></a>

@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -101,6 +101,12 @@
 - 「适老服务体验检查表」（`chat-14-elder-ux-checklist`，生活与知识探索 · A 精选）整体改版为发布会幻灯片式格子版式，新增 GitHub 设计系统前 50 名、25 条已核验的各地规范对照与右上角「长辈版」开关，去掉 AI 生成照片改用代码图表；地址与仓库不变：https://wulinjun007.github.io/chat-14-elder-ux-checklist/ ，源码仓库 https://github.com/wulinjun007/chat-14-elder-ux-checklist 。分级由 B 实用调整为 A 精选，图集仍为 **198 项**（A 精选 103、B 实用 49）。
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-14-elder-ux-checklist.webp`（深色首屏）；线上 Chromium 实测 1440px 与 390px 无控制台错误、无横向溢出；站点自身验证：axe-core 9 种状态 0 违规、Lighthouse 无障碍 / 最佳实践 / SEO 均 100、IBM equal-access 3 种状态 0 违规、交互测试 46/46；首页 md5 与本地一致（`30483919…`）。
 - 已更新 `site-data.json`（简介、分级 B → A）、`docs/site-inventory.json`、`docs/capture-log.json` 的 chat-14 条目，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
+
+## 2026-12-26 同步：闲鱼细分市场验证台改版
+
+- 「闲鱼细分市场验证台」（`chat-17-xianyu-niche-validator`，商业与职业研究）完成第 6 轮改版，由 B 实用调整为 A 精选：视觉改为 Apple 发布会便当格风格（纯黑首屏 + 白 / 米白 / 黑交替色块、单一交互蓝、1px 发丝线），新增证据阶梯楼梯图、共享对数刻度价格条、四道阈值圆环与价格散点带；补充闲鱼生态 14 个仓库、全球参照 6 条、GitHub 星标前 50 的设计系统与动效细节。地址与仓库不变：https://wulinjun007.github.io/chat-17-xianyu-niche-validator/ ，源码仓库 https://github.com/wulinjun007/chat-17-xianyu-niche-validator 。图集仍为 **198 项**（A 精选 103 项、B 实用 49 项）。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-17-xianyu-niche-validator.webp`；线上复跑 t1 59/59、t5 axe WCAG 2.1 / 2.2 AA 0 违规且 390–1440 八个宽度无横向溢出、t6 9/9（对比度最低 4.59、外链 97/97 可达）、全部 46 个文件返回 200。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的该条目描述与分级，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
 ## 维护
 
