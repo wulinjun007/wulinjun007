@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 202 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 203 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -752,7 +752,12 @@
 <br><sub>深空点阵星球与钴蓝纸面交替的个人博客：12 篇设计、工程与 AI 实践文章，支持全文搜索、深色模式、文内目录与点阵雕塑动效</sub>
 <br><br><a href="https://wulinjun007.github.io/astra-blog/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/astra-blog">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/framer-login-replica/"><img src="assets/framer-login-replica.webp" width="100%" alt="Framer 注册完成页 1:1 复刻 网站首屏截图"></a>
+<br><strong>Framer 注册完成页 1:1 复刻</strong> <sub>C · 实验</sub>
+<br><sub>Framer 注册完成页链接过期状态的 1:1 复刻：白底居中排版、原站 Inter Variable UI 字体与 Framer 标志，1280×720 桌面截图与原站零像素差异，移动端自适应，按钮跳转 Framer 登录页。</sub>
+<br><br><a href="https://wulinjun007.github.io/framer-login-replica/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/framer-login-replica">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---

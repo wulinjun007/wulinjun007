@@ -2129,5 +2129,16 @@ window.SITES = [
     "image": "koyoi-replica.webp",
     "image_alt": "Koyoi · 今宵 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "framer-login-replica",
+    "title": "Framer 注册完成页 1:1 复刻",
+    "description": "Framer 注册完成页链接过期状态的 1:1 复刻：白底居中排版、原站 Inter Variable UI 字体与 Framer 标志，1280×720 桌面截图与原站零像素差异，移动端自适应，按钮跳转 Framer 登录页。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/framer-login-replica/",
+    "repo": "https://github.com/wulinjun007/framer-login-replica",
+    "image": "framer-login-replica.webp",
+    "image_alt": "Framer 注册完成页 1:1 复刻 网站首屏截图",
+    "tier": "C"
   }
 ];

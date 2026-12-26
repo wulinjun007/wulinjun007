@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 202 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 203 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -199,6 +199,13 @@
 - 首页 HTTP 200（GitHub Pages），抽查首页、字体、`town.glb`（15.4 MB）、开场影片、背景音乐与 `action-list.html` 均返回 200；无头 Chromium 1440×900 实测 WebGL 可用、页面含 5 个 canvas，播放开场影片后完成与实时小镇的交接，401 个资源响应无 4xx/5xx、无页面脚本错误；输入「Let it snow」后小镇以本地倾听规则回应「Paper snow settles on the roofs. (guessing)」并落下纸雪；采集 960×600 WebP 首屏截图 `assets/koyoi-replica.webp`。
 - 说明：原站语义心愿网关只允许 `https://koyoi.fun` 跨域，本站域名下 `/api/health` 与 `/api/decision` 被 CORS 拒绝（控制台 2 条 CORS 报错），页面按设计回退到内置的中英文关键词倾听规则、快捷心愿与手记动作；本次只验证了开场、交接、一次文字心愿与关键资源，未重跑原站全部动作用例。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 201 → 202。
+
+## 2026-12-27 增量：Framer 注册完成页 1:1 复刻
+
+- 新增「Framer 注册完成页 1:1 复刻」（`framer-login-replica`，设计与创意工具 · C 实验）：https://wulinjun007.github.io/framer-login-replica/ ，源码仓库 https://github.com/wulinjun007/framer-login-replica 。图集当前共 **203 项**（S 旗舰 42 项、A 精选 109 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 Framer 注册完成页链接 `https://framer.com/login/complete-sign-up/df6982c5-fd23-4b14-9451-cdcc8026cf2a/`；采集时链接已过期，页面展示「Cannot log you in / This link has expired」，本次复刻的是该过期状态，未包含有效注册表单。纯 HTML/CSS/JS，自托管原站 Inter Variable UI 字体，使用原站 Framer 标志 SVG、favicon 与 PWA 元数据，无构建步骤、无外部运行时依赖；「Back to login」按钮跳转 https://framer.com/login 。
+- 首页 HTTP 200（GitHub Pages），线上 Chromium 实测字体与全部本地资源 200、桌面 1280×720 坐标与原站一致；本地 1280×720 截图与原站逐像素对比 0 像素差异，390×844 移动端最大色值差 1/255；按钮悬停与跳转已实测；采集 960×600 WebP 首屏截图 `assets/framer-login-replica.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 202 → 203。
 
 ## 维护
 

@@ -1412,5 +1412,12 @@
     "status": 200,
     "title": "Koyoi — this town does whatever you say.",
     "finalUrl": "https://wulinjun007.github.io/koyoi-replica/"
+  },
+  {
+    "name": "framer-login-replica",
+    "url": "https://wulinjun007.github.io/framer-login-replica/",
+    "status": 200,
+    "title": "Create account – Framer",
+    "finalUrl": "https://wulinjun007.github.io/framer-login-replica/"
   }
 ]
