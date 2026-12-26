@@ -950,46 +950,46 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/forward-decision/pathwise/"><img src="assets/pathwise.webp" width="100%" alt="远见 Pathwise 决策工作台首页截图"></a>
-<br><strong>远见 Pathwise</strong> <sub>S · 旗舰</sub>
-<br><sub>把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。</sub>
-<br><br><a href="https://wulinjun007.github.io/forward-decision/pathwise/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/forward-decision/tree/main/pathwise">查看仓库 ↗</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/industry-product-lab/"><img src="assets/industry-product-lab.webp" width="100%" alt="产业产品实验室 网站首页截图"></a>
 <br><strong>产业产品实验室</strong> <sub>S · 旗舰</sub>
 <br><sub>产业产品实验室 — 18个新星产业问题空间调研工作台（Industry Product Lab）</sub>
 <br><br><a href="https://wulinjun007.github.io/industry-product-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/industry-product-lab">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/income-opportunity-atlas/"><img src="assets/income-opportunity-atlas.webp" width="100%" alt="副业与收入机会图谱 网站首页截图"></a>
 <br><strong>副业与收入机会图谱</strong> <sub>S · 旗舰</sub>
 <br><sub>从 17 个收入方向中挑一项，模拟游戏 UX 接单、核算工时，查看 20 个 AI 工作流的对比。</sub>
 <br><br><a href="https://wulinjun007.github.io/income-opportunity-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/income-opportunity-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/fuye-atlas/"><img src="assets/fuye-atlas.webp" width="100%" alt="副业图谱 网站首页截图"></a>
 <br><strong>副业图谱</strong> <sub>S · 旗舰</sub>
 <br><sub>副业图谱：60 个副业方向 × 83 个 GitHub 项目实测数据 × 9 组全球榜单。苹果风格单页，数据可重跑。</sub>
 <br><br><a href="https://wulinjun007.github.io/fuye-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/fuye-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/side-hustle-atlas/"><img src="assets/side-hustle-atlas.webp" width="100%" alt="副业图鉴 网站首页截图"></a>
 <br><strong>副业图鉴</strong> <sub>S · 旗舰</sub>
 <br><sub>副业图鉴：19 份榜单、181 项副业逐条拆解，1950 条公开差评推出 11 个机会，46 个开源项目与五地数据</sub>
 <br><br><a href="https://wulinjun007.github.io/side-hustle-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/side-hustle-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/forward-decision/"><img src="assets/forward-decision.webp" width="100%" alt="向前 Forward 网站首页截图"></a>
 <br><strong>向前 Forward</strong> <sub>S · 旗舰</sub>
 <br><sub>向前 Forward：用证据梳理收入与人生选择。路线取舍、现金情景、行动验证与全球一手来源。</sub>
 <br><br><a href="https://wulinjun007.github.io/forward-decision/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/forward-decision">查看仓库 ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/forward-decision/pathwise/"><img src="assets/pathwise.webp" width="100%" alt="远见 Pathwise 决策工作台首页截图"></a>
+<br><strong>远见 Pathwise</strong> <sub>S · 旗舰</sub>
+<br><sub>把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。</sub>
+<br><br><a href="https://wulinjun007.github.io/forward-decision/pathwise/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/forward-decision/tree/main/pathwise">查看仓库 ↗</a>
 </td>
 </tr></table>
 

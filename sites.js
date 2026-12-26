@@ -1,17 +1,5 @@
 window.SITES = [
   {
-    "name": "pathwise",
-    "title": "远见 Pathwise",
-    "description": "把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。",
-    "category": "商业与职业研究",
-    "url": "https://wulinjun007.github.io/forward-decision/pathwise/",
-    "repo": "https://github.com/wulinjun007/forward-decision/tree/main/pathwise",
-    "image": "pathwise.webp",
-    "image_alt": "远见 Pathwise 决策工作台首页截图",
-    "tier": "S",
-    "featured": true
-  },
-  {
     "name": "portfolio-room",
     "title": "互动房间作品集",
     "description": "吴林骏的互动房间作品集",
@@ -346,6 +334,18 @@ window.SITES = [
     "repo": "https://github.com/wulinjun007/forward-decision",
     "image": "forward-decision.webp",
     "tier": "S"
+  },
+  {
+    "name": "pathwise",
+    "title": "远见 Pathwise",
+    "description": "把选择看清楚：收入与职业路线、城市取舍、现金流情景、1000 条条件轨迹与全球资源。苹果风格的个人决策工作台。",
+    "category": "商业与职业研究",
+    "url": "https://wulinjun007.github.io/forward-decision/pathwise/",
+    "repo": "https://github.com/wulinjun007/forward-decision/tree/main/pathwise",
+    "image": "pathwise.webp",
+    "image_alt": "远见 Pathwise 决策工作台首页截图",
+    "tier": "S",
+    "featured": true
   },
   {
     "name": "income-research",
