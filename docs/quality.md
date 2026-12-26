@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 199 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 199 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -173,6 +173,12 @@
 - 新增「ProtoPie 中文官网复刻」（`protopie-clone`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/protopie-clone/ ，源码仓库 https://github.com/wulinjun007/protopie-clone 。图集当前共 **199 项**（A 精选 107 项、B 实用 46 项）。
 - 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/protopie-clone.webp`；线上 Chromium 1440×900 验证首屏、字体、编辑器演示与导航正常。演示视频由 47MB 压缩至 3.3MB 后重新部署，线上资源全部返回 200；另在本地 1440×900 与 390×844 实测 5 步编辑器演示、硬件场景切换、客户案例切换与视频弹窗、功能手风琴、聊天浮窗与移动端抽屉，无横向溢出。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 198 → 199（同时将重复的 4 个 `sites.js` 引用合并为 1 个）。
+
+## 2026-12-27 同步：chat-21 消费者未满足需求墙改版
+
+- 「消费者未满足需求墙」（`chat-21-unmet-needs-wall`，商业与职业研究 · A 精选）视觉改版为 Apple 发布会 Keynote 黑场 + 六色便签：六类问题各一色，22 张便签按类别 / 品类筛选，首屏阈值条形图直接标出哪几类被 ≥3 个品牌点名（耐用性 7 家，功能缺失、兼容性、售后各 4 家；操作复杂与价格「判断不了」），点矩阵格或迷你便签即可在墙上只留对应卡片；新增 24 个已核实仓库（未试跑）、24 条全球资料与 GitHub 星标前 50 设计系统对照；地址与仓库不变：https://wulinjun007.github.io/chat-21-unmet-needs-wall/ ，源码仓库 https://github.com/wulinjun007/chat-21-unmet-needs-wall 。图集仍为 **199 项**（未新增条目），分类与分级不变。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-21-unmet-needs-wall.webp`；线上 Chromium 实测 1440×900 与 390×844 无横向溢出、控制台无报错，axe-core WCAG A/AA 0 违规，核心测试 22/22、界面测试 50/50（本地与线上）通过，文字对比度全部 ≥ 4.5:1；首页 md5 与本地一致（`ec7956d3…`）。
+- 已更新 `site-data.json`、`docs/site-inventory.json` 的标题、简介、图注与核验时间，并同步 `docs/capture-log.json` 的标题；重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
 ## 维护
 

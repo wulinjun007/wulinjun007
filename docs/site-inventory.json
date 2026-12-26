@@ -465,12 +465,12 @@
     "name": "chat-21-unmet-needs-wall",
     "site_url": "https://wulinjun007.github.io/chat-21-unmet-needs-wall/",
     "repo_url": "https://github.com/wulinjun007/chat-21-unmet-needs-wall",
-    "description": "把六类消费者痛点拆成 22 张便利贴，粘贴评论自动归类并找出跨品牌重复的问题，计算抽样量并给机会点打分。",
-    "title": "消费者未满足需求墙",
+    "description": "Apple 发布会 Keynote 黑场风格：把对话里的 22 条差评拆成六色便签，首屏阈值条形图看哪几类被 3 个以上品牌点名，点矩阵格直接筛墙；附评论归类、抽样核验（369 条）、机会打分、对话自检，以及 24 个延伸仓库、24 条全球资料与 Top 50 设计系统依据。",
+    "title": "消费者未满足需求墙：六类差评贴上墙，找跨品牌重复",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/chat-21-unmet-needs-wall/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T17:27:58Z"
   },
   {
     "name": "chat-22-ecom-true-profit",

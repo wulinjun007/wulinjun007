@@ -1100,9 +1100,9 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/"><img src="assets/chat-21-unmet-needs-wall.webp" width="100%" alt="消费者未满足需求墙 网站首页截图"></a>
-<br><strong>消费者未满足需求墙</strong> <sub>A · 精选</sub>
-<br><sub>把六类消费者痛点拆成 22 张便利贴，粘贴评论自动归类并找出跨品牌重复的问题，计算抽样量并给机会点打分。</sub>
+<a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/"><img src="assets/chat-21-unmet-needs-wall.webp" width="100%" alt="消费者未满足需求墙 网站首页截图：黑底首屏与「哪几类问题跨了品牌」阈值条形图"></a>
+<br><strong>消费者未满足需求墙：六类差评贴上墙，找跨品牌重复</strong> <sub>A · 精选</sub>
+<br><sub>Apple 发布会 Keynote 黑场风格：把对话里的 22 条差评拆成六色便签，首屏阈值条形图看哪几类被 3 个以上品牌点名，点矩阵格直接筛墙；附评论归类、抽样核验（369 条）、机会打分、对话自检，以及 24 个延伸仓库、24 条全球资料与 Top 50 设计系统依据。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-21-unmet-needs-wall/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-21-unmet-needs-wall">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
