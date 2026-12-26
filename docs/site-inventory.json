@@ -1419,6 +1419,17 @@
     "checked_at_utc": "2026-12-17T17:44:21Z"
   },
   {
+    "name": "orbit-blog",
+    "site_url": "https://wulinjun007.github.io/orbit-blog/",
+    "repo_url": "https://github.com/wulinjun007/orbit-blog",
+    "description": "在代码与想象之间，记录思想的轨道：关于设计、工程与 AI 的独立博客，含专题星图、全文阅读器、搜索与每周通讯。",
+    "title": "ORBIT 轨道日志",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/orbit-blog/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T11:50:02Z"
+  },
+  {
     "name": "ordo-robotics",
     "site_url": "https://wulinjun007.github.io/ordo-robotics/",
     "repo_url": "https://github.com/wulinjun007/ordo-robotics",

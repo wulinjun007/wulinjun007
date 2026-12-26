@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 196 个公开可访问站点（2026-12-26 新增 Weko 个人博客），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 197 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -65,6 +65,12 @@
 - 新增「Weko · 把好奇心做成作品」（`weko-blog`，AI 与工作流 · A 精选）：https://wulinjun007.github.io/weko-blog/ ，源码仓库 https://github.com/wulinjun007/weko-blog 。图集当前共 **196 项**（A 精选 101 项）。
 - 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/weko-blog.webp`；Chromium 1440×900 实测字体加载、12 篇文章索引、阅读器展开与关闭、`⌘K` 搜索、RSS / llms.txt / sitemap / robots 均可访问，无控制台错误与失败请求。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 195 → 196。
+
+## 2026-12-26 增量：ORBIT 轨道日志
+
+- 新增「ORBIT 轨道日志」（`orbit-blog`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/orbit-blog/ ，源码仓库 https://github.com/wulinjun007/orbit-blog 。图集当前共 **197 项**（A 精选 102 项）。
+- 首页 HTTP 200，采集 960×600 WebP 首屏截图 `assets/orbit-blog.webp`；Chromium 1440×900 实测 Canvas 粒子星球首屏、10 篇文章归档与阅读器展开 / 关闭、`⌘K` 搜索、专题筛选、订阅表单校验均通过，无控制台错误与失败请求。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 196 → 197。
 
 ## 维护
 

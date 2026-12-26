@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 196 个公开可访问站点（2026-12-26 新增 Weko 个人博客），项目数以
+完成全量归档同步，当前图集共 197 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -217,6 +217,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>新增「Weko · 把好奇心做成作品」（<code>weko-blog</code>，AI 与工作流 · A 精选）：<a href="https://wulinjun007.github.io/weko-blog/">wulinjun007.github.io/weko-blog/</a>，源码仓库 <a href="https://github.com/wulinjun007/weko-blog">github.com/wulinjun007/weko-blog</a>。图集当前共 <strong>196 项</strong>（A 精选 101 项）。</li>
 <li>首页 HTTP 200，采集 960×600 WebP 首屏截图 <code>assets/weko-blog.webp</code>；Chromium 1440×900 实测字体加载、12 篇文章索引、阅读器展开与关闭、<code>⌘K</code> 搜索、RSS / llms.txt / sitemap / robots 均可访问，无控制台错误与失败请求。</li>
 <li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 195 → 196。</li>
+</ul>
+<h2 id="orbit-轨道日志增量同步-2026-12-26">2026-12-26 增量：ORBIT 轨道日志</h2>
+<ul>
+<li>新增「ORBIT 轨道日志」（<code>orbit-blog</code>，设计与创意工具 · A 精选）：<a href="https://wulinjun007.github.io/orbit-blog/">wulinjun007.github.io/orbit-blog/</a>，源码仓库 <a href="https://github.com/wulinjun007/orbit-blog">github.com/wulinjun007/orbit-blog</a>。图集当前共 <strong>197 项</strong>（A 精选 102 项）。</li>
+<li>首页 HTTP 200，采集 960×600 WebP 首屏截图 <code>assets/orbit-blog.webp</code>；Chromium 1440×900 实测 Canvas 粒子星球首屏、10 篇文章归档与阅读器展开 / 关闭、<code>⌘K</code> 搜索、专题筛选、订阅表单校验均通过，无控制台错误与失败请求。</li>
+<li>已写入 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并同步 <code>index.html</code> 的站点总数 196 → 197。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在

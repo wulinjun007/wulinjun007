@@ -2063,5 +2063,16 @@ window.SITES = [
     "image": "yiju-style.webp",
     "image_alt": "衣据 · 个人形象诊断与穿搭依据 网站首页截图",
     "tier": "A"
+  },
+  {
+    "name": "orbit-blog",
+    "title": "ORBIT 轨道日志",
+    "description": "在代码与想象之间，记录思想的轨道：关于设计、工程与 AI 的独立博客，含专题星图、全文阅读器、搜索与每周通讯。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/orbit-blog/",
+    "repo": "https://github.com/wulinjun007/orbit-blog",
+    "image": "orbit-blog.webp",
+    "image_alt": "ORBIT 轨道日志博客首页截图",
+    "tier": "A"
   }
 ];
