@@ -2068,6 +2068,17 @@
     "checked_at_utc": "2026-12-17T17:44:21Z"
   },
   {
+    "name": "weko-blog",
+    "site_url": "https://wulinjun007.github.io/weko-blog/",
+    "repo_url": "https://github.com/wulinjun007/weko-blog",
+    "description": "融合 Elyx 暗色精密视觉的个人博客与知识库：12 篇 AI、设计与独立开发长文，带交互式产品窗口、沉浸阅读器、全站搜索与稍后阅读。",
+    "title": "Weko · 把好奇心做成作品",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/weko-blog/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T11:48:24Z"
+  },
+  {
     "name": "who-pays",
     "site_url": "https://wulinjun007.github.io/who-pays/",
     "repo_url": "https://github.com/wulinjun007/who-pays",

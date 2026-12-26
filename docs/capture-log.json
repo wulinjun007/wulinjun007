@@ -1363,5 +1363,12 @@
     "status": 200,
     "title": "知性 · 性教育知识",
     "finalUrl": "https://wulinjun007.github.io/zhixing-education/"
+  },
+  {
+    "name": "weko-blog",
+    "url": "https://wulinjun007.github.io/weko-blog/",
+    "status": 200,
+    "title": "Weko — 把好奇心做成作品 · AI、设计与独立开发笔记",
+    "finalUrl": "https://wulinjun007.github.io/weko-blog/"
   }
 ]

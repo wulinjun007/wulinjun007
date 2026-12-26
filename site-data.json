@@ -65,6 +65,17 @@
     "tier": "A"
   },
   {
+    "name": "weko-blog",
+    "title": "Weko · 把好奇心做成作品",
+    "description": "融合 Elyx 暗色精密视觉的个人博客与知识库：12 篇 AI、设计与独立开发长文，带交互式产品窗口、沉浸阅读器、全站搜索与稍后阅读。",
+    "category": "AI 与工作流",
+    "url": "https://wulinjun007.github.io/weko-blog/",
+    "repo": "https://github.com/wulinjun007/weko-blog",
+    "image": "weko-blog.webp",
+    "image_alt": "Weko 个人博客「把好奇心做成真正的作品」首页截图",
+    "tier": "A"
+  },
+  {
     "name": "game-ux-hmi-atlas",
     "title": "UX Atlas",
     "description": "UX Atlas · 游戏交互到智能座舱能力迁移地图 ｜ 23 个游戏场景、18 个 HMI 领域、全球资料与开源项目导读",

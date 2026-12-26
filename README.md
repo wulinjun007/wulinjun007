@@ -8,7 +8,7 @@
 
 **[浏览完整网站图集](https://wulinjun007.github.io/wulinjun007/)**　 ·　 **[搜索所有仓库](https://github.com/wulinjun007?tab=repositories)**
 
-<sub>收录 195 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 196 个公开可访问网站 · 6 大类型 · 4 级价值 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -776,147 +776,152 @@
 
 <table><tr>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/weko-blog/"><img src="assets/weko-blog.webp" width="100%" alt="Weko 个人博客「把好奇心做成真正的作品」首页截图"></a>
+<br><strong>Weko · 把好奇心做成作品</strong> <sub>A · 精选</sub>
+<br><sub>融合 Elyx 暗色精密视觉的个人博客与知识库：12 篇 AI、设计与独立开发长文，带交互式产品窗口、沉浸阅读器、全站搜索与稍后阅读。</sub>
+<br><br><a href="https://wulinjun007.github.io/weko-blog/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/weko-blog">查看仓库 ↗</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ordo-robotics/"><img src="assets/ordo-robotics.webp" width="100%" alt="序衡 ORDO 网站首页截图"></a>
 <br><strong>序衡 ORDO</strong> <sub>A · 精选</sub>
 <br><sub>让物料按时抵达 · 线边物料配送机器人场景方案概念：现场约束、作业动画、投入回报测算与现场自查</sub>
 <br><br><a href="https://wulinjun007.github.io/ordo-robotics/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ordo-robotics">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-ux-workflow-atlas/"><img src="assets/ai-ux-workflow-atlas.webp" width="100%" alt="AI UX Atlas 网站首页截图"></a>
 <br><strong>AI UX Atlas</strong> <sub>A · 精选</sub>
 <br><sub>AI UX Atlas：交互设计工作流图谱。包含八职责、任务模型路由、GitHub 开源研究、全球一手资料与合成状态演练。</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-ux-workflow-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-ux-workflow-atlas">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/narrative-os/"><img src="assets/narrative-os.webp" width="100%" alt="叙事 OS 网站首页截图"></a>
 <br><strong>叙事 OS</strong> <sub>A · 精选</sub>
 <br><sub>叙事 OS ｜ 玄幻小说创作工作台、跨媒体案例与 GitHub 项目研究</sub>
 <br><br><a href="https://wulinjun007.github.io/narrative-os/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/narrative-os">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/knowledge-research-lab/"><img src="assets/knowledge-research-lab.webp" width="100%" alt="研习室 网站首页截图"></a>
 <br><strong>研习室</strong> <sub>A · 精选</sub>
 <br><sub>研习室｜从问题到可用知识</sub>
 <br><br><a href="https://wulinjun007.github.io/knowledge-research-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/knowledge-research-lab">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/launchroom/"><img src="assets/launchroom.webp" width="100%" alt="轻舟 Launchroom 网站首页截图"></a>
 <br><strong>轻舟 Launchroom</strong> <sub>A · 精选</sub>
 <br><sub>轻舟 Launchroom：以 LightVela 设计语言打造的中文静态部署工作台</sub>
 <br><br><a href="https://wulinjun007.github.io/launchroom/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/launchroom">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/robotics-solution-fieldbook/"><img src="assets/robotics-solution-fieldbook.webp" width="100%" alt="方案现场 · 机器人方案知识库 网站首页截图"></a>
 <br><strong>方案现场 · 机器人方案知识库</strong> <sub>A · 精选</sub>
 <br><sub>优秀机器人产品方案工程师的知识库：价值公式、成长阶梯、20 个工作台核验与 LangGraph 三路径实测</sub>
 <br><br><a href="https://wulinjun007.github.io/robotics-solution-fieldbook/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/robotics-solution-fieldbook">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/"><img src="assets/creator-research-atlas.webp" width="100%" alt="创作研究地图：站内 AI 生成的创作场景示意图"></a>
 <br><strong>创作研究地图</strong> <sub>A · 精选</sub>
 <br><sub>自媒体选题研究、全球平台、开源工具与证据方法。封面为站内 AI 生成的场景示意图。</sub>
 <br><br><a href="https://wulinjun007.github.io/agent-stack-50/creator-research-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-intelligence-systems/"><img src="assets/ai-intelligence-systems.webp" width="100%" alt="AI 与智能体系 网站首页截图"></a>
 <br><strong>AI 与智能体系</strong> <sub>A · 精选</sub>
 <br><sub>围绕通用与垂直模型、AI for Science、具身智能、算力基础设施与全球区域格局的深度研究，以及 20 个开源多智能体工作台实证基准。</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-intelligence-systems/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-intelligence-systems">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-strategy-workbench/"><img src="assets/ai-strategy-workbench.webp" width="100%" alt="AI 时代个人战略工作台 网站首页截图"></a>
 <br><strong>AI 时代个人战略工作台</strong> <sub>A · 精选</sub>
 <br><sub>三条可走通的路径、四个年薪使用层级、18 个开源工作台调研、风险清单与价值验证。</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-strategy-workbench/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-strategy-workbench">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-workflow-fieldguide/"><img src="assets/ai-workflow-fieldguide.webp" width="100%" alt="AI 工作流研究 网站首页截图"></a>
 <br><strong>AI 工作流研究</strong> <sub>A · 精选</sub>
 <br><sub>从真实任务、证据与验证开始，理解 AI 工作流、智能体与部署。</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-workflow-fieldguide/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-workflow-fieldguide">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-09-ai-automation-cases/"><img src="assets/chat-09-ai-automation-cases.webp" width="100%" alt="AI 自动化落地案例 网站首页截图"></a>
 <br><strong>AI 自动化落地案例</strong> <sub>A · 精选</sub>
 <br><sub>29 条全球 AI 自动化记录按 7 项证据分级，18 个开源项目逐个核验，挑一条 7 天内能复现的。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-09-ai-automation-cases/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-09-ai-automation-cases">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-09-ai-automation-packages/"><img src="assets/sidebiz-09-ai-automation-packages.webp" width="100%" alt="兜底 09 — 坏了也有人兜底的 AI 自动化套餐 网站首页截图"></a>
 <br><strong>兜底 09 — 坏了也有人兜底的 AI 自动化套餐</strong> <sub>A · 精选</sub>
 <br><sub>把 n8n、飞书和 AI 做成三款边界清楚的轻量套餐：固定范围与价格，内置重试、超时降级和人工退回；含在线配置器与本机实测。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-09-ai-automation-packages/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-09-ai-automation-packages">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-18-multimodal-voice-test-cases/"><img src="assets/sidebiz-18-multimodal-voice-test-cases.webp" width="100%" alt="方向 18｜多模态语音 + 屏幕交互异常用例集 网站首页截图"></a>
 <br><strong>方向 18｜多模态语音 + 屏幕交互异常用例集</strong> <sub>A · 精选</sub>
 <br><sub>语音 + 屏幕交互的 11 类异常测试用例：生成器、覆盖热力图、CSV/JSON 导出；用合成音频实测 whisper.cpp、Vosk、Silero VAD，附 GitHub 项目核验。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-18-multimodal-voice-test-cases/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-18-multimodal-voice-test-cases">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/"><img src="assets/sidebiz-22-prompt-eval-toolbox.webp" width="100%" alt="提示词评估台 网站首页截图"></a>
 <br><strong>提示词评估台</strong> <sub>A · 精选</sub>
 <br><sub>把零散提示词变成「模板 + 测试用例 + 断言」：翻牌评估台在浏览器本地运行，附 Python 脚本、GitHub 仓库评分与全球项目坐标。</sub>
 <br><br><a href="https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/sidebiz-22-prompt-eval-toolbox">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/ai-video-business-lab/"><img src="assets/ai-video-business-lab.webp" width="100%" alt="AI 影像业务研究室 网站首页截图"></a>
 <br><strong>AI 影像业务研究室</strong> <sub>B · 实用</sub>
 <br><sub>AI 影像业务研究室</sub>
 <br><br><a href="https://wulinjun007.github.io/ai-video-business-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/ai-video-business-lab">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-10-ai-work-benchmark/"><img src="assets/chat-10-ai-work-benchmark.webp" width="100%" alt="AI 模型工作能力基准 网站首页截图"></a>
 <br><strong>AI 模型工作能力基准</strong> <sub>B · 实用</sub>
 <br><sub>比较 AI 模型真实工作能力的公开基准与私有保留题，含可用的记录与计分工具。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-10-ai-work-benchmark/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-10-ai-work-benchmark">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/local-service-ai-lab/"><img src="assets/local-service-ai-lab.webp" width="100%" alt="邻里实验室 网站首页截图"></a>
 <br><strong>邻里实验室</strong> <sub>B · 实用</sub>
 <br><sub>用真实约束、可审查工作流与小规模实验，探索同城便民、宠物照看和家政的 AI 工作方式。</sub>
 <br><br><a href="https://wulinjun007.github.io/local-service-ai-lab/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/local-service-ai-lab">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/deployment-smoke-20261002/"><img src="assets/deployment-smoke-20261002.webp" width="100%" alt="部署连通测试 网站首页截图"></a>
 <br><strong>部署连通测试</strong> <sub>C · 实验</sub>
 <br><sub>部署连通测试</sub>
 <br><br><a href="https://wulinjun007.github.io/deployment-smoke-20261002/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/deployment-smoke-20261002">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/oil-book-replica/"><img src="assets/oil-book-replica.webp" width="100%" alt="Oil Book · AI 时代最好的实战指南 网站首页截图"></a>
 <br><strong>Oil Book · AI 时代最好的实战指南</strong> <sub>C · 实验</sub>
 <br><sub>Oil 欧呦的 AI 实战课程与模型实测站：拆解 Vibe Coding、AI Agent 工作流、UI 设计、商业变现，以及海外工程长文精选译文。</sub>
 <br><br><a href="https://wulinjun007.github.io/oil-book-replica/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/oil-book-replica">查看仓库 ↗</a>
 </td>
-<td width="50%"></td>
 </tr></table>
 
 ---
