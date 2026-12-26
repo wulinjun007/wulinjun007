@@ -241,6 +241,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>线上首页 HTTP 200（标题「二手数码价签台」），重新采集 960×600 WebP 首屏截图 <code>assets/chat-16-used-gadget-prices.webp</code>（替换改版前旧图）；线上 Chromium 1440×900 实测无控制台错误、无失败请求、无横向溢出。</li>
 <li>已更新 <code>site-data.json</code> 与 <code>docs/site-inventory.json</code> 的简介与核验时间，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README，并刷新 <code>index.html</code> 的脚本缓存参数。</li>
 </ul>
+<h2 id="养老采购案例库改版-2026-12-26">2026-12-26 更新：养老采购案例库改版</h2>
+<ul>
+<li>已有站点改版同步（不是新增，图集仍 <strong>198 项</strong>）：「养老采购案例检索台」（<code>chat-12-eldercare-procurement-db</code>，生活与知识探索 · B 实用）改版为苹果产品页风格，标题更新为「养老采购案例库」，简介更新为「苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。」：<a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/">wulinjun007.github.io/chat-12-eldercare-procurement-db/</a> ，源码仓库 <a href="https://github.com/wulinjun007/chat-12-eldercare-procurement-db">github.com/wulinjun007/chat-12-eldercare-procurement-db</a> 。</li>
+<li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-12-eldercare-procurement-db.webp</code>；线上 Chromium 实测 1440 / 834 / 390 三个宽度无横向滚动、交互测试 51/51 通过、无控制台错误，<code>prefers-reduced-motion</code> 下图表与动效关闭。</li>
+<li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；站点总数不变（198）。</li>
+</ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在
 <code>assets/</code>。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行

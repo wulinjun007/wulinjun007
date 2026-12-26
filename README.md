@@ -1465,9 +1465,9 @@
 <br><br><a href="https://wulinjun007.github.io/yiju-style/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/yiju-style">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/"><img src="assets/chat-12-eldercare-procurement-db.webp" width="100%" alt="养老采购案例检索台 网站首页截图"></a>
-<br><strong>养老采购案例检索台</strong> <sub>B · 实用</sub>
-<br><sub>15 条养老与生活协助采购案例（来自对话，未独立核验）：分面检索、预算估算、验收清单、CSV 导出。</sub>
+<a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/"><img src="assets/chat-12-eldercare-procurement-db.webp" width="100%" alt="养老采购案例库 网站首页截图"></a>
+<br><strong>养老采购案例库</strong> <sub>B · 实用</sub>
+<br><sub>苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-12-eldercare-procurement-db">查看仓库 ↗</a>
 </td>
 </tr></table>

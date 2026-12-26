@@ -1241,13 +1241,13 @@ window.SITES = [
   },
   {
     "name": "chat-12-eldercare-procurement-db",
-    "title": "养老采购案例检索台",
-    "description": "15 条养老与生活协助采购案例（来自对话，未独立核验）：分面检索、预算估算、验收清单、CSV 导出。",
+    "title": "养老采购案例库",
+    "description": "苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/chat-12-eldercare-procurement-db/",
     "repo": "https://github.com/wulinjun007/chat-12-eldercare-procurement-db",
     "image": "chat-12-eldercare-procurement-db.webp",
-    "image_alt": "养老采购案例检索台 网站首页截图",
+    "image_alt": "养老采购案例库 网站首页截图",
     "tier": "B"
   },
   {

@@ -366,12 +366,12 @@
     "name": "chat-12-eldercare-procurement-db",
     "site_url": "https://wulinjun007.github.io/chat-12-eldercare-procurement-db/",
     "repo_url": "https://github.com/wulinjun007/chat-12-eldercare-procurement-db",
-    "description": "15 条养老与生活协助采购案例（来自对话，未独立核验）：分面检索、预算估算、验收清单、CSV 导出。",
-    "title": "养老采购案例检索台",
+    "description": "苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。",
+    "title": "养老采购案例库",
     "status": 200,
     "final_url": "https://wulinjun007.github.io/chat-12-eldercare-procurement-db/",
     "source": "github-pages",
-    "checked_at_utc": "2026-12-17T17:44:21Z"
+    "checked_at_utc": "2026-12-26T12:01:15Z"
   },
   {
     "name": "chat-13-eldercare-service-flow",

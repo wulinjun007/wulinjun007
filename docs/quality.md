@@ -90,6 +90,12 @@
 - 线上首页 HTTP 200（标题「二手数码价签台」），重新采集 960×600 WebP 首屏截图 `assets/chat-16-used-gadget-prices.webp`（替换改版前旧图）；线上 Chromium 1440×900 实测无控制台错误、无失败请求、无横向溢出。
 - 已更新 `site-data.json` 与 `docs/site-inventory.json` 的简介与核验时间，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并刷新 `index.html` 的脚本缓存参数。
 
+## 2026-12-26 更新：养老采购案例库改版
+
+- 已有站点改版同步（不是新增，图集仍 **198 项**）：「养老采购案例检索台」（`chat-12-eldercare-procurement-db`，生活与知识探索 · B 实用）改版为苹果产品页风格，标题更新为「养老采购案例库」，简介更新为「苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。」：https://wulinjun007.github.io/chat-12-eldercare-procurement-db/ ，源码仓库 https://github.com/wulinjun007/chat-12-eldercare-procurement-db 。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-12-eldercare-procurement-db.webp`；线上 Chromium 实测 1440 / 834 / 390 三个宽度无横向滚动、交互测试 51/51 通过、无控制台错误，`prefers-reduced-motion` 下图表与动效关闭。
+- 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；站点总数不变（198）。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。
