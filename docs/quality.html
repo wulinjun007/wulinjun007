@@ -30,7 +30,7 @@
 </header>
 <h1 id="网站图集项目说明与验收记录">网站图集：项目说明与验收记录</h1>
 <p>采集日期：2026-12-13（中国时间）。2026-12-18
-完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13 适老化预约服务改版），项目数以
+完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版），项目数以
 <code>site-data.json</code> 和生成后的 README 为准；下方 75
 项与验收数字为 2026-12-13
 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用
@@ -246,6 +246,12 @@ href="design-notes.html">设计说明</a>。</li>
 <li>已有站点改版同步（不是新增，图集仍 <strong>198 项</strong>）：「养老采购案例检索台」（<code>chat-12-eldercare-procurement-db</code>，生活与知识探索 · B 实用）改版为苹果产品页风格，标题更新为「养老采购案例库」，简介更新为「苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。」：<a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/">wulinjun007.github.io/chat-12-eldercare-procurement-db/</a> ，源码仓库 <a href="https://github.com/wulinjun007/chat-12-eldercare-procurement-db">github.com/wulinjun007/chat-12-eldercare-procurement-db</a> 。</li>
 <li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-12-eldercare-procurement-db.webp</code>；线上 Chromium 实测 1440 / 834 / 390 三个宽度无横向滚动、交互测试 51/51 通过、无控制台错误，<code>prefers-reduced-motion</code> 下图表与动效关闭。</li>
 <li>已更新 <code>site-data.json</code>、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code>，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；站点总数不变（198）。</li>
+</ul>
+<h2 id="2026-12-26-同步chat-14-适老服务体验检查表改版">2026-12-26 同步：chat-14 适老服务体验检查表改版</h2>
+<ul>
+<li>「适老服务体验检查表」（<code>chat-14-elder-ux-checklist</code>，生活与知识探索 · A 精选）整体改版为发布会幻灯片式格子版式，新增 GitHub 设计系统前 50 名、25 条已核验的各地规范对照与右上角「长辈版」开关，去掉 AI 生成照片改用代码图表；地址与仓库不变：<a href="https://wulinjun007.github.io/chat-14-elder-ux-checklist/">wulinjun007.github.io/chat-14-elder-ux-checklist/</a>，源码仓库 <a href="https://github.com/wulinjun007/chat-14-elder-ux-checklist">github.com/wulinjun007/chat-14-elder-ux-checklist</a>。分级由 B 实用调整为 A 精选，图集仍为 <strong>198 项</strong>（A 精选 103、B 实用 49）。</li>
+<li>首页 HTTP 200，重新采集 960×600 WebP 首屏截图 <code>assets/chat-14-elder-ux-checklist.webp</code>（深色首屏）；线上 Chromium 实测 1440px 与 390px 无控制台错误、无横向溢出；站点自身验证：axe-core 9 种状态 0 违规、Lighthouse 无障碍 / 最佳实践 / SEO 均 100、IBM equal-access 3 种状态 0 违规、交互测试 46/46；首页 md5 与本地一致（<code>30483919…</code>）。</li>
+<li>已更新 <code>site-data.json</code>（简介、分级 B → A）、<code>docs/site-inventory.json</code>、<code>docs/capture-log.json</code> 的 chat-14 条目，重新运行 <code>tools/sync-gallery.py</code> 生成 <code>sites.js</code> 与 README；<code>index.html</code> 仅更新 <code>sites.js</code> 缓存版本号，站点总数不变。</li>
 </ul>
 <h2 id="维护">维护</h2>
 <p>项目资料以 <code>site-data.json</code> 为准，截图在

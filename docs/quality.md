@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13 适老化预约服务改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 198 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；另同步 chat-13、chat-14 适老化改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -95,6 +95,12 @@
 - 已有站点改版同步（不是新增，图集仍 **198 项**）：「养老采购案例检索台」（`chat-12-eldercare-procurement-db`，生活与知识探索 · B 实用）改版为苹果产品页风格，标题更新为「养老采购案例库」，简介更新为「苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。」：https://wulinjun007.github.io/chat-12-eldercare-procurement-db/ ，源码仓库 https://github.com/wulinjun007/chat-12-eldercare-procurement-db 。
 - 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-12-eldercare-procurement-db.webp`；线上 Chromium 实测 1440 / 834 / 390 三个宽度无横向滚动、交互测试 51/51 通过、无控制台错误，`prefers-reduced-motion` 下图表与动效关闭。
 - 已更新 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；站点总数不变（198）。
+
+## 2026-12-26 同步：chat-14 适老服务体验检查表改版
+
+- 「适老服务体验检查表」（`chat-14-elder-ux-checklist`，生活与知识探索 · A 精选）整体改版为发布会幻灯片式格子版式，新增 GitHub 设计系统前 50 名、25 条已核验的各地规范对照与右上角「长辈版」开关，去掉 AI 生成照片改用代码图表；地址与仓库不变：https://wulinjun007.github.io/chat-14-elder-ux-checklist/ ，源码仓库 https://github.com/wulinjun007/chat-14-elder-ux-checklist 。分级由 B 实用调整为 A 精选，图集仍为 **198 项**（A 精选 103、B 实用 49）。
+- 首页 HTTP 200，重新采集 960×600 WebP 首屏截图 `assets/chat-14-elder-ux-checklist.webp`（深色首屏）；线上 Chromium 实测 1440px 与 390px 无控制台错误、无横向溢出；站点自身验证：axe-core 9 种状态 0 违规、Lighthouse 无障碍 / 最佳实践 / SEO 均 100、IBM equal-access 3 种状态 0 违规、交互测试 46/46；首页 md5 与本地一致（`30483919…`）。
+- 已更新 `site-data.json`（简介、分级 B → A）、`docs/site-inventory.json`、`docs/capture-log.json` 的 chat-14 条目，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README；`index.html` 仅更新 `sites.js` 缓存版本号，站点总数不变。
 
 ## 维护
 

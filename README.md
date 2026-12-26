@@ -1390,100 +1390,100 @@
 <br><br><a href="https://wulinjun007.github.io/chat-11-neon-talk-cards/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-11-neon-talk-cards">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://wulinjun007.github.io/chat-14-elder-ux-checklist/"><img src="assets/chat-14-elder-ux-checklist.webp" width="100%" alt="适老服务体验检查表 网站首页截图"></a>
+<br><strong>适老服务体验检查表</strong> <sub>A · 精选</sub>
+<br><sub>非医疗场景适老化体验检查表：发布会幻灯片式格子版式，17 项评审、设计系统前 50、25 条各地规范对照，带长辈版开关。</sub>
+<br><br><a href="https://wulinjun007.github.io/chat-14-elder-ux-checklist/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-14-elder-ux-checklist">查看仓库 ↗</a>
+</td>
+</tr></table>
+
+<table><tr>
+<td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-28-file-recovery-testset/"><img src="assets/chat-28-file-recovery-testset.webp" width="100%" alt="资料寻找测试台 网站首页截图"></a>
 <br><strong>资料寻找测试台</strong> <sub>A · 精选</sub>
 <br><sub>一套完全虚构的家庭相册与文档测试集：计时找原件、编辑件、副本、缺失编号与归档错误，记录找错率和遗漏率；附只读查重工具。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-28-file-recovery-testset/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-28-file-recovery-testset">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-29-pet-memorial-kit/"><img src="assets/chat-29-pet-memorial-kit.webp" width="100%" alt="宠物纪念卡工作台 网站首页截图"></a>
 <br><strong>宠物纪念卡工作台</strong> <sub>A · 精选</sub>
 <br><sub>30 套原创宠物纪念文字与构图说明，配一个在浏览器里出纪念卡、排相册页、下载源文件的工具。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-29-pet-memorial-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-29-pet-memorial-kit">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-30-digital-asset-register/"><img src="assets/chat-30-digital-asset-register.webp" width="100%" alt="个人数字资产登记簿 网站首页截图"></a>
 <br><strong>个人数字资产登记簿</strong> <sub>A · 精选</sub>
 <br><sub>13 个字段、6 个一级类目的登记表：拦截密码与密钥，体检副本与接管说明，导出接管清单和 BagIt 清单。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-30-digital-asset-register/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-30-digital-asset-register">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-31-family-handover-kit/"><img src="assets/chat-31-family-handover-kit.webp" width="100%" alt="家庭数字资料交接档案袋 网站首页截图"></a>
 <br><strong>家庭数字资料交接档案袋</strong> <sub>A · 精选</sub>
 <br><sub>家庭数字资料整理工具：生成 00–09 目录命令、检查文件名、记录不含密码的资料索引、提醒备份核对、记录恢复演练并打印交接一页纸。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-31-family-handover-kit/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-31-family-handover-kit">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/know-yourself/"><img src="assets/know-yourself.webp" width="100%" alt="知己 · 关于身体和性，问清楚再决定 网站首页截图"></a>
 <br><strong>知己 · 关于身体和性，问清楚再决定</strong> <sub>A · 精选</sub>
 <br><sub>性与生殖健康科普网站：青春期、月经、同意、避孕、性传播感染和 HPV 疫苗，每篇注明适合谁读、出处与核对日期。</sub>
 <br><br><a href="https://wulinjun007.github.io/know-yourself/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/know-yourself">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/silver-economy/"><img src="assets/silver-economy.webp" width="100%" alt="银发经济 · 3.23 亿人的长寿社会 网站首页截图"></a>
 <br><strong>银发经济 · 3.23 亿人的长寿社会</strong> <sub>A · 精选</sub>
 <br><sub>基于民政部、国家统计局、复旦老龄研究院等权威数据，可视化解读中国老龄化与银发经济五大子赛道、市场规模、消费结构与政策走向。</sub>
 <br><br><a href="https://wulinjun007.github.io/silver-economy/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/silver-economy">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/similar-sites-top500/"><img src="assets/similar-sites-top500.webp" width="100%" alt="五百站 SiteAtlas 网站首页截图"></a>
 <br><strong>五百站 SiteAtlas</strong> <sub>A · 精选</sub>
 <br><sub>从 846 个候选逐一访问核验后选出的 500 个知识型网站；每张卡片取自该站首页截图与自述，点开直达原站。</sub>
 <br><br><a href="https://wulinjun007.github.io/similar-sites-top500/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/similar-sites-top500">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/style-diagnosis/"><img src="assets/style-diagnosis.webp" width="100%" alt="风格诊断 · 个人形象系统 网站首页截图"></a>
 <br><strong>风格诊断 · 个人形象系统</strong> <sub>A · 精选</sub>
 <br><sub>基于色彩季型、骨相量感、骨架与脸型四个维度，把身体读成一套可执行的穿搭规则，并快速换上不同 look 对照。</sub>
 <br><br><a href="https://wulinjun007.github.io/style-diagnosis/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/style-diagnosis">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/style-folio/"><img src="assets/style-folio.webp" width="100%" alt="衣序 Drape · 个人穿搭试衣间 网站首页截图"></a>
 <br><strong>衣序 Drape · 个人穿搭试衣间</strong> <sub>A · 精选</sub>
 <br><sub>选一套喜欢的造型，比较领口配色、换一件上衣，用自己的照片和尺寸生成一份私人穿搭手册。</sub>
 <br><br><a href="https://wulinjun007.github.io/style-folio/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/style-folio">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/yiju-style/"><img src="assets/yiju-style.webp" width="100%" alt="衣据 · 个人形象诊断与穿搭依据 网站首页截图"></a>
 <br><strong>衣据 · 个人形象诊断与穿搭依据</strong> <sub>A · 精选</sub>
 <br><sub>上传一张照片、填四个围度，得到一张能照着买、照着搭的男装诊断卡。每条建议都注明依据，计算在浏览器本地完成。</sub>
 <br><br><a href="https://wulinjun007.github.io/yiju-style/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/yiju-style">查看仓库 ↗</a>
 </td>
+</tr></table>
+
+<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/"><img src="assets/chat-12-eldercare-procurement-db.webp" width="100%" alt="养老采购案例库 网站首页截图"></a>
 <br><strong>养老采购案例库</strong> <sub>B · 实用</sub>
 <br><sub>苹果产品页风格的养老采购案例库：15 条案例（来自对话，未独立核验）配四张数据图，可筛选、估算预算、生成验收清单，另附开源工具链与全球参考。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-12-eldercare-procurement-db/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-12-eldercare-procurement-db">查看仓库 ↗</a>
 </td>
-</tr></table>
-
-<table><tr>
 <td width="50%" valign="top">
 <a href="https://wulinjun007.github.io/chat-13-eldercare-service-flow/"><img src="assets/chat-13-eldercare-service-flow.webp" width="100%" alt="养老机构适老化预约服务 网站首页截图"></a>
 <br><strong>养老机构适老化预约服务：流程、文案、异常与验收</strong> <sub>B · 实用</sub>
 <br><sub>发布会便当格分镜的适老化预约演练：10 个状态、6 类异常、7 条一键场景、可预览状态图、两套标准验收检查器，外加 7 条全球适老标准来源与 50 个设计仓库核验对照。</sub>
 <br><br><a href="https://wulinjun007.github.io/chat-13-eldercare-service-flow/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-13-eldercare-service-flow">查看仓库 ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/chat-14-elder-ux-checklist/"><img src="assets/chat-14-elder-ux-checklist.webp" width="100%" alt="适老服务体验检查表 网站首页截图"></a>
-<br><strong>适老服务体验检查表</strong> <sub>B · 实用</sub>
-<br><sub>非医疗服务的适老化体验检查表：17 项、6 个环节、问题库与界面线框，可在线评审并导出。</sub>
-<br><br><a href="https://wulinjun007.github.io/chat-14-elder-ux-checklist/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/chat-14-elder-ux-checklist">查看仓库 ↗</a>
 </td>
 </tr></table>
 

@@ -1264,13 +1264,13 @@
   {
     "name": "chat-14-elder-ux-checklist",
     "title": "适老服务体验检查表",
-    "description": "非医疗服务的适老化体验检查表：17 项、6 个环节、问题库与界面线框，可在线评审并导出。",
+    "description": "非医疗场景适老化体验检查表：发布会幻灯片式格子版式，17 项评审、设计系统前 50、25 条各地规范对照，带长辈版开关。",
     "category": "生活与知识探索",
     "url": "https://wulinjun007.github.io/chat-14-elder-ux-checklist/",
     "repo": "https://github.com/wulinjun007/chat-14-elder-ux-checklist",
     "image": "chat-14-elder-ux-checklist.webp",
     "image_alt": "适老服务体验检查表 网站首页截图",
-    "tier": "B"
+    "tier": "A"
   },
   {
     "name": "chat-15-social-event-demand",
