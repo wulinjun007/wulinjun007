@@ -2264,5 +2264,16 @@
     "final_url": "https://wulinjun007.github.io/axure-homepage-replica/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T18:53:49Z"
+  },
+  {
+    "name": "bolt-new-homepage-replica",
+    "site_url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
+    "repo_url": "https://github.com/wulinjun007/bolt-new-homepage-replica",
+    "description": "AI 建站平台 Bolt.new 官网首页 1:1 复刻：动态渐变 Hero 与颗粒、打字机轮播 Prompt、Plan 模式、附件与增强菜单、Standard / Max 模型切换、设计系统轮播、完整登录 / 注册弹窗与移动端抽屉菜单；Vite 静态构建，字体与全部素材本地化，支持 GitHub Pages 子路径。",
+    "title": "Bolt.new 官网首页 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-26T18:57:29Z"
   }
 ]

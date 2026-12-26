@@ -227,6 +227,13 @@
 - 首页 HTTP 200（GitHub Pages），线上 Chromium 1440×900 与 390×844 实测无横向溢出、控制台无报错，字体与全部本地资源 200；桌面整页高度 5900px 与原站一致，关键元素误差在 1px 内（1440 整页对比平均绝对差 0.96/255），并在 1024 / 768 / 390 视口核对尺寸与交互；采集 960×600 WebP 首屏截图 `assets/axure-homepage-replica.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 205 → 206。
 
+## 2026-12-27 增量：Bolt.new 官网首页 1:1 复刻
+
+- 新增「Bolt.new 官网首页 1:1 复刻」（`bolt-new-homepage-replica`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/bolt-new-homepage-replica/ ，源码仓库 https://github.com/wulinjun007/bolt-new-homepage-replica 。图集当前共 **207 项**（S 旗舰 43 项、A 精选 112 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://bolt.new/ ：捕获原始首页 DOM 与线上样式、字体和图片素材并全部本地化；用 Vite + 原生 JS 重建可编辑 Prompt（打字机占位、Plan / Generate plan、附件与 Enhance 菜单、听写降级）、Solutions / Resources 大菜单、移动端抽屉、登录 / 注册弹窗与本地演示会话、Standard / Max 模型轮播、设计系统轮播、Logo 墙拖拽、首屏颗粒与页脚流光；站内其他页面在新标签页打开 bolt.new 对应页面，不模拟 AI 生成后端。
+- 首页 HTTP 200（GitHub Pages，子路径 `/bolt-new-homepage-replica/`），Chromium 在 1440×900 与 390×844 实测：全部资源 200、字体加载、无横向溢出；逐项验证大菜单展开 / 切换 / Esc、移动端抽屉钻取、Prompt 输入 / Plan / 加号菜单 / 增强、登录闭环、类型单选、模型与设计系统轮播、Logo 拖拽与子路径资源解析；采集 960×600 WebP 首屏截图 `assets/bolt-new-homepage-replica.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 206 → 207。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

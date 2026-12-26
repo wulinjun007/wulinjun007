@@ -2173,5 +2173,16 @@
     "image": "axure-homepage-replica.webp",
     "image_alt": "Axure RP 官网首页 1:1 复刻 网站首页截图",
     "tier": "A"
+  },
+  {
+    "name": "bolt-new-homepage-replica",
+    "title": "Bolt.new 官网首页 1:1 复刻",
+    "description": "AI 建站平台 Bolt.new 官网首页 1:1 复刻：动态渐变 Hero 与颗粒、打字机轮播 Prompt、Plan 模式、附件与增强菜单、Standard / Max 模型切换、设计系统轮播、完整登录 / 注册弹窗与移动端抽屉菜单；Vite 静态构建，字体与全部素材本地化，支持 GitHub Pages 子路径。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
+    "repo": "https://github.com/wulinjun007/bolt-new-homepage-replica",
+    "image": "bolt-new-homepage-replica.webp",
+    "image_alt": "Bolt.new 官网首页 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ]
