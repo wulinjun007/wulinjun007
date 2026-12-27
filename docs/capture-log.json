@@ -1354,8 +1354,9 @@
     "name": "zeekr-9x-showroom",
     "url": "https://zeekr-9x-showroom.vercel.app",
     "status": 200,
-    "title": "ZEEKR 9X",
-    "finalUrl": "https://zeekr-9x-showroom.vercel.app"
+    "title": "三维看车体验研究",
+    "finalUrl": "https://zeekr-9x-showroom.vercel.app",
+    "description": "原创设计观察：三维看车体验研究"
   },
   {
     "name": "zhixing-education",
@@ -1480,7 +1481,8 @@
     "name": "pockyt-shop-clone",
     "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
     "status": 200,
-    "title": "Pockyt Shop",
-    "finalUrl": "https://wulinjun007.github.io/pockyt-shop-clone/"
+    "title": "从浏览到选择",
+    "finalUrl": "https://wulinjun007.github.io/pockyt-shop-clone/",
+    "description": "原创设计观察：商城筛选、搜索与详情路径的信息层级"
   }
 ]
