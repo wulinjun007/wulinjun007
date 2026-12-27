@@ -43,6 +43,9 @@
 
   const state = { query: '', tier: 'ALL' };
   let visibleSites = [];
+  const CARD_CACHE = new Map();
+  // Lighter, 960px-wide version of the largest hero screenshot.
+  const HERO_IMAGE_OVERRIDES = { 'siyang-suo-hmi': 'assets/siyang-suo-hmi-hero.webp' };
 
   /* ------------------------------------------------------------------------
      Markup helpers
@@ -53,15 +56,17 @@
   }
 
   function cardHTML(site, opts = {}) {
+    const cacheKey = `${site.name}:${opts.lastOdd ? 'odd' : 'std'}`;
+    if (CARD_CACHE.has(cacheKey)) return CARD_CACHE.get(cacheKey);
     const tier = tierOf(site);
     const idx = noOf(site);
     const isS = tier === 'S';
     const classes = ['site-card'];
     if (isS) classes.push('is-s');
     if (opts.lastOdd) classes.push('is-last-odd');
-    return `<article class="${classes.join(' ')}" data-name="${esc(site.name)}" style="--cat:${catColor(site)}">
+    const html = `<article class="${classes.join(' ')}" data-name="${esc(site.name)}" style="--cat:${catColor(site)}">
       <button class="card-thumb" type="button" data-preview="${esc(site.name)}" aria-label="放大查看 ${esc(site.title)} 首页截图">
-        <img src="assets/${esc(site.image)}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="${opts.eager ? 'eager' : 'lazy'}" decoding="async">
+        <img src="assets/${esc(site.image)}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="${opts.eager ? 'eager' : 'lazy'}" fetchpriority="low" decoding="async">
         ${tierBadge(tier)}
         <span class="card-zoom" aria-hidden="true">${ICON_EXPAND}放大预览</span>
       </button>
@@ -78,13 +83,15 @@
         </div>
       </div>
     </article>`;
+    CARD_CACHE.set(cacheKey, html);
+    return html;
   }
 
   function featureCardHTML(site, index) {
     const tier = tierOf(site);
     return `<article class="feature-card" style="--cat:${catColor(site)}">
       <button class="fc-media" type="button" data-preview="${esc(site.name)}" aria-label="放大查看 ${esc(site.title)} 首页截图">
-        <img src="assets/${esc(site.image)}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async">
+        <img src="assets/${esc(site.image)}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="lazy" fetchpriority="low" decoding="async">
       </button>
       <span class="fc-shade" aria-hidden="true"></span>
       <div class="fc-top">${tierBadge(tier)}<span class="fc-no">No. ${noOf(site)}</span></div>
@@ -149,8 +156,11 @@
       : FEATURED.slice(0, 5);
     mosaic.innerHTML = picks.map((site, index) => {
       const tier = tierOf(site);
+      const src = HERO_IMAGE_OVERRIDES[site.name] || `assets/${esc(site.image)}`;
+      const eager = index < 2;
+      const priority = index === 0 ? 'high' : eager ? 'auto' : 'low';
       return `<button class="hm-tile" type="button" data-preview="${esc(site.name)}" style="--cat:${catColor(site)}" aria-label="放大查看 ${esc(site.title)} 首页截图">
-        <img src="assets/${esc(site.image)}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async">
+        <img src="${src}" alt="${esc(imageAlt(site))}" width="960" height="600" loading="${eager ? 'eager' : 'lazy'}" fetchpriority="${priority}" decoding="async">
         <span class="hm-shade" aria-hidden="true"></span>
         <span class="hm-caption">
           <span class="hm-kicker"><b class="hm-tier" data-tier="${tier}">${tier}</b>${TIER_META[tier].label} · ${esc(site.category)}</span>
@@ -374,13 +384,18 @@
   function initSearch() {
     const input = $('#search');
     if (!input) return;
+    let searchTimer = 0;
     input.addEventListener('input', () => {
-      state.query = input.value;
-      renderDirectory();
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(() => {
+        state.query = input.value;
+        renderDirectory();
+      }, 60);
     });
     input.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape') return;
       if (input.value) {
+        window.clearTimeout(searchTimer);
         input.value = '';
         state.query = '';
         renderDirectory();
@@ -801,12 +816,22 @@
     initLightbox();
     initTierShortcuts();
     initGlobalKeys();
-    renderDirectory();
     updateHeader();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
+    // Let the pre-rendered hero and featured sections paint first, then build
+    // the long directory on the next tick (the skeleton is visible meanwhile).
+    window.setTimeout(renderDirectory, 0);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+
+  // Optional offline/repeat-visit acceleration. Network-first for HTML/data,
+  // cache-first for versioned static assets (see sw.js for details).
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js?v=20261227b').catch(() => {});
+    });
+  }
 })();
