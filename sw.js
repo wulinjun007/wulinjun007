@@ -1,14 +1,14 @@
 /* 网站图集 — lightweight runtime cache for faster repeat visits.
    Network-first for HTML / data, cache-first for versioned static assets. */
-const VERSION = 'gallery-v20261227b';
+const VERSION = 'gallery-v20261227c';
 
 const PRECACHE = [
-  './style.css?v=20261227b',
-  './app.js?v=20261227b',
-  './docs.css?v=20261227b',
+  './style.css?v=20261227c',
+  './app.js?v=20261227c',
+  './docs.css?v=20261227c',
   './assets/favicon.svg',
-  './assets/fonts/InterVariable.woff2?v=20261227b',
-  './assets/fonts/Berkeley-Mono-Variable.woff2?v=20261227b',
+  './assets/fonts/InterVariable.woff2?v=20261227c',
+  './assets/fonts/Berkeley-Mono-Variable.woff2?v=20261227c',
   './assets/siyang-suo-hmi-hero.webp',
   './assets/game-ux-lab.webp',
   './assets/design-spec-atlas.webp',

@@ -470,23 +470,25 @@
   },
   {
     "name": "zeekr-9x-showroom",
-    "title": "ZEEKR 9X",
-    "description": "ZEEKR 9X interactive Three.js showroom: materials, HMI scenarios, model inspection and adaptive rendering",
+    "title": "三维看车体验研究",
+    "description": "用三维看车替代参数表：材质、场景切换与配置选择的交互研究（无品牌素材）。",
     "category": "智能座舱与 HMI",
-    "url": "https://zeekr-9x-showroom.vercel.app",
+    "url": "https://wulinjun007.github.io/zeekr-9x-showroom/",
     "repo": "https://github.com/wulinjun007/zeekr-9x-showroom",
     "image": "zeekr-9x-showroom.webp",
-    "tier": "S"
+    "tier": "S",
+    "image_alt": "三维看车体验研究 · 原创设计观察封面"
   },
   {
     "name": "china-ev-sites-study",
-    "title": "汽车官网图鉴",
-    "description": "汽车官网图鉴：19 个汽车品牌官网的设计研究与 14 个 1:1 前端复刻、16 组设计规范 · Apple 风格静态站",
+    "title": "汽车官网设计图鉴",
+    "description": "移除全部品牌复刻与表单后重写：19 个汽车官网首屏、配置器与规格页的信息架构研究。",
     "category": "智能座舱与 HMI",
     "url": "https://wulinjun007.github.io/china-ev-sites-study/",
     "repo": "https://github.com/wulinjun007/china-ev-sites-study",
     "image": "china-ev-sites-study.webp",
-    "tier": "S"
+    "tier": "S",
+    "image_alt": "汽车官网设计图鉴 · 原创设计观察封面"
   },
   {
     "name": "hmi-transition-notes",
@@ -501,23 +503,25 @@
   },
   {
     "name": "arena-of-valor-rebuild",
-    "title": "Arena of Valor",
-    "description": "Fan-made rebuild of the Arena of Valor official website — dark design system, 68-hero roster, news & esports arc…",
+    "title": "竞技官网的信息架构",
+    "description": "不复刻游戏官网：从信息架构角度研究英雄、赛事与社区入口如何分流。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/arena-of-valor-rebuild/",
     "repo": "https://github.com/wulinjun007/arena-of-valor-rebuild",
     "image": "arena-of-valor-rebuild.webp",
-    "tier": "A"
+    "tier": "A",
+    "image_alt": "竞技官网的信息架构 · 原创设计观察封面"
   },
   {
     "name": "lienquan-aov-site",
-    "title": "Arena of Valor 传说对决",
-    "description": "Arena of Valor 粉丝演示站 · 参照 lienquan.garena.vn 功能结构 + ZCode 暗色设计语言（design-system-extraction-2026-10）",
+    "title": "版本资讯的时效设计",
+    "description": "资讯与版本绑定、时间线视角与重要度分层：游戏资讯站的信息设计。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/lienquan-aov-site/",
     "repo": "https://github.com/wulinjun007/lienquan-aov-site",
     "image": "lienquan-aov-site.webp",
-    "tier": "A"
+    "tier": "A",
+    "image_alt": "版本资讯的时效设计 · 原创设计观察封面"
   },
   {
     "name": "gameui-ref",
@@ -531,13 +535,14 @@
   },
   {
     "name": "honor-of-kings-site",
-    "title": "Honor of Kings",
-    "description": "Honor of Kings global site — fan-made design study (ZCode dark design language). Unofficial, assets hotlinked fr…",
+    "title": "英雄图鉴的浏览路径",
+    "description": "不复刻游戏官网：角色卡片的识别成本、筛选维度与详情页叙事研究。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/honor-of-kings-site/",
     "repo": "https://github.com/wulinjun007/honor-of-kings-site",
     "image": "honor-of-kings-site.webp",
-    "tier": "B"
+    "tier": "B",
+    "image_alt": "英雄图鉴的浏览路径 · 原创设计观察封面"
   },
   {
     "name": "nova-arena-site",
@@ -561,23 +566,25 @@
   },
   {
     "name": "aov-moba-redesign",
-    "title": "傳說對決",
-    "description": "傳說對決(AoV)官網概念改版 Demo — moba.garena.tw 功能重構 × ZCode 暗色設計系統（非官方設計練習）",
+    "title": "十周年专题的叙事",
+    "description": "不复刻游戏官网：周年专题页的开场、数据回顾与情感落点的结构研究。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/aov-moba-redesign/",
     "repo": "https://github.com/wulinjun007/aov-moba-redesign",
     "image": "aov-moba-redesign.webp",
-    "tier": "A"
+    "tier": "A",
+    "image_alt": "十周年专题的叙事 · 原创设计观察封面"
   },
   {
     "name": "canyon-arena",
-    "title": "峡谷竞技场 CANYON ARENA",
-    "description": "王者荣耀风格静态演示站 · 英雄图鉴/皮肤/铭文/赛事 · ZCode 暗色金设计语言",
+    "title": "竞技数据站的仪表盘",
+    "description": "不复刻游戏官网：英雄数据看板的层级、颜色语义与移动端折叠方法。",
     "category": "游戏交互与作品集",
     "url": "https://wulinjun007.github.io/canyon-arena/",
     "repo": "https://github.com/wulinjun007/canyon-arena",
     "image": "canyon-arena.webp",
-    "tier": "B"
+    "tier": "B",
+    "image_alt": "竞技数据站的仪表盘 · 原创设计观察封面"
   },
   {
     "name": "game-ux-service-research",
@@ -822,13 +829,14 @@
   },
   {
     "name": "lightvela-rebuild",
-    "title": "LightVela",
-    "description": "LightVela 设计语言参考实现（设计系统逆向提取驱动的静态复刻）",
+    "title": "设计语言参考实现",
+    "description": "胶囊形状、双轨字阶与克制动效：一套 AI 产品设计语言的构成方法。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/lightvela-rebuild/",
     "repo": "https://github.com/wulinjun007/lightvela-rebuild",
     "image": "lightvela-rebuild.webp",
-    "tier": "A"
+    "tier": "A",
+    "image_alt": "设计语言参考实现 · 原创设计观察封面"
   },
   {
     "name": "motion-atlas",
@@ -1098,13 +1106,13 @@
   },
   {
     "name": "appleslides-replica",
-    "title": "Apple Slides",
-    "description": "探索 Apple 发布会演示文稿的 bento 风格画廊，可按时间和类别筛选。",
+    "title": "幻灯片里的节奏",
+    "description": "一页一个论点、字号即层级：从发布会幻灯片中提炼可复用的演示设计方法。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/appleslides-replica/",
     "repo": "https://github.com/wulinjun007/appleslides-replica",
     "image": "appleslides-replica.webp",
-    "image_alt": "Apple Slides 网站首页截图",
+    "image_alt": "幻灯片里的节奏 · 原创设计观察封面",
     "tier": "A"
   },
   {
@@ -1648,13 +1656,13 @@
   },
   {
     "name": "oil-book-replica",
-    "title": "Oil Book · AI 时代最好的实战指南",
-    "description": "Oil 欧呦的 AI 实战课程与模型实测站：拆解 Vibe Coding、AI Agent 工作流、UI 设计、商业变现，以及海外工程长文精选译文。",
+    "title": "知识型首页的阅读动线",
+    "description": "目录即导航、摘要可扫读：知识型内容首页如何为阅读服务。",
     "category": "AI 与工作流",
     "url": "https://wulinjun007.github.io/oil-book-replica/",
     "repo": "https://github.com/wulinjun007/oil-book-replica",
     "image": "oil-book-replica.webp",
-    "image_alt": "Oil Book · AI 时代最好的实战指南 网站首页截图",
+    "image_alt": "知识型首页的阅读动线 · 原创设计观察封面",
     "tier": "C"
   },
   {
@@ -2099,13 +2107,13 @@
   },
   {
     "name": "protopie-clone",
-    "title": "ProtoPie 中文官网复刻",
-    "description": "高保真复刻 ProtoPie 中文官网：5 步可交互原型编辑器演示、6 个硬件场景切换、滚动驱动深色—紫色—浅粉背景、客户案例与竞品对比，纯 HTML/CSS/JS 实现。",
+    "title": "体验前置",
+    "description": "让访客先玩一下：可交互编辑器演示、硬件场景切换与客户案例的叙事设计。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/protopie-clone/",
     "repo": "https://github.com/wulinjun007/protopie-clone",
     "image": "protopie-clone.webp",
-    "image_alt": "ProtoPie 中文官网复刻 网站首页截图",
+    "image_alt": "体验前置 · 原创设计观察封面",
     "tier": "A"
   },
   {
@@ -2121,13 +2129,13 @@
   },
   {
     "name": "mockplus-homepage-replica",
-    "title": "摹客官网首页 1:1 复刻",
-    "description": "高保真复刻摹客（Mockplus）官网首页：双 12 活动横幅、下拉导航、产品区块切换、评价轮播与 5 个本地演示视频，桌面整页逐像素还原，移动端完整适配。",
+    "title": "从工具到平台",
+    "description": "产品矩阵、下拉导航与评价墙：协作工具官网如何把多个产品讲清楚。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/mockplus-homepage-replica/",
     "repo": "https://github.com/wulinjun007/mockplus-homepage-replica",
     "image": "mockplus-homepage-replica.webp",
-    "image_alt": "摹客官网首页 1:1 复刻 网站首页截图",
+    "image_alt": "从工具到平台 · 原创设计观察封面",
     "tier": "A"
   },
   {
@@ -2143,101 +2151,101 @@
   },
   {
     "name": "framer-login-replica",
-    "title": "Framer 注册完成页 1:1 复刻",
-    "description": "Framer 注册完成页链接过期状态的 1:1 复刻：白底居中排版、原站 Inter Variable UI 字体与 Framer 标志，1280×720 桌面截图与原站零像素差异，移动端自适应，按钮跳转 Framer 登录页。",
+    "title": "链接过期之后",
+    "description": "不复刻注册页：从状态页设计角度研究过期链接、错误提示与明确的出口。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/framer-login-replica/",
     "repo": "https://github.com/wulinjun007/framer-login-replica",
     "image": "framer-login-replica.webp",
-    "image_alt": "Framer 注册完成页 1:1 复刻 网站首屏截图",
+    "image_alt": "链接过期之后 · 原创设计观察封面",
     "tier": "C"
   },
   {
     "name": "stitch-homepage-replica",
-    "title": "Stitch 官网首页 1:1 复刻",
-    "description": "Google Labs 的 AI UI 设计工具 Stitch 官网首页 1:1 复刻：极光取景与指针镜头、点阵跟随、提示词输入框与模型切换、滚动缩放的演示视频、7 张模板轮播与 FAQ，纯 HTML/CSS/JS 实现，桌面逐像素还原、移动端完整适配。",
+    "title": "极光取景框",
+    "description": "用光引导视线：极光渐变、指针镜头与演示视频如何为 AI 设计工具建立第一印象。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/stitch-homepage-replica/",
     "repo": "https://github.com/wulinjun007/stitch-homepage-replica",
     "image": "stitch-homepage-replica.webp",
-    "image_alt": "Stitch 官网首页 1:1 复刻 网站首屏截图",
+    "image_alt": "极光取景框 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "axure-homepage-replica",
-    "title": "Axure RP 官网首页 1:1 复刻",
-    "description": "Axure RP 11 官网首页（悠識 UserXper）1:1 复刻：渐层首屏与产品界面长图、数据横幅、三组功能展示、无代码互动、团队分享、合作伙伴与 CTA；固定导航滚动收缩、下拉菜单、全屏滑出菜单与进场动画，桌机 / 平板 / 手机三档断点完整适配，Vite + 原生 HTML/CSS/JS 静态站。",
+    "title": "首页的说服路径",
+    "description": "按任务而不是功能分组：长图工作流、证据与价格如何组成专业工具的首页。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/axure-homepage-replica/",
     "repo": "https://github.com/wulinjun007/axure-homepage-replica",
     "image": "axure-homepage-replica.webp",
-    "image_alt": "Axure RP 官网首页 1:1 复刻 网站首页截图",
+    "image_alt": "首页的说服路径 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "bolt-new-homepage-replica",
-    "title": "Bolt.new 官网首页 1:1 复刻",
-    "description": "AI 建站平台 Bolt.new 官网首页 1:1 复刻：动态渐变 Hero 与颗粒、打字机轮播 Prompt、Plan 模式、附件与增强菜单、Standard / Max 模型切换、设计系统轮播、完整登录 / 注册弹窗与移动端抽屉菜单；Vite 静态构建，字体与全部素材本地化，支持 GitHub Pages 子路径。",
+    "title": "一句话到产品",
+    "description": "把 AI 能力变成一句可想象的结果：首屏演示、打字机叙事与注册坡度的设计研究。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
     "repo": "https://github.com/wulinjun007/bolt-new-homepage-replica",
     "image": "bolt-new-homepage-replica.webp",
-    "image_alt": "Bolt.new 官网首页 1:1 复刻 网站首屏截图",
+    "image_alt": "一句话到产品 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "pockyt-shop-login-replica",
-    "title": "Pockyt Shop 登录页 1:1 复刻",
-    "description": "Pockyt Shop 礼品卡商城登录页 1:1 复刻：桌面端（品牌主视觉 + 登录卡片 + 完整页脚）与移动端两套独立布局，768px 自动切换；含账号校验、密码显隐、中英切换、忘记密码、注册验证与第三方登录演示，纯 HTML/CSS/JS 静态站，逐像素校验。",
+    "title": "表单状态设计手册",
+    "description": "不复刻登录页：从状态设计角度研究空态、校验、报错、成功与可达性（页内无输入框）。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/pockyt-shop-login-replica/",
     "repo": "https://github.com/wulinjun007/pockyt-shop-login-replica",
     "image": "pockyt-shop-login-replica.webp",
-    "image_alt": "Pockyt Shop 登录页 1:1 复刻 网站首屏截图",
+    "image_alt": "表单状态设计手册 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "camerons-world-clone",
-    "title": "Cameron's World 1:1 复刻",
-    "description": "经典数字考古项目 cameronsworld.net 的 1:1 复刻：完整还原 33 个分区、1206 个 GeoCities 像素图形与 GIF，原版 CSS / JS 与线上校验和一致；保留滚动懒加载、背景音乐与机器人 / 虎啸音效、计算器彩蛋，以及 Catscape Navigator 2.0 复古浏览器弹窗（归档页 iframe 与 Meow 随机猫咪主页）；另含 Press、Disclaimer 与原声带下载页，纯静态零依赖部署，已移除第三方统计脚本。",
+    "title": "复古网页美学",
+    "description": "像素图形、拼贴布局与高饱和配色：重读早期个人网站的自由与秩序。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/camerons-world-clone/",
     "repo": "https://github.com/wulinjun007/camerons-world-clone",
     "image": "camerons-world-clone.webp",
-    "image_alt": "Cameron's World 1:1 复刻 网站首屏截图",
+    "image_alt": "复古网页美学 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "apple-homepage-replica",
-    "title": "Apple 官网首页 1:1 复刻",
-    "description": "Apple 官网首页 1:1 复刻：iPhone 18 Pro、Apple HomeView、Apple Watch Series 12、Apple Health、AirPods Pro 3、iPad、MacBook Neo、Apple Upgrade、Apple Card 与两组娱乐内容轮播；使用原站响应式 CSS、SF Pro 字体与全部分辨率图片，3 段 Hero / 卡片动画视频可自动播放与暂停，含完整导航大菜单、移动端二级菜单、搜索联想、购物袋、娱乐轮播与页脚；全部 388 个资源本地化，零构建纯静态，支持 GitHub Pages 子路径。",
+    "title": "克制的展台",
+    "description": "从首屏留白、信息密度与单一行动按钮，拆解消费电子官网如何组织注意力。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/apple-homepage-replica/",
     "repo": "https://github.com/wulinjun007/apple-homepage-replica",
     "image": "apple-homepage-replica.webp",
-    "image_alt": "Apple 官网首页 1:1 复刻 网站首屏截图",
+    "image_alt": "克制的展台 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "nothing-homepage-clone",
-    "title": "Nothing US 官网首页 1:1 复刻",
-    "description": "Nothing 美国官网首页 1:1 复刻：完整 11 个区块、固定点阵叠层与毛玻璃顶栏，自托管 NType82 / Ndot / Geist / Geist Mono 字体、20 张图片与 3 段本地 MP4 影片；还原公告轮播、滚动隐藏顶栏、Audio / Phones 悬浮大菜单、购物车抽屉、移动端二级菜单、Charli 视频悬停控件、订阅表单与页脚 Ship to / Language / Consent 弹层，桌面 1440px 与移动 390px 版式对齐原站，纯 HTML/CSS/JS 静态站。",
+    "title": "点阵、透明与光",
+    "description": "暗色不是黑底白字：点阵、半透明层与克制的高亮如何建立秩序。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/nothing-homepage-clone/",
     "repo": "https://github.com/wulinjun007/nothing-homepage-clone",
     "image": "nothing-homepage-clone.webp",
-    "image_alt": "Nothing US 官网首页 1:1 复刻 网站首屏截图",
+    "image_alt": "点阵、透明与光 · 原创设计观察封面",
     "tier": "A"
   },
   {
     "name": "pockyt-shop-clone",
-    "title": "Pockyt Shop 商城全站 1:1 复刻",
-    "description": "Pockyt Shop 全球礼品卡商城 1:1 复刻（Vite + 原生 JS）：桌面端吸顶搜索、分类导航、地区切换、防诈骗滚动横幅、4 列品牌网格与分页，移动端渐变头部、公告 Banner、横向分类、2 列无限加载与底部 Tabbar；含即时搜索与地区分组、品牌详情（面额 / 区间面额、金额校验、渠道折扣、支付方式）、收藏、登录注册、帮助 / 条款 / 隐私页面与中英文切换，283 个可购品牌、290+ 图片与全部文案样式资源本地化，相对路径适配 GitHub Pages 子路径。",
+    "title": "从浏览到选择",
+    "description": "搜索框、筛选器与详情页如何接力回答用户的问题，减少每一步的犹豫。",
     "category": "设计与创意工具",
     "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
     "repo": "https://github.com/wulinjun007/pockyt-shop-clone",
     "image": "pockyt-shop-clone.webp",
-    "image_alt": "Pockyt Shop 商城全站 1:1 复刻 网站首屏截图",
+    "image_alt": "从浏览到选择 · 原创设计观察封面",
     "tier": "A"
   }
 ]
