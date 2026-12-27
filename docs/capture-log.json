@@ -1475,5 +1475,12 @@
     "status": 200,
     "title": "Nothing | US",
     "finalUrl": "https://wulinjun007.github.io/nothing-homepage-clone/"
+  },
+  {
+    "name": "pockyt-shop-clone",
+    "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
+    "status": 200,
+    "title": "Pockyt Shop",
+    "finalUrl": "https://wulinjun007.github.io/pockyt-shop-clone/"
   }
 ]

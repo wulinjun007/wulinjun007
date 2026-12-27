@@ -256,6 +256,13 @@
 - 首页 HTTP 200（GitHub Pages 子路径 `/nothing-homepage-clone/`），Chromium 1440×1000 与 390×844 实测：整页高度 8467px / 7498px 与原站一致，11 个区块位置误差 ≤1px，静态截图像素平均绝对差 ≤0.7/255；全部本地资源 200、0 控制台错误、0 外部请求，320–1920px 无横向溢出；采集 960×600 WebP 首屏截图 `assets/nothing-homepage-clone.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 210 → 211（含同期新增的 Apple 官网首页复刻）。
 
+## 2026-12-27 增量：Pockyt Shop 商城全站 1:1 复刻
+
+- 新增「Pockyt Shop 商城全站 1:1 复刻」（`pockyt-shop-clone`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/pockyt-shop-clone/ ，源码仓库 https://github.com/wulinjun007/pockyt-shop-clone 。图集当前共 **212 项**（S 旗舰 43 项、A 精选 117 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://shop.pockyt.io/brands/all#/pages/index/index ：沿用原站 Taro rem 适配与两套页面结构，使用 Vite + 原生 JS 重建桌面端（吸顶头部、搜索、分类导航、地区选择、防诈骗滚动横幅、4 列品牌网格与分页）与移动端（渐变头部、公告 Banner、横向分类条、2 列无限加载与底部 Tabbar）；补齐即时搜索、移动端分组搜索与历史记录、品牌详情（面额 / 区间面额、金额校验、渠道折扣、支付方式展开）、收藏、登录注册、帮助中心、条款 / 隐私页、多类弹窗与中英文切换；283 个可购品牌（美 / 加 / 港）、290+ 品牌图、文案与样式全部本地化，15 个热门品牌使用原站真实面额与详情，其余采用同结构兜底数据，登录 / 支付为本地演示。
+- 1280 桌面端与 390 移动端首页均与原站截图逐像素对比，平均通道差分别为 0.79/255 与 0.68/255；线上 Chromium 在 GitHub Pages 子路径 `/pockyt-shop-clone/` 实测：字体、图片与脚本全部加载，0 破图，分类 / 分页 / 地区切换、中英文切换、搜索、详情面额与渠道折扣计算、登录注册拦截、收藏与个人中心链路均已验证；采集 960×600 WebP 首屏截图 `assets/pockyt-shop-clone.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 211 → 212。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

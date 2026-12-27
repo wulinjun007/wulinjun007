@@ -2228,5 +2228,16 @@ window.SITES = [
     "image": "nothing-homepage-clone.webp",
     "image_alt": "Nothing US 官网首页 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "pockyt-shop-clone",
+    "title": "Pockyt Shop 商城全站 1:1 复刻",
+    "description": "Pockyt Shop 全球礼品卡商城 1:1 复刻（Vite + 原生 JS）：桌面端吸顶搜索、分类导航、地区切换、防诈骗滚动横幅、4 列品牌网格与分页，移动端渐变头部、公告 Banner、横向分类、2 列无限加载与底部 Tabbar；含即时搜索与地区分组、品牌详情（面额 / 区间面额、金额校验、渠道折扣、支付方式）、收藏、登录注册、帮助 / 条款 / 隐私页面与中英文切换，283 个可购品牌、290+ 图片与全部文案样式资源本地化，相对路径适配 GitHub Pages 子路径。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/pockyt-shop-clone/",
+    "repo": "https://github.com/wulinjun007/pockyt-shop-clone",
+    "image": "pockyt-shop-clone.webp",
+    "image_alt": "Pockyt Shop 商城全站 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ];
