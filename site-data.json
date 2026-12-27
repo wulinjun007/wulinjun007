@@ -2184,5 +2184,16 @@
     "image": "bolt-new-homepage-replica.webp",
     "image_alt": "Bolt.new 官网首页 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "pockyt-shop-login-replica",
+    "title": "Pockyt Shop 登录页 1:1 复刻",
+    "description": "Pockyt Shop 礼品卡商城登录页 1:1 复刻：桌面端（品牌主视觉 + 登录卡片 + 完整页脚）与移动端两套独立布局，768px 自动切换；含账号校验、密码显隐、中英切换、忘记密码、注册验证与第三方登录演示，纯 HTML/CSS/JS 静态站，逐像素校验。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/pockyt-shop-login-replica/",
+    "repo": "https://github.com/wulinjun007/pockyt-shop-login-replica",
+    "image": "pockyt-shop-login-replica.webp",
+    "image_alt": "Pockyt Shop 登录页 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ]
