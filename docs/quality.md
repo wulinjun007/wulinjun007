@@ -234,6 +234,13 @@
 - 首页 HTTP 200（GitHub Pages，子路径 `/bolt-new-homepage-replica/`），Chromium 在 1440×900 与 390×844 实测：全部资源 200、字体加载、无横向溢出；逐项验证大菜单展开 / 切换 / Esc、移动端抽屉钻取、Prompt 输入 / Plan / 加号菜单 / 增强、登录闭环、类型单选、模型与设计系统轮播、Logo 拖拽与子路径资源解析；采集 960×600 WebP 首屏截图 `assets/bolt-new-homepage-replica.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 206 → 207。
 
+## 2026-12-27 增量：Cameron's World 1:1 复刻
+
+- 新增「Cameron's World 1:1 复刻」（`camerons-world-clone`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/camerons-world-clone/ ，源码仓库 https://github.com/wulinjun007/camerons-world-clone 。图集当前共 **209 项**（S 旗舰 43 项、A 精选 114 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://www.cameronsworld.net/ ：完整镜像 33 个分区、1206 个图形元素的 GeoCities 主题拼贴，原版 CSS 与 JS 校验和与线上一致，全部字体、GIF、雪碧图与 35 个音频文件本地化；保留滚动懒加载、背景音乐切换与机器人 / 虎啸音效、计算器彩蛋、链接随机排序，以及 Catscape Navigator 2.0 复古浏览器弹窗（Wayback Machine / OoCities 归档页 iframe、What is Catscape / Upgrades 对话框、Meow 随机猫咪主页）与 Press、Disclaimer、原声带下载页；已移除 Google Tag Manager、Facebook Pixel、Bugsnag、Cloudflare 统计脚本，站内归档链接保持原样。
+- 首页与三个子页面在 GitHub Pages 子路径 `/camerons-world-clone/` 实测 HTTP 200、全部本地资源 200、0 控制台错误、0 外部请求；Press / Disclaimer / Music 三页在 1440×900 与原站截图像素级一致，主页 1440×900 文档高度 17322px、2471 个元素的标签 / 文本 / 坐标 / 关键样式除动画瞬时位置与音频初始化状态外全部一致；音频、计算器、Catscape 弹窗打开 / 对话 / 关闭恢复音乐、Meow 与子页面往返导航均已实测；采集 960×600 WebP 首屏截图 `assets/camerons-world-clone.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 207 → 209（含同期新增的 Pockyt Shop 登录页复刻）。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

@@ -1447,5 +1447,19 @@
     "status": 200,
     "title": "Bolt AI builder: Websites, apps & prototypes",
     "finalUrl": "https://wulinjun007.github.io/bolt-new-homepage-replica/"
+  },
+  {
+    "name": "pockyt-shop-login-replica",
+    "url": "https://wulinjun007.github.io/pockyt-shop-login-replica/",
+    "status": 200,
+    "title": "登录",
+    "finalUrl": "https://wulinjun007.github.io/pockyt-shop-login-replica/"
+  },
+  {
+    "name": "camerons-world-clone",
+    "url": "https://wulinjun007.github.io/camerons-world-clone/",
+    "status": 200,
+    "title": "Cameron's World",
+    "finalUrl": "https://wulinjun007.github.io/camerons-world-clone/"
   }
 ]

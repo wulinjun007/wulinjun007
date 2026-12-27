@@ -2275,5 +2275,27 @@
     "final_url": "https://wulinjun007.github.io/bolt-new-homepage-replica/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-26T18:57:29Z"
+  },
+  {
+    "name": "pockyt-shop-login-replica",
+    "site_url": "https://wulinjun007.github.io/pockyt-shop-login-replica/",
+    "repo_url": "https://github.com/wulinjun007/pockyt-shop-login-replica",
+    "description": "Pockyt Shop 礼品卡商城登录页 1:1 复刻：桌面端（品牌主视觉 + 登录卡片 + 完整页脚）与移动端两套独立布局，768px 自动切换；含账号校验、密码显隐、中英切换、忘记密码、注册验证与第三方登录演示，纯 HTML/CSS/JS 静态站，逐像素校验。",
+    "title": "Pockyt Shop 登录页 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/pockyt-shop-login-replica/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-27T09:07:37Z"
+  },
+  {
+    "name": "camerons-world-clone",
+    "site_url": "https://wulinjun007.github.io/camerons-world-clone/",
+    "repo_url": "https://github.com/wulinjun007/camerons-world-clone",
+    "description": "经典数字考古项目 cameronsworld.net 的 1:1 复刻：完整还原 33 个分区、1206 个 GeoCities 像素图形与 GIF，原版 CSS / JS 与线上校验和一致；保留滚动懒加载、背景音乐与机器人 / 虎啸音效、计算器彩蛋，以及 Catscape Navigator 2.0 复古浏览器弹窗（归档页 iframe 与 Meow 随机猫咪主页）；另含 Press、Disclaimer 与原声带下载页，纯静态零依赖部署，已移除第三方统计脚本。",
+    "title": "Cameron's World 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/camerons-world-clone/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-27T09:09:19Z"
   }
 ]
