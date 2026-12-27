@@ -2217,5 +2217,16 @@ window.SITES = [
     "image": "apple-homepage-replica.webp",
     "image_alt": "Apple 官网首页 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "nothing-homepage-clone",
+    "title": "Nothing US 官网首页 1:1 复刻",
+    "description": "Nothing 美国官网首页 1:1 复刻：完整 11 个区块、固定点阵叠层与毛玻璃顶栏，自托管 NType82 / Ndot / Geist / Geist Mono 字体、20 张图片与 3 段本地 MP4 影片；还原公告轮播、滚动隐藏顶栏、Audio / Phones 悬浮大菜单、购物车抽屉、移动端二级菜单、Charli 视频悬停控件、订阅表单与页脚 Ship to / Language / Consent 弹层，桌面 1440px 与移动 390px 版式对齐原站，纯 HTML/CSS/JS 静态站。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/nothing-homepage-clone/",
+    "repo": "https://github.com/wulinjun007/nothing-homepage-clone",
+    "image": "nothing-homepage-clone.webp",
+    "image_alt": "Nothing US 官网首页 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ];

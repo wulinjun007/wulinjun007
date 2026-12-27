@@ -1,6 +1,6 @@
 # 网站图集：项目说明与验收记录
 
-采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 206 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻、AI ATLAS · 全球 AI 精品图鉴、Stitch 官网首页 1:1 复刻、Axure RP 官网首页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
+采集日期：2026-12-13（中国时间）。2026-12-18 完成全量归档同步，当前图集共 211 个公开可访问站点（2026-12-26 新增 Weko 个人博客、ORBIT 轨道日志、Astra 个人博客；2026-12-27 新增 ProtoPie 中文官网复刻、Texture Atlas 500、摹客官网首页 1:1 复刻、Koyoi · 今宵 1:1 复刻、Framer 注册完成页 1:1 复刻、AI ATLAS · 全球 AI 精品图鉴、Stitch 官网首页 1:1 复刻、Axure RP 官网首页 1:1 复刻、Bolt.new 官网首页 1:1 复刻、Pockyt Shop 登录页 1:1 复刻、Cameron's World 1:1 复刻、Apple 官网首页 1:1 复刻、Nothing US 官网首页 1:1 复刻；另同步 chat-13、chat-14 适老化改版；另同步闲鱼细分市场验证台改版、chat-22 真实电商利润台改版、chat-21 消费者未满足需求墙改版），项目数以 `site-data.json` 和生成后的 README 为准；下方 75 项与验收数字为 2026-12-13 基线快照，增量站点未重跑全量历史审计。目标是让访客通过真实网站画面快速识别、查找并访问公开项目；采用 Apple 官方人机界面指南中的清晰布局、信息层级和可读性原则，适配 GitHub README 与独立网页，并非 Apple 官方认证或原生界面实现。
 
 ## 范围与素材
 
@@ -247,6 +247,14 @@
 - 复刻自 https://www.apple.com/ ：镜像 2026 年 12 月美国区首页的 HTML、响应式 CSS、SF Pro 字体、产品图片、轮播素材与 3 段动画视频（共 388 个本地资源、约 65 MB）；保留 Apple One 横幅、iPhone 18 Pro、Apple HomeView、Apple Watch Series 12、Apple Health、AirPods Pro 3、iPad、MacBook Neo、Apple Upgrade、Apple Card、两组「Endless entertainment.」轮播、完整脚注与页脚；导航大菜单、移动端二级菜单、搜索默认链接与 `iphone` 联想、空购物袋、娱乐轮播与动画播放控制均可用，站内目标链接与搜索回车在新标签页打开真实 apple.com。已移除分析 / 埋点脚本，并以本地 `api-shim.js` 为搜索与购物袋接口提供静态数据。
 - 首页 HTTP 200（GitHub Pages，子路径 `/apple-homepage-replica/`），线上 Chromium 在 1440×900 与 390×844 实测：字体加载、0 失败请求、0 破图、无横向溢出；文档高度 6026px，与原站同断点布局一致；Mac 大菜单、搜索 `iphone` 联想、空购物袋面板、HomeView 动画加载与娱乐轮播图片全部通过；采集 960×600 WebP 首屏截图 `assets/apple-homepage-replica.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 209 → 210。
+
+## 2026-12-27 增量：Nothing US 官网首页 1:1 复刻
+
+- 新增「Nothing US 官网首页 1:1 复刻」（`nothing-homepage-clone`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/nothing-homepage-clone/ ，源码仓库 https://github.com/wulinjun007/nothing-homepage-clone 。图集当前共 **211 项**（S 旗舰 43 项、A 精选 116 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://us.nothing.tech/ ：纯 HTML / CSS / 原生 JS 静态站，完整还原 11 个首页区块、固定点阵叠层、毛玻璃顶栏与原站 12 列栅格；自托管 NType82 / Ndot / Geist / Geist Mono / LatteraMono 字体、20 张图片与 3 段本地 MP4 影片，零外部运行时请求。
+- 交互含 4 秒公告条轮播、下滚隐藏 / 上滚恢复顶栏、Audio / Phones 悬浮大菜单与商品图、空购物车抽屉、移动端二级菜单、Charli xcx 视频悬停控件、订阅表单校验，以及页脚 Ship to / Language / Consent 弹层；首页商品与系列链接指向官方对应页面，Logo 返回本地首页。
+- 首页 HTTP 200（GitHub Pages 子路径 `/nothing-homepage-clone/`），Chromium 1440×1000 与 390×844 实测：整页高度 8467px / 7498px 与原站一致，11 个区块位置误差 ≤1px，静态截图像素平均绝对差 ≤0.7/255；全部本地资源 200、0 控制台错误、0 外部请求，320–1920px 无横向溢出；采集 960×600 WebP 首屏截图 `assets/nothing-homepage-clone.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 210 → 211（含同期新增的 Apple 官网首页复刻）。
 
 ## 维护
 
