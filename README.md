@@ -214,10 +214,10 @@
 <br><br><a href="https://wulinjun007.github.io/siyang-suo-hmi/#project-4">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/siyang-suo-hmi">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://wulinjun007.github.io/hmi-pattern-library/"><img src="assets/hmi-pattern-library.webp" width="100%" alt="HMI Atlas 网站首页截图"></a>
-<br><strong>HMI Atlas</strong> <sub>S · 旗舰</sub>
-<br><sub>HMI Atlas · 智能座舱交互模式库，含 80 条 HMI 模式、17 个 AI Agent 阶段与全球参考资料</sub>
-<br><br><a href="https://wulinjun007.github.io/hmi-pattern-library/">访问网站 ↗</a>　·　<a href="https://github.com/wulinjun007/hmi-pattern-library">查看仓库 ↗</a>
+<a href="https://linjunwu985-alt.github.io/hmi-visual-atlas/"><img src="assets/hmi-visual-atlas.webp" width="100%" alt="座舱图鉴 · HMI Visual Atlas 网站首页截图"></a>
+<br><strong>座舱图鉴 · HMI Visual Atlas</strong> <sub>S · 旗舰</sub>
+<br><sub>一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。</sub>
+<br><br><a href="https://linjunwu985-alt.github.io/hmi-visual-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/hmi-visual-atlas">查看仓库 ↗</a>
 </td>
 </tr></table>
 

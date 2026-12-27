@@ -105,13 +105,13 @@ window.SITES = [
     "tier": "A"
   },
   {
-    "name": "hmi-pattern-library",
-    "title": "HMI Atlas",
-    "description": "HMI Atlas · 智能座舱交互模式库，含 80 条 HMI 模式、17 个 AI Agent 阶段与全球参考资料",
+    "name": "hmi-visual-atlas",
+    "title": "座舱图鉴 · HMI Visual Atlas",
+    "description": "一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。",
     "category": "智能座舱与 HMI",
-    "url": "https://wulinjun007.github.io/hmi-pattern-library/",
-    "repo": "https://github.com/wulinjun007/hmi-pattern-library",
-    "image": "hmi-pattern-library.webp",
+    "url": "https://linjunwu985-alt.github.io/hmi-visual-atlas/",
+    "repo": "https://github.com/linjunwu985-alt/hmi-visual-atlas",
+    "image": "hmi-visual-atlas.webp",
     "tier": "S"
   },
   {
