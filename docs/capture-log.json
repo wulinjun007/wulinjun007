@@ -1461,5 +1461,12 @@
     "status": 200,
     "title": "Cameron's World",
     "finalUrl": "https://wulinjun007.github.io/camerons-world-clone/"
+  },
+  {
+    "name": "apple-homepage-replica",
+    "url": "https://wulinjun007.github.io/apple-homepage-replica/",
+    "status": 200,
+    "title": "Apple",
+    "finalUrl": "https://wulinjun007.github.io/apple-homepage-replica/"
   }
 ]

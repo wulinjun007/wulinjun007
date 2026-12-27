@@ -241,6 +241,13 @@
 - 首页与三个子页面在 GitHub Pages 子路径 `/camerons-world-clone/` 实测 HTTP 200、全部本地资源 200、0 控制台错误、0 外部请求；Press / Disclaimer / Music 三页在 1440×900 与原站截图像素级一致，主页 1440×900 文档高度 17322px、2471 个元素的标签 / 文本 / 坐标 / 关键样式除动画瞬时位置与音频初始化状态外全部一致；音频、计算器、Catscape 弹窗打开 / 对话 / 关闭恢复音乐、Meow 与子页面往返导航均已实测；采集 960×600 WebP 首屏截图 `assets/camerons-world-clone.webp`。
 - 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 207 → 209（含同期新增的 Pockyt Shop 登录页复刻）。
 
+## 2026-12-27 增量：Apple 官网首页 1:1 复刻
+
+- 新增「Apple 官网首页 1:1 复刻」（`apple-homepage-replica`，设计与创意工具 · A 精选）：https://wulinjun007.github.io/apple-homepage-replica/ ，源码仓库 https://github.com/wulinjun007/apple-homepage-replica 。图集当前共 **210 项**（S 旗舰 43 项、A 精选 115 项、B 实用 46 项、C 实验 6 项）。
+- 复刻自 https://www.apple.com/ ：镜像 2026 年 12 月美国区首页的 HTML、响应式 CSS、SF Pro 字体、产品图片、轮播素材与 3 段动画视频（共 388 个本地资源、约 65 MB）；保留 Apple One 横幅、iPhone 18 Pro、Apple HomeView、Apple Watch Series 12、Apple Health、AirPods Pro 3、iPad、MacBook Neo、Apple Upgrade、Apple Card、两组「Endless entertainment.」轮播、完整脚注与页脚；导航大菜单、移动端二级菜单、搜索默认链接与 `iphone` 联想、空购物袋、娱乐轮播与动画播放控制均可用，站内目标链接与搜索回车在新标签页打开真实 apple.com。已移除分析 / 埋点脚本，并以本地 `api-shim.js` 为搜索与购物袋接口提供静态数据。
+- 首页 HTTP 200（GitHub Pages，子路径 `/apple-homepage-replica/`），线上 Chromium 在 1440×900 与 390×844 实测：字体加载、0 失败请求、0 破图、无横向溢出；文档高度 6026px，与原站同断点布局一致；Mac 大菜单、搜索 `iphone` 联想、空购物袋面板、HomeView 动画加载与娱乐轮播图片全部通过；采集 960×600 WebP 首屏截图 `assets/apple-homepage-replica.webp`。
+- 已写入 `site-data.json`、`docs/site-inventory.json`、`docs/capture-log.json`，重新运行 `tools/sync-gallery.py` 生成 `sites.js` 与 README，并同步 `index.html` 的站点总数 209 → 210。
+
 ## 维护
 
 项目资料以 `site-data.json` 为准，截图在 `assets/`。网址或页面更新后，重新核验对应网站、替换截图并更新数据，然后在仓库根目录运行 `python3 tools/sync-gallery.py`，同步生成 `sites.js` 和 README；检查结果后再发布。当前没有设置自动刷新或定期巡检；这是一份采集时快照。

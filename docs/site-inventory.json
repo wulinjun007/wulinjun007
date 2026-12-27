@@ -2297,5 +2297,16 @@
     "final_url": "https://wulinjun007.github.io/camerons-world-clone/",
     "source": "github-pages",
     "checked_at_utc": "2026-12-27T09:09:19Z"
+  },
+  {
+    "name": "apple-homepage-replica",
+    "site_url": "https://wulinjun007.github.io/apple-homepage-replica/",
+    "repo_url": "https://github.com/wulinjun007/apple-homepage-replica",
+    "description": "Apple 官网首页 1:1 复刻：iPhone 18 Pro、Apple HomeView、Apple Watch Series 12、Apple Health、AirPods Pro 3、iPad、MacBook Neo、Apple Upgrade、Apple Card 与两组娱乐内容轮播；使用原站响应式 CSS、SF Pro 字体与全部分辨率图片，3 段 Hero / 卡片动画视频可自动播放与暂停，含完整导航大菜单、移动端二级菜单、搜索联想、购物袋、娱乐轮播与页脚；全部 388 个资源本地化，零构建纯静态，支持 GitHub Pages 子路径。",
+    "title": "Apple 官网首页 1:1 复刻",
+    "status": 200,
+    "final_url": "https://wulinjun007.github.io/apple-homepage-replica/",
+    "source": "github-pages",
+    "checked_at_utc": "2026-12-27T09:13:49Z"
   }
 ]

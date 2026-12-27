@@ -2206,5 +2206,16 @@
     "image": "camerons-world-clone.webp",
     "image_alt": "Cameron's World 1:1 复刻 网站首屏截图",
     "tier": "A"
+  },
+  {
+    "name": "apple-homepage-replica",
+    "title": "Apple 官网首页 1:1 复刻",
+    "description": "Apple 官网首页 1:1 复刻：iPhone 18 Pro、Apple HomeView、Apple Watch Series 12、Apple Health、AirPods Pro 3、iPad、MacBook Neo、Apple Upgrade、Apple Card 与两组娱乐内容轮播；使用原站响应式 CSS、SF Pro 字体与全部分辨率图片，3 段 Hero / 卡片动画视频可自动播放与暂停，含完整导航大菜单、移动端二级菜单、搜索联想、购物袋、娱乐轮播与页脚；全部 388 个资源本地化，零构建纯静态，支持 GitHub Pages 子路径。",
+    "category": "设计与创意工具",
+    "url": "https://wulinjun007.github.io/apple-homepage-replica/",
+    "repo": "https://github.com/wulinjun007/apple-homepage-replica",
+    "image": "apple-homepage-replica.webp",
+    "image_alt": "Apple 官网首页 1:1 复刻 网站首屏截图",
+    "tier": "A"
   }
 ]
